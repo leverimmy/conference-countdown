@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_verified": "2026-08-14",
+  "last_verified": "2026-11-04",
   "id": "icml",
   "edition": 2027,
   "name": "ICML 2027",
   "short_name": "ICML",
-  "subtitle": "International Conference on Machine Learning · South America",
+  "subtitle": "International Conference on Machine Learning · Rio de Janeiro, Brazil",
   "symbol": "chart.xyaxis.line",
-  "official_url": "https://icml.cc/Conferences/FutureMeetings",
+  "official_url": "https://icml.cc/Conferences/2027",
   "time_zone": "America/Sao_Paulo",
   "default_event_id": "icml.paper",
   "events": [
@@ -17,7 +17,7 @@
       "compact_title": "ICML 摘要",
       "at": null,
       "date_label": "官方尚未公布",
-      "detail_label": "2027 年会址仅公布为南美洲",
+      "detail_label": "里约热内卢；主会 CFP 尚未公布",
       "symbol": "doc.text",
       "historical_key": "abstract_deadline",
       "target_year": 2027
@@ -70,12 +70,10 @@
       "id": "icml.conference",
       "title": "会议开幕",
       "compact_title": "ICML 开会",
-      "at": null,
-      "date_label": "日期尚未公布",
-      "detail_label": "南美洲 · 具体城市待公布",
-      "symbol": "building.columns.fill",
-      "historical_key": "conference_start",
-      "target_year": 2027
+      "at": "2027-07-31T23:59:59-12:00",
+      "date_label": "2027 年 7 月 31 日 23:59:59 AoE",
+      "detail_label": "北京时间 2027 年 8 月 1 日 19:59:59",
+      "symbol": "building.columns.fill"
     }
   ]
 }

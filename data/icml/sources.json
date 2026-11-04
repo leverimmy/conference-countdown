@@ -19,6 +19,38 @@
       "allow_empty": true
     },
     {
+      "id": "conference-site",
+      "url": "https://icml.cc/Conferences/2027",
+      "kind": "html",
+      "edition": 2027,
+      "discover_links": false
+    },
+    {
+      "id": "dates",
+      "url": "https://icml.cc/Conferences/2027/Dates",
+      "kind": "html",
+      "edition": 2027,
+      "discover_links": false
+    },
+    {
+      "id": "call-for-papers",
+      "url": "https://icml.cc/Conferences/2027/CallForPapers",
+      "kind": "html",
+      "edition": 2027,
+      "discover_links": false,
+      "start_text": "The ICML 2027 Call for Papers will be posted here soon.",
+      "end_text": "Successful Page Load"
+    },
+    {
+      "id": "call-for-position-papers",
+      "url": "https://icml.cc/Conferences/2027/CallForPositionPapers",
+      "kind": "html",
+      "edition": 2027,
+      "discover_links": false,
+      "start_text": "The ICML 2027 Call for Position Papers will be posted here soon.",
+      "end_text": "Successful Page Load"
+    },
+    {
       "id": "history-2022",
       "url": "https://icml.cc/Conferences/2022/Dates",
       "kind": "html",

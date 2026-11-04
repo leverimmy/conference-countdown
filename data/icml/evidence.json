@@ -8,29 +8,29 @@
       "url": "https://icml.cc/Conferences/FutureMeetings",
       "final_url": "https://icml.cc/Conferences/FutureMeetings",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:13Z",
+      "retrieved_at": "2026-11-04T01:20:09Z",
       "snippets": [
         {
           "section": "Future Meetings",
-          "text": "Future Meetings\n2027 -- South America\n2028 -- Eastern United States\nSuccessful Page Load",
-          "sha256": "cc65346e024f92ae7fd6e37180fb1b8861fb226bd7f794d9372574cf37606d1a"
+          "text": "Future Meetings\n2027 -- Rio de Janeiro, Brazil\n2028 -- Eastern United States\nSuccessful Page Load",
+          "sha256": "e6c61a49ed1eee92919f5cf8e9ce14bc53bed878bb5aee7e7518d607d88eb3ff"
         }
       ],
       "links": [
         {
-          "url": "https://icml.cc/Conferences/2026/CallForPapers",
+          "url": "https://icml.cc/Conferences/2027/CallForPapers",
           "title": "Call for Papers"
         },
         {
-          "url": "https://icml.cc/Conferences/2026/CallForPositionPapers",
+          "url": "https://icml.cc/Conferences/2027/CallForPositionPapers",
           "title": "Call for Position Papers"
         },
         {
-          "url": "https://icml.cc/Conferences/2026/Dates",
+          "url": "https://icml.cc/Conferences/2027/Dates",
           "title": "Dates"
         }
       ],
-      "sha256": "68d17d11ada7183e49194430c1d0bd4e6cefda35ffdeeef02ad2307f64b84d66"
+      "sha256": "5ff2a1dc761eb6be8c4657069b513b9ba5825201d60e5f67e64fa84f3c6639ee"
     },
     "history-2022": {
       "extractor": "date-context-v1",
@@ -38,7 +38,7 @@
       "url": "https://icml.cc/Conferences/2022/Dates",
       "final_url": "https://icml.cc/Conferences/2022/Dates",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:15Z",
+      "retrieved_at": "2026-11-04T01:20:09Z",
       "snippets": [
         {
           "section": "ICML 2022 Meeting Dates",
@@ -80,7 +80,7 @@
       "url": "https://icml.cc/Conferences/2023/Dates",
       "final_url": "https://icml.cc/Conferences/2023/Dates",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:15Z",
+      "retrieved_at": "2026-11-04T01:20:10Z",
       "snippets": [
         {
           "section": "ICML 2023 Meeting Dates",
@@ -127,7 +127,7 @@
       "url": "https://icml.cc/Conferences/2024/Dates",
       "final_url": "https://icml.cc/Conferences/2024/Dates",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:15Z",
+      "retrieved_at": "2026-11-04T01:20:10Z",
       "snippets": [
         {
           "section": "ICML 2024 Meeting Dates",
@@ -179,7 +179,7 @@
       "url": "https://icml.cc/Conferences/2025/Dates",
       "final_url": "https://icml.cc/Conferences/2025/Dates",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:15Z",
+      "retrieved_at": "2026-11-04T01:20:10Z",
       "snippets": [
         {
           "section": "ICML 2025 Meeting Dates",
@@ -231,7 +231,7 @@
       "url": "https://icml.cc/Conferences/2026/Dates",
       "final_url": "https://icml.cc/Conferences/2026/Dates",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:15Z",
+      "retrieved_at": "2026-11-04T01:20:10Z",
       "snippets": [
         {
           "section": "ICML 2026 Meeting Dates",
@@ -282,11 +282,125 @@
       "config_sha256": "e250101ae022ed95d16ab1675f4190c5d93e7fe96475e55260f683f7215f14e3",
       "url": "https://api2.openreview.net/groups?id=ICML.cc/2027/Conference",
       "final_url": "https://api2.openreview.net/groups?id=ICML.cc/2027/Conference",
-      "status": 404,
-      "retrieved_at": "2026-10-12T04:59:15Z",
-      "snippets": [],
+      "status": 200,
+      "retrieved_at": "2026-11-04T01:20:08Z",
+      "snippets": [
+        {
+          "section": "/groups/0/cdate",
+          "text": "{\"path\": \"/groups/0/cdate\", \"value\": 1792437729838}\nUTC: 2026-10-19T19:22:09.838000+00:00",
+          "sha256": "2c422dd36c18ae810285f2189ca082798b7874a7d7349862e17365fe72afb4b6"
+        },
+        {
+          "section": "/groups/0/content/start_date",
+          "text": "{\"path\": \"/groups/0/content/start_date\", \"value\": 1817046000000}\nUTC: 2027-07-31T15:00:00+00:00",
+          "sha256": "b47e6a08f291fc2b2b5f61ff050fed40d9dc7ba6a1f353828ecaab9319271222"
+        },
+        {
+          "section": "/groups/0/mdate",
+          "text": "{\"path\": \"/groups/0/mdate\", \"value\": 1793684097348}\nUTC: 2026-11-03T05:34:57.348000+00:00",
+          "sha256": "76ecd621cb56408a5989143bf5d44f166cb3feff09cf8ba683c5be46cf180221"
+        },
+        {
+          "section": "/groups/0/tcdate",
+          "text": "{\"path\": \"/groups/0/tcdate\", \"value\": 1792437729838}\nUTC: 2026-10-19T19:22:09.838000+00:00",
+          "sha256": "0f4e8440277907772e75ca111edd78456cb26ed6ca4f54b8d343f3f60977626f"
+        },
+        {
+          "section": "/groups/0/tmdate",
+          "text": "{\"path\": \"/groups/0/tmdate\", \"value\": 1793684097348}\nUTC: 2026-11-03T05:34:57.348000+00:00",
+          "sha256": "17317ff6870bc331d7a553e33c2bca31c51e0f685a2981d82ec83b09a0d958e2"
+        }
+      ],
       "links": [],
-      "sha256": "7bb089c1b3c75ad430d9efb915f608c489721800f923ca50158e9fe5bc73fb54"
+      "sha256": "99de57373b2a83cf335dd2ab83dfe8f5a82b7f467e0d7ced05f9ad21d9dc2c0d"
+    },
+    "conference-site": {
+      "extractor": "date-context-v1",
+      "config_sha256": "4036a2cde1b4b2f2bbc75360ac5e368629067c4f47afe39013fe3df6b626a69c",
+      "url": "https://icml.cc/Conferences/2027",
+      "final_url": "https://icml.cc/Conferences/2027",
+      "status": 200,
+      "retrieved_at": "2026-11-04T01:21:00Z",
+      "snippets": [
+        {
+          "section": "ICML 2027",
+          "text": "Forty-Fourth International Conference on Machine Learning\nRio de Janeiro, Brazil July 31 – August 6, 2027 Call for Papers Dates ICML 2026\nShare Event",
+          "sha256": "b52de828291b731c4d8e436a699392d2af7aa19721a611b9a6afad7c00cb71b9"
+        },
+        {
+          "section": "Latest Announcements",
+          "text": "Stay updated with conference news\nICML 2027 dates and location confirmed: Riocentro, Rio de Janeiro, Brazil, July 31 – August 6, 2027 (July 31: Expo Day; August 1: Tutorials; August 2–4: Main Conference; August 5–6: Workshops).\nThe ICML 2027 Call for Papers will be posted soon.",
+          "sha256": "880ef4d6b88e2b9d47b80d0a5c4b0d837c612f8d20ab32fdb8dada3d04b28dee"
+        },
+        {
+          "section": "Latest ICML Blog Entries",
+          "text": "Socials at ICML 2026\nJul 02, 2026\nICML 2026 Registration Update: Capacity Limits and What Attendees Need to Know\nMay 24, 2026\nAnnouncing the ICML 2026 Invited Talks",
+          "sha256": "1829b71b1b515780445819dbf2e534ffabb3abdc377160547caac23c51f9893a"
+        },
+        {
+          "section": "Latest ICML Blog Entries",
+          "text": "ICML 2026 Lay Summaries\nMay 08, 2026",
+          "sha256": "a0c0aa53a532ce852b7833ebf9e134329e5050c9d5a3f79671fbf5fefe472777"
+        },
+        {
+          "section": "Important Dates",
+          "text": "Important Dates",
+          "sha256": "96345edc68e820b696aab0d3d9d04e2316fbea817b178a248ee30a01c47d507c"
+        }
+      ],
+      "links": [],
+      "sha256": "f3fa0d485473a519955d0e4fe26b7c7f16758d84a10decdc05c2d6260d9b6cbc"
+    },
+    "dates": {
+      "extractor": "date-context-v1",
+      "config_sha256": "34e68ef5fba691010a5dd55578baaea061db31ba57ad51c6e3f00e7e988a848a",
+      "url": "https://icml.cc/Conferences/2027/Dates",
+      "final_url": "https://icml.cc/Conferences/2027/Dates",
+      "status": 200,
+      "retrieved_at": "2026-11-04T01:21:00Z",
+      "snippets": [
+        {
+          "section": "ICML 2027 Meeting Dates",
+          "text": "ICML 2027 Meeting Dates\nExpo Day | Sat Jul 31st\nTutorials | Sun Aug 1st\nMain Conference | Mon Aug 2nd through Wed the 4th\nWorkshops | Thu Aug 5th through Fri the 6th\nYour time zone is: Conference local time zone",
+          "sha256": "b78222cf6c57ad65a1e119c195ae7d173944c48745c0ecda28a012e1a9c0ceb5"
+        }
+      ],
+      "links": [],
+      "sha256": "ea3ded1f3ecdbf17d56667f73ce82a7c936f7ca27ea840bf17022c9c3ab7de56"
+    },
+    "call-for-papers": {
+      "extractor": "date-context-v1",
+      "config_sha256": "f05b85dee70aaee8c3ea18b5899d13484dc741cadff192813e0f651b174df7d9",
+      "url": "https://icml.cc/Conferences/2027/CallForPapers",
+      "final_url": "https://icml.cc/Conferences/2027/CallForPapers",
+      "status": 200,
+      "retrieved_at": "2026-11-04T01:23:14Z",
+      "snippets": [
+        {
+          "section": "ICML 2027 Call for Papers",
+          "text": "The ICML 2027 Call for Papers will be posted here soon.",
+          "sha256": "4b3184b670e17d3d3e919dc0f5dddf728a1a72d4242c895989121ce93c614f54"
+        }
+      ],
+      "links": [],
+      "sha256": "71db8380d9fc29ad3bfecbf2c2e71ff01422104690ecb734acc36c28ce168dfe"
+    },
+    "call-for-position-papers": {
+      "extractor": "date-context-v1",
+      "config_sha256": "7009d6ee9e6c27f435a13a9f2c2ea4a570aadadf4544cfce6ab001384cf4ec21",
+      "url": "https://icml.cc/Conferences/2027/CallForPositionPapers",
+      "final_url": "https://icml.cc/Conferences/2027/CallForPositionPapers",
+      "status": 200,
+      "retrieved_at": "2026-11-04T01:23:14Z",
+      "snippets": [
+        {
+          "section": "ICML 2027 Call for Position Papers",
+          "text": "The ICML 2027 Call for Position Papers will be posted here soon.",
+          "sha256": "25a09f34441074de574988c43e36b7dbd35cdd74db9ae7382d10943d46846a82"
+        }
+      ],
+      "links": [],
+      "sha256": "491c67e7b7c15fe48a34bad248ba41b449483d10d7d405a9b5b2ee310a1a4762"
     }
   },
   "claims": {
@@ -295,66 +409,78 @@
       "status": "predicted",
       "evidence": [
         {
-          "source": "future-meetings",
-          "snippet_sha256": "cc65346e024f92ae7fd6e37180fb1b8861fb226bd7f794d9372574cf37606d1a"
+          "source": "call-for-papers",
+          "snippet_sha256": "4b3184b670e17d3d3e919dc0f5dddf728a1a72d4242c895989121ce93c614f54"
         }
       ],
-      "note": "2026-10-02 核对：官方 Future Meetings 对 2027 年只列出 South America，OpenReview 对应会场尚未建立；本轮未找到该届主会的确切日程。"
+      "note": "2026-11-04 核对：ICML 官网已公布里约热内卢及 2027-07-31 至 08-06 的完整会期；主会 CFP 页面仍写明 will be posted here soon，未公布摘要、全文、评审、作者回复或录用通知日期。OpenReview 的创建和修改时间不是这些事件的日程。"
     },
     "current/icml.paper": {
       "value": null,
       "status": "predicted",
       "evidence": [
         {
-          "source": "future-meetings",
-          "snippet_sha256": "cc65346e024f92ae7fd6e37180fb1b8861fb226bd7f794d9372574cf37606d1a"
+          "source": "call-for-papers",
+          "snippet_sha256": "4b3184b670e17d3d3e919dc0f5dddf728a1a72d4242c895989121ce93c614f54"
         }
       ],
-      "note": "2026-10-02 核对：官方 Future Meetings 对 2027 年只列出 South America，OpenReview 对应会场尚未建立；本轮未找到该届主会的确切日程。"
+      "note": "2026-11-04 核对：ICML 官网已公布里约热内卢及 2027-07-31 至 08-06 的完整会期；主会 CFP 页面仍写明 will be posted here soon，未公布摘要、全文、评审、作者回复或录用通知日期。OpenReview 的创建和修改时间不是这些事件的日程。"
     },
     "current/icml.review": {
       "value": null,
       "status": "predicted",
       "evidence": [
         {
-          "source": "future-meetings",
-          "snippet_sha256": "cc65346e024f92ae7fd6e37180fb1b8861fb226bd7f794d9372574cf37606d1a"
+          "source": "call-for-papers",
+          "snippet_sha256": "4b3184b670e17d3d3e919dc0f5dddf728a1a72d4242c895989121ce93c614f54"
         }
       ],
-      "note": "2026-10-02 核对：官方 Future Meetings 对 2027 年只列出 South America，OpenReview 对应会场尚未建立；本轮未找到该届主会的确切日程。"
+      "note": "2026-11-04 核对：ICML 官网已公布里约热内卢及 2027-07-31 至 08-06 的完整会期；主会 CFP 页面仍写明 will be posted here soon，未公布摘要、全文、评审、作者回复或录用通知日期。OpenReview 的创建和修改时间不是这些事件的日程。"
     },
     "current/icml.rebuttal": {
       "value": null,
       "status": "predicted",
       "evidence": [
         {
-          "source": "future-meetings",
-          "snippet_sha256": "cc65346e024f92ae7fd6e37180fb1b8861fb226bd7f794d9372574cf37606d1a"
+          "source": "call-for-papers",
+          "snippet_sha256": "4b3184b670e17d3d3e919dc0f5dddf728a1a72d4242c895989121ce93c614f54"
         }
       ],
-      "note": "2026-10-02 核对：官方 Future Meetings 对 2027 年只列出 South America，OpenReview 对应会场尚未建立；本轮未找到该届主会的确切日程。"
+      "note": "2026-11-04 核对：ICML 官网已公布里约热内卢及 2027-07-31 至 08-06 的完整会期；主会 CFP 页面仍写明 will be posted here soon，未公布摘要、全文、评审、作者回复或录用通知日期。OpenReview 的创建和修改时间不是这些事件的日程。"
     },
     "current/icml.decision": {
       "value": null,
       "status": "predicted",
       "evidence": [
         {
-          "source": "future-meetings",
-          "snippet_sha256": "cc65346e024f92ae7fd6e37180fb1b8861fb226bd7f794d9372574cf37606d1a"
+          "source": "call-for-papers",
+          "snippet_sha256": "4b3184b670e17d3d3e919dc0f5dddf728a1a72d4242c895989121ce93c614f54"
         }
       ],
-      "note": "2026-10-02 核对：官方 Future Meetings 对 2027 年只列出 South America，OpenReview 对应会场尚未建立；本轮未找到该届主会的确切日程。"
+      "note": "2026-11-04 核对：ICML 官网已公布里约热内卢及 2027-07-31 至 08-06 的完整会期；主会 CFP 页面仍写明 will be posted here soon，未公布摘要、全文、评审、作者回复或录用通知日期。OpenReview 的创建和修改时间不是这些事件的日程。"
     },
     "current/icml.conference": {
-      "value": null,
-      "status": "predicted",
+      "value": "2027-07-31T23:59:59-12:00",
+      "status": "date_only",
       "evidence": [
         {
-          "source": "future-meetings",
-          "snippet_sha256": "cc65346e024f92ae7fd6e37180fb1b8861fb226bd7f794d9372574cf37606d1a"
+          "source": "conference-site",
+          "snippet_sha256": "880ef4d6b88e2b9d47b80d0a5c4b0d837c612f8d20ab32fdb8dada3d04b28dee",
+          "quote": "ICML 2027 dates and location confirmed: Riocentro, Rio de Janeiro, Brazil, July 31 – August 6, 2027 (July 31: Expo Day; August 1: Tutorials; August 2–4: Main Conference; August 5–6: Workshops).",
+          "highlights": [
+            "July 31 – August 6, 2027"
+          ]
+        },
+        {
+          "source": "dates",
+          "snippet_sha256": "b78222cf6c57ad65a1e119c195ae7d173944c48745c0ecda28a012e1a9c0ceb5",
+          "quote": "Expo Day | Sat Jul 31st",
+          "highlights": [
+            "Jul 31st"
+          ]
         }
       ],
-      "note": "2026-10-02 核对：官方 Future Meetings 对 2027 年只列出 South America，OpenReview 对应会场尚未建立；本轮未找到该届主会的确切日程。"
+      "note": "2026-11-04 核对：ICML 2027 官网及日期页确认会议在 Riocentro（巴西里约热内卢）举行，完整会期为 2027-07-31 至 08-06，含 Expo、教程、主会和 Workshops。按完整会期首日采用 2027-07-31，不缩窄为 08-02 的主会首日；官网未给出开幕具体时刻。批准后按默认 23:59:59 AoE（UTC−12）计时，这一时刻不是官网公告。 时刻按默认 23:59:59 AoE（UTC−12）计时。"
     },
     "history/2022/abstract_deadline": {
       "value": "2022-01-20",
@@ -719,5 +845,191 @@
       ],
       "note": "会期包含该页列出的 Expo、教程、主会及研讨会。"
     }
-  }
+  },
+  "decisions": [
+    {
+      "target": "current/icml.conference",
+      "action": "accept",
+      "reviewed_at": "2026-10-21T03:00:17Z",
+      "reason": "用户在本地对话中确认「审核均批准」。2026-10-21 核对：新建立的 OpenReview ICML 2027 会场在 content/start_date 中记录 1817046000000，即 2027-07-31 15:00 UTC。此值仅来自会场后台配置，可能是占位值；ICML 官网仍只公告 South America，2027 届官网页面返回 404，没有日历会期或当地时区的正式公告。候选保留原始 UTC 时间，不推断为当地开幕日，也不将创建或修改时间当作会议日期。",
+      "previous_value": null,
+      "proposal": {
+        "value": "2027-07-31T15:00:00+00:00",
+        "status": "supported",
+        "display": {
+          "date_label": "OpenReview：2027 年 7 月 31 日 15:00 UTC",
+          "detail_label": "仅后台配置时间；官网尚未公告会期"
+        },
+        "note": "2026-10-21 核对：新建立的 OpenReview ICML 2027 会场在 content/start_date 中记录 1817046000000，即 2027-07-31 15:00 UTC。此值仅来自会场后台配置，可能是占位值；ICML 官网仍只公告 South America，2027 届官网页面返回 404，没有日历会期或当地时区的正式公告。候选保留原始 UTC 时间，不推断为当地开幕日，也不将创建或修改时间当作会议日期。",
+        "evidence": [
+          {
+            "source": "openreview",
+            "snippet_sha256": "b47e6a08f291fc2b2b5f61ff050fed40d9dc7ba6a1f353828ecaab9319271222",
+            "quote": "{\"path\": \"/groups/0/content/start_date\", \"value\": 1817046000000}\nUTC: 2027-07-31T15:00:00+00:00",
+            "highlights": [
+              "2027-07-31T15:00:00+00:00"
+            ]
+          },
+          {
+            "source": "future-meetings",
+            "snippet_sha256": "cc65346e024f92ae7fd6e37180fb1b8861fb226bd7f794d9372574cf37606d1a"
+          }
+        ]
+      },
+      "proposal_sha256": "76577ace904d5e2c5f12a5e80538170b59c3f4db53d9da9d47ffbfdf4ca8308b",
+      "undo": {
+        "before": {
+          "record": {
+            "id": "icml.conference",
+            "title": "会议开幕",
+            "compact_title": "ICML 开会",
+            "at": null,
+            "date_label": "日期尚未公布",
+            "detail_label": "南美洲 · 具体城市待公布",
+            "symbol": "building.columns.fill",
+            "historical_key": "conference_start",
+            "target_year": 2027
+          },
+          "claim": {
+            "value": null,
+            "status": "newly_announced",
+            "evidence": [
+              {
+                "source": "openreview",
+                "snippet_sha256": "b47e6a08f291fc2b2b5f61ff050fed40d9dc7ba6a1f353828ecaab9319271222",
+                "quote": "{\"path\": \"/groups/0/content/start_date\", \"value\": 1817046000000}\nUTC: 2027-07-31T15:00:00+00:00",
+                "highlights": [
+                  "2027-07-31T15:00:00+00:00"
+                ]
+              },
+              {
+                "source": "future-meetings",
+                "snippet_sha256": "cc65346e024f92ae7fd6e37180fb1b8861fb226bd7f794d9372574cf37606d1a"
+              }
+            ],
+            "note": "2026-10-21 核对：新建立的 OpenReview ICML 2027 会场在 content/start_date 中记录 1817046000000，即 2027-07-31 15:00 UTC。此值仅来自会场后台配置，可能是占位值；ICML 官网仍只公告 South America，2027 届官网页面返回 404，没有日历会期或当地时区的正式公告。候选保留原始 UTC 时间，不推断为当地开幕日，也不将创建或修改时间当作会议日期。",
+            "candidate": {
+              "value": "2027-07-31T15:00:00+00:00",
+              "status": "supported",
+              "display": {
+                "date_label": "OpenReview：2027 年 7 月 31 日 15:00 UTC",
+                "detail_label": "仅后台配置时间；官网尚未公告会期"
+              },
+              "note": "2026-10-21 核对：新建立的 OpenReview ICML 2027 会场在 content/start_date 中记录 1817046000000，即 2027-07-31 15:00 UTC。此值仅来自会场后台配置，可能是占位值；ICML 官网仍只公告 South America，2027 届官网页面返回 404，没有日历会期或当地时区的正式公告。候选保留原始 UTC 时间，不推断为当地开幕日，也不将创建或修改时间当作会议日期。",
+              "evidence": [
+                {
+                  "source": "openreview",
+                  "snippet_sha256": "b47e6a08f291fc2b2b5f61ff050fed40d9dc7ba6a1f353828ecaab9319271222",
+                  "quote": "{\"path\": \"/groups/0/content/start_date\", \"value\": 1817046000000}\nUTC: 2027-07-31T15:00:00+00:00",
+                  "highlights": [
+                    "2027-07-31T15:00:00+00:00"
+                  ]
+                },
+                {
+                  "source": "future-meetings",
+                  "snippet_sha256": "cc65346e024f92ae7fd6e37180fb1b8861fb226bd7f794d9372574cf37606d1a"
+                }
+              ]
+            }
+          }
+        },
+        "after_sha256": "a083a6e788adcfb574dd5904a73abd3bd03875dbf88db471bc46c257abf49e6d",
+        "guard_sha256": "b8a3a1d3a566ff5d17fd73dd00a897440512ff1e3cbfe4dbaa3196f4673b72ba",
+        "sha256": "b29c9a259d5538972ac770e0bdf7f4c8c6dfb6cee865ebac92e52c951a0ecd18"
+      }
+    },
+    {
+      "target": "current/icml.conference",
+      "action": "accept",
+      "reviewed_at": "2026-11-04T01:26:05Z",
+      "reason": "",
+      "previous_value": "2027-07-31T15:00:00+00:00",
+      "proposal": {
+        "value": "2027-07-31",
+        "status": "date_only",
+        "evidence": [
+          {
+            "source": "conference-site",
+            "snippet_sha256": "880ef4d6b88e2b9d47b80d0a5c4b0d837c612f8d20ab32fdb8dada3d04b28dee",
+            "quote": "ICML 2027 dates and location confirmed: Riocentro, Rio de Janeiro, Brazil, July 31 – August 6, 2027 (July 31: Expo Day; August 1: Tutorials; August 2–4: Main Conference; August 5–6: Workshops).",
+            "highlights": [
+              "July 31 – August 6, 2027"
+            ]
+          },
+          {
+            "source": "dates",
+            "snippet_sha256": "b78222cf6c57ad65a1e119c195ae7d173944c48745c0ecda28a012e1a9c0ceb5",
+            "quote": "Expo Day | Sat Jul 31st",
+            "highlights": [
+              "Jul 31st"
+            ]
+          }
+        ],
+        "note": "2026-11-04 核对：ICML 2027 官网及日期页确认会议在 Riocentro（巴西里约热内卢）举行，完整会期为 2027-07-31 至 08-06，含 Expo、教程、主会和 Workshops。按完整会期首日采用 2027-07-31，不缩窄为 08-02 的主会首日；官网未给出开幕具体时刻。批准后按默认 23:59:59 AoE（UTC−12）计时，这一时刻不是官网公告。"
+      },
+      "proposal_sha256": "a11b0e0af44642cd22c288f19c5473f25744431e283ddd25a0833fd6b0c6b14e",
+      "undo": {
+        "before": {
+          "record": {
+            "id": "icml.conference",
+            "title": "会议开幕",
+            "compact_title": "ICML 开会",
+            "at": "2027-07-31T15:00:00+00:00",
+            "date_label": "OpenReview：2027 年 7 月 31 日 15:00 UTC",
+            "detail_label": "仅后台配置时间；官网尚未公告会期",
+            "symbol": "building.columns.fill"
+          },
+          "claim": {
+            "value": "2027-07-31T15:00:00+00:00",
+            "status": "conflict",
+            "evidence": [
+              {
+                "source": "openreview",
+                "snippet_sha256": "b47e6a08f291fc2b2b5f61ff050fed40d9dc7ba6a1f353828ecaab9319271222",
+                "quote": "{\"path\": \"/groups/0/content/start_date\", \"value\": 1817046000000}\nUTC: 2027-07-31T15:00:00+00:00",
+                "highlights": [
+                  "2027-07-31T15:00:00+00:00"
+                ]
+              },
+              {
+                "source": "future-meetings",
+                "snippet_sha256": "e6c61a49ed1eee92919f5cf8e9ce14bc53bed878bb5aee7e7518d607d88eb3ff",
+                "quote": "2027 -- Rio de Janeiro, Brazil",
+                "highlights": [
+                  "2027 -- Rio de Janeiro, Brazil"
+                ]
+              }
+            ],
+            "note": "2026-11-04 核对：原记录为此前审核采用的 OpenReview 后台配置 2027-07-31 15:00 UTC，并非官网公布的开幕时刻。官网现已确认完整会期为 2027 年 7 月 31 日至 8 月 6 日，7 月 31 日为 Expo Day，8 月 1 日为教程、8 月 2–4 日为主会、8 月 5–6 日为 Workshops。候选使用完整会期首日，待确认后替换后台配置时间；官网未公布具体时刻。",
+            "candidate": {
+              "value": "2027-07-31",
+              "status": "date_only",
+              "evidence": [
+                {
+                  "source": "conference-site",
+                  "snippet_sha256": "880ef4d6b88e2b9d47b80d0a5c4b0d837c612f8d20ab32fdb8dada3d04b28dee",
+                  "quote": "ICML 2027 dates and location confirmed: Riocentro, Rio de Janeiro, Brazil, July 31 – August 6, 2027 (July 31: Expo Day; August 1: Tutorials; August 2–4: Main Conference; August 5–6: Workshops).",
+                  "highlights": [
+                    "July 31 – August 6, 2027"
+                  ]
+                },
+                {
+                  "source": "dates",
+                  "snippet_sha256": "b78222cf6c57ad65a1e119c195ae7d173944c48745c0ecda28a012e1a9c0ceb5",
+                  "quote": "Expo Day | Sat Jul 31st",
+                  "highlights": [
+                    "Jul 31st"
+                  ]
+                }
+              ],
+              "note": "2026-11-04 核对：ICML 2027 官网及日期页确认会议在 Riocentro（巴西里约热内卢）举行，完整会期为 2027-07-31 至 08-06，含 Expo、教程、主会和 Workshops。按完整会期首日采用 2027-07-31，不缩窄为 08-02 的主会首日；官网未给出开幕具体时刻。批准后按默认 23:59:59 AoE（UTC−12）计时，这一时刻不是官网公告。"
+            }
+          }
+        },
+        "after_sha256": "d2481c6006fbb8cab783905f46e76688fbb257f78a71f1e15627ecc89a13e881",
+        "guard_sha256": "95e31be0757f81f1c91c2b4d9e8e7b41e7da01577826e1097434eb5ddedd8439",
+        "sha256": "ddd56b6b77b8891c4a9702ec36db7312ef5a441944dffa217e6e2dcedaace0bf"
+      }
+    }
+  ]
 }

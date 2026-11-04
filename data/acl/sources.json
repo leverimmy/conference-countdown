@@ -14,7 +14,7 @@
       "url": "https://www.aclweb.org/portal/",
       "kind": "html",
       "edition": 2027,
-      "discover_links": true
+      "discover_links": false
     },
     {
       "id": "arr-dates",

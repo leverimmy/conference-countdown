@@ -10,6 +10,20 @@
       "discover_links": true
     },
     {
+      "id": "important-dates",
+      "url": "https://2027.ieeeicme.org/about/important-dates",
+      "kind": "html",
+      "edition": 2027,
+      "discover_links": false
+    },
+    {
+      "id": "call-for-papers",
+      "url": "https://ieee-cas.org/files/ieeecass/2026-10/icme27-cfp_web-05.pdf",
+      "kind": "pdf",
+      "edition": 2027,
+      "discover_links": false
+    },
+    {
       "id": "history-2022",
       "url": "https://2022.ieeeicme.org/important-dates.html",
       "kind": "html",

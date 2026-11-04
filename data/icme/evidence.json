@@ -8,7 +8,7 @@
       "url": "https://2022.ieeeicme.org/important-dates.html",
       "final_url": "https://2022.ieeeicme.org/important-dates.html",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:10Z",
+      "retrieved_at": "2026-11-04T01:20:07Z",
       "snippets": [
         {
           "section": "Important Dates",
@@ -30,7 +30,7 @@
       "url": "https://www.2023.ieeeicme.org/events.icmsaust.com.au/ieeeicme2023/general-calls.html",
       "final_url": "https://www.2023.ieeeicme.org/events.icmsaust.com.au/ieeeicme2023/general-calls.html",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:10Z",
+      "retrieved_at": "2026-11-04T01:20:07Z",
       "snippets": [
         {
           "section": "General Calls",
@@ -62,7 +62,7 @@
       "url": "https://ieee-cas.org/event/conference/2024-ieee-international-conference-multimedia-and-expo",
       "final_url": "https://ieee-cas.org/event/conference/2024-ieee-international-conference-multimedia-and-expo",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:12Z",
+      "retrieved_at": "2026-11-04T01:20:07Z",
       "snippets": [
         {
           "section": "2024 IEEE International Conference on Multimedia and Expo",
@@ -84,7 +84,7 @@
       "url": "https://ieee-cas.org/files/ieeecass/2024-07/ICME-2025_Call-for-Papers.pdf",
       "final_url": "https://ieee-cas.org/files/ieeecass/2024-07/ICME-2025_Call-for-Papers.pdf",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:10Z",
+      "retrieved_at": "2026-11-04T01:20:06Z",
       "snippets": [
         {
           "section": "PDF",
@@ -111,7 +111,7 @@
       "url": "https://ieee-cas.org/files/ieeecass/2025-12/icme-2026-cfp.pdf",
       "final_url": "https://ieee-cas.org/files/ieeecass/2025-12/icme-2026-cfp.pdf",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:10Z",
+      "retrieved_at": "2026-11-04T01:20:06Z",
       "snippets": [
         {
           "section": "PDF",
@@ -153,40 +153,171 @@
       "url": "https://ieee-cas.org/event/conference/2027-ieee-international-conference-multimedia-expo-icme",
       "final_url": "https://ieee-cas.org/event/conference/2027-ieee-international-conference-multimedia-expo-icme",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:11Z",
+      "retrieved_at": "2026-11-04T01:20:05Z",
       "snippets": [
         {
           "section": "2027 IEEE International Conference on Multimedia & Expo (ICME)",
           "text": "Date\n13 July 2027 – 17 July 2027\nGeographic Location",
           "sha256": "c7e77a6db5de34d6ef82c5320db996b9d285a361fc872388b464d2a1bdcd06fa"
+        },
+        {
+          "section": "Event Menu",
+          "text": "Description\nThe 2027 IEEE International Conference on Multimedia and Expo (ICME 2027) will take place July 13–17, 2027, in Xiamen, China. Established in 2000, ICME is the flagship multimedia conference jointly sponsored by four IEEE societies. The conference will feature high-quality oral and poster presentations, plenary talks, tutorials, workshops, special sessions, grand challenges, demonstrations, and industry programs, bringing together researchers and professionals to share the latest advancements in multimedia technologies.\nGeneral Chair(s)",
+          "sha256": "2350fcc76f840e5fe78be0d207ec95e8c0c972e6217c4182d9e4ffa0053c53b2"
+        },
+        {
+          "section": "ICME 2027 CFP.pdf",
+          "text": "Deadline:\n30 Dec 2026",
+          "sha256": "f8c5c3d70eb8da9d61266b533bd4255c7e91cab3d377538c2d34dd43358fbf1a"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://ieee-cas.org/files/ieeecass/2026-10/icme27-cfp_web-05.pdf",
+          "title": "ICME 2027 CFP.pdf"
+        }
+      ],
+      "sha256": "9578e5a45b83f840a7c500fe2b9196d0dcce13281f360def49d334f616b5583e"
+    },
+    "call-for-papers": {
+      "extractor": "date-context-v1",
+      "config_sha256": "baed5336918fc08caa99d7706e53abca108ac889dc7ef07ca4f5764c6ca7b988",
+      "url": "https://ieee-cas.org/files/ieeecass/2026-10/icme27-cfp_web-05.pdf",
+      "final_url": "https://ieee-cas.org/files/ieeecass/2026-10/icme27-cfp_web-05.pdf",
+      "status": 200,
+      "retrieved_at": "2026-11-04T01:20:06Z",
+      "snippets": [
+        {
+          "section": "PDF",
+          "text": "CALL FOR PAPERS\nThe IEEE International Conference on Multimedia and Expo ICME 2027 will be held in Xiamen, China, from July 13\nto July 17, 2027. Since its launch in 2000, ICME has been the flagship multimedia conference jointly sponsored\nby four IEEE societies. The conference will feature high-quality oral and poster sessions, plenary talks, tutorials,",
+          "sha256": "c79bf0582452388ed76cfd2977988163a951dca7b08b08f09f213bea4d8e0e12"
+        },
+        {
+          "section": "PDF",
+          "text": "Calendar IMPORTANT DATES\nNovember 27, 2026\nSpecial Session proposals\nNovember 27, 2026\nWorkshop proposals\nDecember 4, 2026\nTutorial proposals\nDecember 18, 2026",
+          "sha256": "d6ae5277d654f115633ede920d35582da4dcf69cfd4c17829c5f2806defac4cc"
+        },
+        {
+          "section": "PDF",
+          "text": "Grand Challenge\nproposals\nDecember 30, 2026 AOE\nRegular Paper Submissions\nincluding Special Sessions\nMarch 24, 2027\nRegular Paper Acceptance\nNotification",
+          "sha256": "c11300969bfe522233a99f464703b6333f2e2fe491070bd2047e6dd55e68796e"
+        },
+        {
+          "section": "PDF",
+          "text": "April 16, 2027\nPanel proposals\nApril 16, 2027\nDemo proposals\nApril 23, 2027\nIndustry Technology",
+          "sha256": "b6c190ce923d29beb61a73330890cf927070bf51c9f51331b72378bf15334f40"
         }
       ],
       "links": [],
-      "sha256": "f24e4a90bb52697da0639b8af7dbb7579c94d18b132bc440f96fa96fb2180a8d"
+      "sha256": "007954d944eaf4fd2b20fa018025a100f945c46939a0d57b0d06d06c3809b7b5"
+    },
+    "important-dates": {
+      "extractor": "date-context-v1",
+      "config_sha256": "e7d6370ae600ce884aa64ad34a3eaa5073ed302941abb7e94f385c9888f85266",
+      "url": "https://2027.ieeeicme.org/about/important-dates",
+      "final_url": "https://2027.ieeeicme.org/about/important-dates",
+      "status": 200,
+      "retrieved_at": "2026-11-04T01:20:09Z",
+      "snippets": [
+        {
+          "section": "Important Dates",
+          "text": "Important Dates\nNov 27, 2026\nSpecial Session proposal submission deadline\n11:59 p.m. Anywhere on Earth (AoE)\nNov 27, 2026\nWorkshop Proposal Deadline\nDec 04, 2026\nTutorial Proposal Deadline",
+          "sha256": "76ca75e472da222f8876b0ae0384452b40ea782d393ab5f41f8e45c793be02ed"
+        },
+        {
+          "section": "Important Dates",
+          "text": "All submissions are due AOE (Anywhere on Earth)\nDec 14, 2026\nSpecial Session proposal acceptance notification\nDec 14, 2026\nWorkshop Proposal Acceptance Notification\nDec 16, 2026\nTutorial Proposal Acceptance Notification\nDec 18, 2026",
+          "sha256": "236c071937d0ae24bc99ac307196453d74f5b048c03121525a3ebd4d951da692"
+        },
+        {
+          "section": "Important Dates",
+          "text": "Grand Challenge Proposal Deadline\nDec 30, 2026\nRegular Paper Submission Deadline\n(Including Special Sessions)\nJan 09, 2027\nGrand Challenge Proposal Acceptance Notification\nFeb 26, 2027\nAuthor Rebuttal Starts",
+          "sha256": "5d4b654e90aa209ea6e1adfd1fcf92ca4cd7fd61d2adc712a23bb145028daa74"
+        },
+        {
+          "section": "Important Dates",
+          "text": "Mar 04, 2027\nAuthor Rebuttal Ends\nMar 24, 2027\nRegular Paper Acceptance Notification\nApr 02, 2027\nRegistration Opens\nApr 09, 2027\nWorkshop Paper Submission Deadline",
+          "sha256": "c144c870344f957ab762d664ec055543e1ddfe12ec7c8b94b13205468ab89163"
+        },
+        {
+          "section": "Important Dates",
+          "text": "Apr 16, 2027\nDemo Proposal Deadline\nApr 16, 2027\nPanel Proposal Deadline\nAll submissions are due 11:59 PM Pacific time.\nApr 23, 2027\nIndustry Expo Proposal Deadline\nApr 23, 2027",
+          "sha256": "d537afc7745eed6a8453469283724f1837466cdbf578b51e1fc1c8ed45d359af"
+        },
+        {
+          "section": "Important Dates",
+          "text": "Industry Technology Workshop Proposal Deadline\nMay 05, 2027\nWorkshop Paper Acceptance Notification\nMay 07, 2027\nGrand Challenge Final Results / Technical Report Deadline\nMay 07, 2027\nPanel / Demo / Industry Proposal Acceptance Notification\nMay 10, 2027",
+          "sha256": "ea7861fdfcbb61aebf0c72d189a29c765e123e26add385e8384578fc4b5c10e1"
+        },
+        {
+          "section": "Important Dates",
+          "text": "Regular Paper Author Registration Deadline\nMay 10, 2027\nRegular Paper Camera-Ready Submission Deadline\nMay 12, 2027\nGrand Challenge Paper Acceptance Notification\nMay 20, 2027\nWorkshop / Demo / Grand Challenge Camera-Ready Submission Deadline\nMay 31, 2027",
+          "sha256": "0ad6d8d2750eed38dea9434c6163b6ad2d9d21a668f9bd9bd21473ca12838c22"
+        },
+        {
+          "section": "Important Dates",
+          "text": "Workshop / Demo / Grand Challenge Author Registration Deadline\nJun 05, 2027\nAdvance Registration Deadline\nJul 13, 2027 — Jul 17, 2027\nICME 2027",
+          "sha256": "933a7a5364d27d6e2c9cbe262e6eb48117e3a3a895b4296f43969e08f38b7566"
+        }
+      ],
+      "links": [],
+      "sha256": "a411a2e5e756be922ad445cb4ff63400db87b6685a200f891fcf9beb5fdfe056"
     }
   },
   "claims": {
     "current/icme.paper": {
-      "value": null,
-      "status": "predicted",
+      "value": "2026-12-30T23:59:59-12:00",
+      "status": "date_only",
       "evidence": [
         {
+          "source": "call-for-papers",
+          "snippet_sha256": "c11300969bfe522233a99f464703b6333f2e2fe491070bd2047e6dd55e68796e",
+          "quote": "December 30, 2026 AOE\nRegular Paper Submissions\nincluding Special Sessions",
+          "highlights": [
+            "December 30, 2026"
+          ]
+        },
+        {
           "source": "ieee-event",
-          "snippet_sha256": "c7e77a6db5de34d6ef82c5320db996b9d285a361fc872388b464d2a1bdcd06fa"
+          "snippet_sha256": "f8c5c3d70eb8da9d61266b533bd4255c7e91cab3d377538c2d34dd43358fbf1a",
+          "quote": "Deadline:\n30 Dec 2026",
+          "highlights": [
+            "30 Dec 2026"
+          ]
+        },
+        {
+          "source": "important-dates",
+          "snippet_sha256": "5d4b654e90aa209ea6e1adfd1fcf92ca4cd7fd61d2adc712a23bb145028daa74",
+          "quote": "Dec 30, 2026\nRegular Paper Submission Deadline\n(Including Special Sessions)",
+          "highlights": [
+            "Dec 30, 2026"
+          ]
         }
       ],
-      "note": "2026-10-02 核对：IEEE CASS 的官方活动页确认 2027-07-13 至 07-17 的会期；本轮未找到 2027 年主会投稿及录用通知的确切日期，保留预测。"
+      "note": "用户在本地对话中确认「审核均批准」。2026-10-21 核对：IEEE CASS 官方活动页新增 CFP；已目视核对其第 1 页左下 IMPORTANT DATES 表格，Regular Paper Submissions including Special Sessions 对应 December 30, 2026 AOE。活动页所列 Deadline 30 Dec 2026 与 CFP 一致。 时刻按默认 23:59:59 AoE（UTC−12）计时。"
     },
     "current/icme.decision": {
-      "value": null,
-      "status": "predicted",
+      "value": "2027-03-24T23:59:59-12:00",
+      "status": "date_only",
       "evidence": [
         {
-          "source": "ieee-event",
-          "snippet_sha256": "c7e77a6db5de34d6ef82c5320db996b9d285a361fc872388b464d2a1bdcd06fa"
+          "source": "call-for-papers",
+          "snippet_sha256": "c11300969bfe522233a99f464703b6333f2e2fe491070bd2047e6dd55e68796e",
+          "quote": "March 24, 2027\nRegular Paper Acceptance\nNotification",
+          "highlights": [
+            "March 24, 2027"
+          ]
+        },
+        {
+          "source": "important-dates",
+          "snippet_sha256": "c144c870344f957ab762d664ec055543e1ddfe12ec7c8b94b13205468ab89163",
+          "quote": "Mar 24, 2027\nRegular Paper Acceptance Notification",
+          "highlights": [
+            "Mar 24, 2027"
+          ]
         }
       ],
-      "note": "2026-10-02 核对：IEEE CASS 的官方活动页确认 2027-07-13 至 07-17 的会期；本轮未找到 2027 年主会投稿及录用通知的确切日期，保留预测。"
+      "note": "用户在本地对话中确认「审核均批准」。2026-10-21 核对：已目视核对 IEEE CASS 官方活动页链接的 CFP，第 1 页左下 IMPORTANT DATES 表格中，Regular Paper Acceptance Notification 对应 March 24, 2027。该行没有公布具体时刻或时区。 时刻按默认 23:59:59 AoE（UTC−12）计时。"
     },
     "current/icme.conference": {
       "value": "2027-07-13T00:00:00+08:00",
@@ -405,6 +536,36 @@
         }
       ],
       "note": "对应该届会期边界，包含页面列出的教程、研讨会或 Expo，并非单独一场报告的时间。"
+    },
+    "current/icme.review": {
+      "value": "2027-02-26T23:59:59-12:00",
+      "status": "date_only",
+      "evidence": [
+        {
+          "source": "important-dates",
+          "snippet_sha256": "5d4b654e90aa209ea6e1adfd1fcf92ca4cd7fd61d2adc712a23bb145028daa74",
+          "quote": "Feb 26, 2027\nAuthor Rebuttal Starts",
+          "highlights": [
+            "Feb 26, 2027"
+          ]
+        }
+      ],
+      "note": "用户在本地对话中确认「审核均批准」。2026-10-26 核对：IEEE CASS 活动页新链接的 ICME 2027 官网 Important Dates 页，在主会常规论文投稿与录用通知日程之间列出 Author Rebuttal Starts 为 2027-02-26。按本项目口径，将作者回复窗口开始日记录为评审意见公布；该页未标明这一事件的具体时刻。 时刻按默认 23:59:59 AoE（UTC−12）计时。"
+    },
+    "current/icme.rebuttal": {
+      "value": "2027-03-04T23:59:59-12:00",
+      "status": "date_only",
+      "evidence": [
+        {
+          "source": "important-dates",
+          "snippet_sha256": "c144c870344f957ab762d664ec055543e1ddfe12ec7c8b94b13205468ab89163",
+          "quote": "Mar 04, 2027\nAuthor Rebuttal Ends",
+          "highlights": [
+            "Mar 04, 2027"
+          ]
+        }
+      ],
+      "note": "用户在本地对话中确认「审核均批准」。2026-10-26 核对：ICME 2027 官网 Important Dates 页列 Author Rebuttal Ends 为 2027-03-04，后续主会 Regular Paper Acceptance Notification 仍为 2027-03-24。该窗口不是 Workshop 提案或 Workshop 论文日程；该页未标明回复截止的具体时刻。 时刻按默认 23:59:59 AoE（UTC−12）计时。"
     }
   },
   "decisions": [
@@ -432,6 +593,314 @@
         ]
       },
       "proposal_sha256": "4e00de7b01c8442603dce731a4222d1e16b04279a25e59cd1636fff354ae231c"
+    },
+    {
+      "target": "current/icme.paper",
+      "action": "accept",
+      "reviewed_at": "2026-10-21T03:00:17Z",
+      "reason": "用户在本地对话中确认「审核均批准」。2026-10-21 核对：IEEE CASS 官方活动页新增 CFP；已目视核对其第 1 页左下 IMPORTANT DATES 表格，Regular Paper Submissions including Special Sessions 对应 December 30, 2026 AOE。活动页所列 Deadline 30 Dec 2026 与 CFP 一致。",
+      "previous_value": null,
+      "proposal": {
+        "value": "2026-12-30",
+        "status": "date_only",
+        "note": "2026-10-21 核对：IEEE CASS 官方活动页新增 CFP；已目视核对其第 1 页左下 IMPORTANT DATES 表格，Regular Paper Submissions including Special Sessions 对应 December 30, 2026 AOE。活动页所列 Deadline 30 Dec 2026 与 CFP 一致。",
+        "evidence": [
+          {
+            "source": "call-for-papers",
+            "snippet_sha256": "c11300969bfe522233a99f464703b6333f2e2fe491070bd2047e6dd55e68796e",
+            "quote": "December 30, 2026 AOE\nRegular Paper Submissions\nincluding Special Sessions",
+            "highlights": [
+              "December 30, 2026"
+            ]
+          },
+          {
+            "source": "ieee-event",
+            "snippet_sha256": "f8c5c3d70eb8da9d61266b533bd4255c7e91cab3d377538c2d34dd43358fbf1a",
+            "quote": "Deadline:\n30 Dec 2026",
+            "highlights": [
+              "30 Dec 2026"
+            ]
+          }
+        ]
+      },
+      "proposal_sha256": "fd2ba86308f849fad78c01f8edd1e63bb371ad7c6d1fdda4e5f96011a55d742c",
+      "undo": {
+        "before": {
+          "record": {
+            "id": "icme.paper",
+            "title": "全文提交截止",
+            "compact_title": "ICME 全文",
+            "at": null,
+            "date_label": "官方尚未公布",
+            "detail_label": "公布后替换历史预测",
+            "symbol": "paperplane",
+            "historical_key": "paper_deadline",
+            "target_year": 2027
+          },
+          "claim": {
+            "value": null,
+            "status": "newly_announced",
+            "evidence": [
+              {
+                "source": "call-for-papers",
+                "snippet_sha256": "c11300969bfe522233a99f464703b6333f2e2fe491070bd2047e6dd55e68796e",
+                "quote": "December 30, 2026 AOE\nRegular Paper Submissions\nincluding Special Sessions",
+                "highlights": [
+                  "December 30, 2026"
+                ]
+              },
+              {
+                "source": "ieee-event",
+                "snippet_sha256": "f8c5c3d70eb8da9d61266b533bd4255c7e91cab3d377538c2d34dd43358fbf1a",
+                "quote": "Deadline:\n30 Dec 2026",
+                "highlights": [
+                  "30 Dec 2026"
+                ]
+              }
+            ],
+            "note": "2026-10-21 核对：IEEE CASS 官方活动页新增 CFP；已目视核对其第 1 页左下 IMPORTANT DATES 表格，Regular Paper Submissions including Special Sessions 对应 December 30, 2026 AOE。活动页所列 Deadline 30 Dec 2026 与 CFP 一致。",
+            "candidate": {
+              "value": "2026-12-30",
+              "status": "date_only",
+              "note": "2026-10-21 核对：IEEE CASS 官方活动页新增 CFP；已目视核对其第 1 页左下 IMPORTANT DATES 表格，Regular Paper Submissions including Special Sessions 对应 December 30, 2026 AOE。活动页所列 Deadline 30 Dec 2026 与 CFP 一致。",
+              "evidence": [
+                {
+                  "source": "call-for-papers",
+                  "snippet_sha256": "c11300969bfe522233a99f464703b6333f2e2fe491070bd2047e6dd55e68796e",
+                  "quote": "December 30, 2026 AOE\nRegular Paper Submissions\nincluding Special Sessions",
+                  "highlights": [
+                    "December 30, 2026"
+                  ]
+                },
+                {
+                  "source": "ieee-event",
+                  "snippet_sha256": "f8c5c3d70eb8da9d61266b533bd4255c7e91cab3d377538c2d34dd43358fbf1a",
+                  "quote": "Deadline:\n30 Dec 2026",
+                  "highlights": [
+                    "30 Dec 2026"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "after_sha256": "b5828e920a06186a914682a1804faea95e94c4ad99d4fc361dc0dc53283f8464",
+        "guard_sha256": "961a5e771c32bbcad27aa40890e5e5f484ff58ea7894d2485f3b813ffdc3bd06",
+        "sha256": "0628831e6a65ac9b27b64fd1ed23f1e2c862fa7ec4f132123eec7a2d16024a85"
+      }
+    },
+    {
+      "target": "current/icme.decision",
+      "action": "accept",
+      "reviewed_at": "2026-10-21T03:00:17Z",
+      "reason": "用户在本地对话中确认「审核均批准」。2026-10-21 核对：已目视核对 IEEE CASS 官方活动页链接的 CFP，第 1 页左下 IMPORTANT DATES 表格中，Regular Paper Acceptance Notification 对应 March 24, 2027。该行没有公布具体时刻或时区。",
+      "previous_value": null,
+      "proposal": {
+        "value": "2027-03-24",
+        "status": "date_only",
+        "note": "2026-10-21 核对：已目视核对 IEEE CASS 官方活动页链接的 CFP，第 1 页左下 IMPORTANT DATES 表格中，Regular Paper Acceptance Notification 对应 March 24, 2027。该行没有公布具体时刻或时区。",
+        "evidence": [
+          {
+            "source": "call-for-papers",
+            "snippet_sha256": "c11300969bfe522233a99f464703b6333f2e2fe491070bd2047e6dd55e68796e",
+            "quote": "March 24, 2027\nRegular Paper Acceptance\nNotification",
+            "highlights": [
+              "March 24, 2027"
+            ]
+          }
+        ]
+      },
+      "proposal_sha256": "840fdecc021765a7ed0520eafaad8cbc7c74ed873f7a6ee0ac282f2ff4439e58",
+      "undo": {
+        "before": {
+          "record": {
+            "id": "icme.decision",
+            "title": "最终结果公布",
+            "compact_title": "ICME 终审",
+            "at": null,
+            "date_label": "官方尚未公布",
+            "detail_label": "ICME 没有独立作者回复阶段",
+            "symbol": "checkmark.seal.fill",
+            "historical_key": "final_decision",
+            "target_year": 2027
+          },
+          "claim": {
+            "value": null,
+            "status": "newly_announced",
+            "evidence": [
+              {
+                "source": "call-for-papers",
+                "snippet_sha256": "c11300969bfe522233a99f464703b6333f2e2fe491070bd2047e6dd55e68796e",
+                "quote": "March 24, 2027\nRegular Paper Acceptance\nNotification",
+                "highlights": [
+                  "March 24, 2027"
+                ]
+              }
+            ],
+            "note": "2026-10-21 核对：已目视核对 IEEE CASS 官方活动页链接的 CFP，第 1 页左下 IMPORTANT DATES 表格中，Regular Paper Acceptance Notification 对应 March 24, 2027。该行没有公布具体时刻或时区。",
+            "candidate": {
+              "value": "2027-03-24",
+              "status": "date_only",
+              "note": "2026-10-21 核对：已目视核对 IEEE CASS 官方活动页链接的 CFP，第 1 页左下 IMPORTANT DATES 表格中，Regular Paper Acceptance Notification 对应 March 24, 2027。该行没有公布具体时刻或时区。",
+              "evidence": [
+                {
+                  "source": "call-for-papers",
+                  "snippet_sha256": "c11300969bfe522233a99f464703b6333f2e2fe491070bd2047e6dd55e68796e",
+                  "quote": "March 24, 2027\nRegular Paper Acceptance\nNotification",
+                  "highlights": [
+                    "March 24, 2027"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "after_sha256": "9400d160437802f0c50ae11665b852c15d00a7c7e43a9d10c5aa55faaf9bc4dd",
+        "guard_sha256": "53c8d7dfe342050d2044ee410034971fbe8c7dcf95cc7d3d01221a08230b55d1",
+        "sha256": "d6749c2bfe5f37278662911b40fc32d37958ce7c22f974ec4795fd8e562715a6"
+      }
+    },
+    {
+      "target": "current/icme.review",
+      "action": "accept",
+      "reviewed_at": "2026-10-26T03:24:35Z",
+      "reason": "用户在本地对话中确认「审核均批准」。2026-10-26 核对：IEEE CASS 活动页新链接的 ICME 2027 官网 Important Dates 页，在主会常规论文投稿与录用通知日程之间列出 Author Rebuttal Starts 为 2027-02-26。按本项目口径，将作者回复窗口开始日记录为评审意见公布；该页未标明这一事件的具体时刻。",
+      "previous_value": null,
+      "proposal": {
+        "value": "2027-02-26",
+        "status": "date_only",
+        "note": "2026-10-26 核对：IEEE CASS 活动页新链接的 ICME 2027 官网 Important Dates 页，在主会常规论文投稿与录用通知日程之间列出 Author Rebuttal Starts 为 2027-02-26。按本项目口径，将作者回复窗口开始日记录为评审意见公布；该页未标明这一事件的具体时刻。",
+        "evidence": [
+          {
+            "source": "important-dates",
+            "snippet_sha256": "5d4b654e90aa209ea6e1adfd1fcf92ca4cd7fd61d2adc712a23bb145028daa74",
+            "quote": "Feb 26, 2027\nAuthor Rebuttal Starts",
+            "highlights": [
+              "Feb 26, 2027"
+            ]
+          }
+        ]
+      },
+      "proposal_sha256": "2f6c8a6921a8802a0a7237064566963760fa0142a3de1f6a6c01331c4ff4b497",
+      "undo": {
+        "before": {
+          "record": {
+            "id": "icme.review",
+            "title": "评审意见公布",
+            "compact_title": "ICME 评审",
+            "at": null,
+            "date_label": "日期待采用",
+            "detail_label": "官网已公布，审核后更新倒计时",
+            "symbol": "doc.text.fill",
+            "historical_key": "review_release",
+            "target_year": 2027
+          },
+          "claim": {
+            "value": null,
+            "status": "newly_announced",
+            "evidence": [
+              {
+                "source": "important-dates",
+                "snippet_sha256": "5d4b654e90aa209ea6e1adfd1fcf92ca4cd7fd61d2adc712a23bb145028daa74",
+                "quote": "Feb 26, 2027\nAuthor Rebuttal Starts",
+                "highlights": [
+                  "Feb 26, 2027"
+                ]
+              }
+            ],
+            "note": "2026-10-26 核对：IEEE CASS 活动页新链接的 ICME 2027 官网 Important Dates 页，在主会常规论文投稿与录用通知日程之间列出 Author Rebuttal Starts 为 2027-02-26。按本项目口径，将作者回复窗口开始日记录为评审意见公布；该页未标明这一事件的具体时刻。",
+            "candidate": {
+              "value": "2027-02-26",
+              "status": "date_only",
+              "note": "2026-10-26 核对：IEEE CASS 活动页新链接的 ICME 2027 官网 Important Dates 页，在主会常规论文投稿与录用通知日程之间列出 Author Rebuttal Starts 为 2027-02-26。按本项目口径，将作者回复窗口开始日记录为评审意见公布；该页未标明这一事件的具体时刻。",
+              "evidence": [
+                {
+                  "source": "important-dates",
+                  "snippet_sha256": "5d4b654e90aa209ea6e1adfd1fcf92ca4cd7fd61d2adc712a23bb145028daa74",
+                  "quote": "Feb 26, 2027\nAuthor Rebuttal Starts",
+                  "highlights": [
+                    "Feb 26, 2027"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "after_sha256": "68882951e40a8752bbc3509c4cb3105969b03532c735594d60b66a90b73eebf4",
+        "guard_sha256": "2804411e5c1395bb1e678df746af19477df296d0fb4f46d7a658bf282c7ebebf",
+        "sha256": "f43baaed15c67a44111ce560327cfe7aa01b30e66c8db17ba2bf58dacdb2ef5d"
+      }
+    },
+    {
+      "target": "current/icme.rebuttal",
+      "action": "accept",
+      "reviewed_at": "2026-10-26T03:24:35Z",
+      "reason": "用户在本地对话中确认「审核均批准」。2026-10-26 核对：ICME 2027 官网 Important Dates 页列 Author Rebuttal Ends 为 2027-03-04，后续主会 Regular Paper Acceptance Notification 仍为 2027-03-24。该窗口不是 Workshop 提案或 Workshop 论文日程；该页未标明回复截止的具体时刻。",
+      "previous_value": null,
+      "proposal": {
+        "value": "2027-03-04",
+        "status": "date_only",
+        "note": "2026-10-26 核对：ICME 2027 官网 Important Dates 页列 Author Rebuttal Ends 为 2027-03-04，后续主会 Regular Paper Acceptance Notification 仍为 2027-03-24。该窗口不是 Workshop 提案或 Workshop 论文日程；该页未标明回复截止的具体时刻。",
+        "evidence": [
+          {
+            "source": "important-dates",
+            "snippet_sha256": "c144c870344f957ab762d664ec055543e1ddfe12ec7c8b94b13205468ab89163",
+            "quote": "Mar 04, 2027\nAuthor Rebuttal Ends",
+            "highlights": [
+              "Mar 04, 2027"
+            ]
+          }
+        ]
+      },
+      "proposal_sha256": "d7997f31c7945edff2d3d6bc77f66563fb64de3d611ad3af48cd2ad407a248cd",
+      "undo": {
+        "before": {
+          "record": {
+            "id": "icme.rebuttal",
+            "title": "作者回复截止",
+            "compact_title": "ICME 回复",
+            "at": null,
+            "date_label": "日期待采用",
+            "detail_label": "官网已公布，审核后更新倒计时",
+            "symbol": "bubble.left.and.bubble.right.fill",
+            "historical_key": "rebuttal_deadline",
+            "target_year": 2027
+          },
+          "claim": {
+            "value": null,
+            "status": "newly_announced",
+            "evidence": [
+              {
+                "source": "important-dates",
+                "snippet_sha256": "c144c870344f957ab762d664ec055543e1ddfe12ec7c8b94b13205468ab89163",
+                "quote": "Mar 04, 2027\nAuthor Rebuttal Ends",
+                "highlights": [
+                  "Mar 04, 2027"
+                ]
+              }
+            ],
+            "note": "2026-10-26 核对：ICME 2027 官网 Important Dates 页列 Author Rebuttal Ends 为 2027-03-04，后续主会 Regular Paper Acceptance Notification 仍为 2027-03-24。该窗口不是 Workshop 提案或 Workshop 论文日程；该页未标明回复截止的具体时刻。",
+            "candidate": {
+              "value": "2027-03-04",
+              "status": "date_only",
+              "note": "2026-10-26 核对：ICME 2027 官网 Important Dates 页列 Author Rebuttal Ends 为 2027-03-04，后续主会 Regular Paper Acceptance Notification 仍为 2027-03-24。该窗口不是 Workshop 提案或 Workshop 论文日程；该页未标明回复截止的具体时刻。",
+              "evidence": [
+                {
+                  "source": "important-dates",
+                  "snippet_sha256": "c144c870344f957ab762d664ec055543e1ddfe12ec7c8b94b13205468ab89163",
+                  "quote": "Mar 04, 2027\nAuthor Rebuttal Ends",
+                  "highlights": [
+                    "Mar 04, 2027"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "after_sha256": "6cde94936a4e38ddf973a96f12335aacb0a09b0c18f401d9b6cd3e3f422efdef",
+        "guard_sha256": "2804411e5c1395bb1e678df746af19477df296d0fb4f46d7a658bf282c7ebebf",
+        "sha256": "abcea92bf146a7472037139ef5897a65e164305b9f2071ab1298625e7448a8fa"
+      }
     }
   ]
 }

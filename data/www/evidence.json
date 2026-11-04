@@ -8,22 +8,42 @@
       "url": "https://acmweb2027.org/",
       "final_url": "https://www2027.thewebconf.org/",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:00Z",
+      "retrieved_at": "2026-11-04T01:19:58Z",
       "snippets": [
         {
           "section": "",
-          "text": "News & Updates\n07 October 2026\nCall for Resource Submissions is now open.\n02 October 2026\nCall for PhD Symposium submissions is now open.\n01 October 2026\nThe Web4Good track will not be featured at ACM Web’27. Meanwhile, Web4All will be held as part of ACM Web’27, with separate proceedings from the main conference track.\n25 September 2026",
-          "sha256": "0c67b825012098c09a559a9d0aadfca98331fded50453d2bbb78d48387bd1935"
+          "text": "The 2027 ACM Web Conference will take place in Dublin, Ireland and will feature a high-quality program including research sessions, posters and demonstrations, a PhD symposium, workshops, tutorials, an industry track for practitioners, as well as thought-provoking keynote speakers, panels, special tracks.",
+          "sha256": "5f6fd8c7f23945adb8adf66cf75faebed9c035441cbe39ac0d648f5e9ceaa9f3"
         },
         {
-          "section": "",
-          "text": "Call for Research Track papers has been updated with updated dates and requirements.\n24 September 2026\nCall for Industry papers has now opened with the submission deadline is 25 October 2026.\n16 September 2026\nTutorial proposal submission deadline has been extended to 19 October 2026.\n15 September 2026\nCall for Workshop proposal has been updated with the submission link to OpenReview . The proposal submission deadline is 28 September 2026.\n31 August 2026",
-          "sha256": "01c240e88273346d18d57e1038f6d2206548460fda4f7006c44bedc03139942c"
+          "section": "📅 May 10-11, 2027: Workshop, Tutorial, Web4All",
+          "text": "📅 May 10-11, 2027: Workshop, Tutorial, Web4All",
+          "sha256": "519d04a2de9125bb1b5e444503dcd093aae7c46a76461114eea28f4ddd349095"
         },
         {
-          "section": "",
-          "text": "Call for Nominations for the Seoul Test of Time Award is now open on EasyChair . The submission deadline is 14 October, 2026. Details here .\n28 August 2026\nFull paper submissions are now open on OpenReview . Abstract deadline is 18 October, 2026 & submission deadline is 25 October, 2026. Details here .\nShort paper submissions are now open on OpenReview . Abstract deadline is 09 November, 2026 & submission deadline is 16 November, 2026. Details here .",
-          "sha256": "c7dacb2cd365f3b514bc72c532700f0d3618b1f50a1c82b572d2328f04717754"
+          "section": "📅 May 12-14, 2027: Main conference",
+          "text": "📅 May 12-14, 2027: Main conference",
+          "sha256": "c51eab8fe6784728fe2437c89c45a69f054b2e7bc27a90c32afa9ca2b8da44e8"
+        },
+        {
+          "section": "📍 Dublin Royal Convention Centre, Dublin, Ireland",
+          "text": "📍 Dublin Royal Convention Centre, Dublin, Ireland\nNews & Updates\n03 November 2026\nNotice to authors: Preprints during the review period",
+          "sha256": "e11d5066a02397e3cf6307157bd231f1b6fbb9100947642f0014b34b62945a71"
+        },
+        {
+          "section": "📍 Dublin Royal Convention Centre, Dublin, Ireland",
+          "text": "Reviewers are instructed not to actively seek to identify authors. However, they may inadvertently encounter a public preprint or an announcement about a submission they are reviewing, which could compromise its anonymity.\n22 October 2026\nCall for Reviewers for the Research and Industry Tracks is now open.\n07 October 2026\nCall for Resource Submissions is now open.\n02 October 2026\nCall for PhD Symposium submissions is now open.\n01 October 2026",
+          "sha256": "fa1e393a82a5a32d25c45c0b845e5ac9dc02541698c0667a2c59405c24adc1f0"
+        },
+        {
+          "section": "📍 Dublin Royal Convention Centre, Dublin, Ireland",
+          "text": "The Web4Good track will not be featured at ACM Web’27. Meanwhile, Web4All will be held as part of ACM Web’27, with separate proceedings from the main conference track.\n25 September 2026\nCall for Research Track papers has been updated with updated dates and requirements.\n24 September 2026\nCall for Industry papers has now opened with the submission deadline is 25 October 2026.\n16 September 2026\nTutorial proposal submission deadline has been extended to 19 October 2026.\n15 September 2026",
+          "sha256": "74513a9ca58e251d6700cac4f23c3386d40cb574953a6f11965830b5a63d477c"
+        },
+        {
+          "section": "📍 Dublin Royal Convention Centre, Dublin, Ireland",
+          "text": "Call for Workshop proposal has been updated with the submission link to OpenReview . The proposal submission deadline is 28 September 2026.\n31 August 2026\nCall for Nominations for the Seoul Test of Time Award is now open on EasyChair . The submission deadline is 14 October, 2026. Details here .\n28 August 2026\nFull paper submissions are now open on OpenReview . Abstract deadline is 18 October, 2026 & submission deadline is 25 October, 2026. Details here .\nShort paper submissions are now open on OpenReview . Abstract deadline is 09 November, 2026 & submission deadline is 16 November, 2026. Details here .",
+          "sha256": "f9044a7509eb42f8bb65791b178338248e2ff29b5f35775d7c6dd6d3b6374779"
         }
       ],
       "links": [
@@ -41,7 +61,7 @@
         },
         {
           "url": "https://www2027.thewebconf.org/call-for-industry-submissions/",
-          "title": "Industry"
+          "title": "Industry Paper"
         },
         {
           "url": "https://www2027.thewebconf.org/important-dates/",
@@ -60,7 +80,7 @@
           "title": "Call for Resource Submissions"
         }
       ],
-      "sha256": "907c1e0279ce8482fb4f1d7d54d2f3bf1dd67730871bf2afa34b0dedec74f3b9"
+      "sha256": "ee7419299db3f4bd50efd244710ff9190040091cf69302e3c940a1fb17e01db3"
     },
     "history-2022": {
       "extractor": "date-context-v1",
@@ -68,7 +88,7 @@
       "url": "https://archives.iw3c2.org/www2022/cfp/research/",
       "final_url": "https://archives.iw3c2.org/www2022/cfp/research/",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:58:59Z",
+      "retrieved_at": "2026-11-04T01:19:57Z",
       "snippets": [
         {
           "section": "",
@@ -100,7 +120,7 @@
       "url": "https://archives.iw3c2.org/www2023/calls/research-tracks/",
       "final_url": "https://archives.iw3c2.org/www2023/calls/research-tracks/",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:58:59Z",
+      "retrieved_at": "2026-11-04T01:19:57Z",
       "snippets": [
         {
           "section": "TheWebConf 2023 Research Tracks Final Call For Papers (CFP) “Web Research with Openness, Fairness and Reproducibility”",
@@ -122,7 +142,7 @@
       "url": "https://www2024.thewebconf.org/calls/research-tracks/",
       "final_url": "https://www2024.thewebconf.org/calls/research-tracks/",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:58:58Z",
+      "retrieved_at": "2026-11-04T01:19:56Z",
       "snippets": [
         {
           "section": "CALL FOR PAPERS",
@@ -144,7 +164,7 @@
       "url": "https://archives.iw3c2.org/www2025/research-tracks/",
       "final_url": "https://archives.iw3c2.org/www2025/research-tracks/",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:00Z",
+      "retrieved_at": "2026-11-04T01:19:57Z",
       "snippets": [
         {
           "section": "CALL FOR PAPERS",
@@ -166,7 +186,7 @@
       "url": "https://www2026.thewebconf.org/important-dates.html",
       "final_url": "https://www2026.thewebconf.org/important-dates.html",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:58:59Z",
+      "retrieved_at": "2026-11-04T01:19:59Z",
       "snippets": [
         {
           "section": "Important Dates",
@@ -228,7 +248,7 @@
       "url": "https://acmweb2027.org/important-dates/",
       "final_url": "https://acmweb2027.org/important-dates/",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:58:59Z",
+      "retrieved_at": "2026-11-04T01:19:57Z",
       "snippets": [
         {
           "section": "Research & Industry Track Papers",
@@ -239,7 +259,7 @@
       "links": [
         {
           "url": "https://www2027.thewebconf.org/call-for-industry-submissions/",
-          "title": "Industry"
+          "title": "Industry Paper"
         },
         {
           "url": "https://www2027.thewebconf.org/important-dates/",
@@ -254,7 +274,7 @@
           "title": "Research Track Papers"
         }
       ],
-      "sha256": "ddb5c72665a7a13d92e0bf9c4cb32efc703f4748fefca2d02fa4a85e94699f17"
+      "sha256": "e0d91a28c0306e8c36bdb95f73da85be3e38de5dd68c136f4b872a312be85a2a"
     },
     "openreview": {
       "extractor": "date-context-v1",
@@ -262,7 +282,7 @@
       "url": "https://api2.openreview.net/groups?id=ACM.org/TheWebConf/2027/Conference_Long_Papers",
       "final_url": "https://api2.openreview.net/groups?id=ACM.org/TheWebConf/2027/Conference_Long_Papers",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:58:58Z",
+      "retrieved_at": "2026-11-04T01:19:55Z",
       "snippets": [
         {
           "section": "/groups/0/cdate",
@@ -281,8 +301,8 @@
         },
         {
           "section": "/groups/0/mdate",
-          "text": "{\"path\": \"/groups/0/mdate\", \"value\": 1788868227382}\nUTC: 2026-09-08T11:50:27.382000+00:00",
-          "sha256": "f12c7edf409470fbb3b7853aad6a9871e5730ef883d26f225ab0f8489aa1fe54"
+          "text": "{\"path\": \"/groups/0/mdate\", \"value\": 1792059063180}\nUTC: 2026-10-15T10:11:03.180000+00:00",
+          "sha256": "d644156a293325df45a1a70ea7848c3fea6bd7e710cd06acb63bcc51d0793225"
         },
         {
           "section": "/groups/0/tcdate",
@@ -291,12 +311,12 @@
         },
         {
           "section": "/groups/0/tmdate",
-          "text": "{\"path\": \"/groups/0/tmdate\", \"value\": 1788868227382}\nUTC: 2026-09-08T11:50:27.382000+00:00",
-          "sha256": "0afe43bae5298684e3f2f05a1ba11fd33bd7cc8af7ffafcd60896a5c9aacd7a9"
+          "text": "{\"path\": \"/groups/0/tmdate\", \"value\": 1792059063180}\nUTC: 2026-10-15T10:11:03.180000+00:00",
+          "sha256": "cd839b4fa4354efab8f03a175fc7448e39c2260377a6f272537fa70071852751"
         }
       ],
       "links": [],
-      "sha256": "bfecc3bce5241dcbebb6bb944edd3d23519549de159977f9e50548a5ac5c6954"
+      "sha256": "03d7daed7458d404b32c80765882b48862c5369697c3e7f5a4d4aaf34d53b975"
     },
     "research-track": {
       "extractor": "date-context-v1",
@@ -304,7 +324,7 @@
       "url": "https://www2027.thewebconf.org/research-track-papers/",
       "final_url": "https://www2027.thewebconf.org/research-track-papers/",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:58:59Z",
+      "retrieved_at": "2026-11-04T01:19:58Z",
       "snippets": [
         {
           "section": "Call for Research Track Papers",
@@ -313,8 +333,8 @@
         },
         {
           "section": "Important Dates",
-          "text": "Important Dates\nAbstract Submission Deadline | 18 October 2026\nFull Paper Submission Deadline | 25 October 2026\nResults Release | 21 December 2026\nResearch & Industry Track Paper Rebuttal Period | 21-31 December 2026\nNotification | 04 January 2027\nResearch & Industry Track Paper Final Version Deadline | 31 January 2027\nACM Web Conference in Dublin | 10-14 May 2027",
-          "sha256": "9fc28f82d77c31839661a26c6f9b7c10a06d1b039e9bd565d029a3df493e766b"
+          "text": "Important Dates\nAbstract Submission Deadline | 18 October 2026\nFull Paper Submission Deadline | 25 October 2026\nResults Release | 15 December 2026\nResearch & Industry Track Paper Rebuttal Period | 15-20 December 2026\nNotification | 04 January 2027\nResearch & Industry Track Paper Final Version Deadline | 31 January 2027\nACM Web Conference in Dublin | 10-14 May 2027",
+          "sha256": "92033704cc5fe4e2d76395dbe3434c347974d4977e4a9fb457187551ae3a0c9f"
         },
         {
           "section": "Important Dates",
@@ -323,7 +343,7 @@
         }
       ],
       "links": [],
-      "sha256": "4438f40e4ec03a1da0c7e3771fa97bf13bb3b6f28ade980fe5fe1dc331e130ed"
+      "sha256": "99ad03d49b3ff6d83e511e1699aeb130c234d03812230f05007c56995cc82f68"
     },
     "industry-track": {
       "extractor": "date-context-v1",
@@ -331,7 +351,7 @@
       "url": "https://www2027.thewebconf.org/call-for-industry-submissions/",
       "final_url": "https://www2027.thewebconf.org/call-for-industry-submissions/",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:58:59Z",
+      "retrieved_at": "2026-11-04T01:19:57Z",
       "snippets": [
         {
           "section": "Important Dates",
@@ -371,7 +391,7 @@
         },
         {
           "source": "research-track",
-          "snippet_sha256": "9fc28f82d77c31839661a26c6f9b7c10a06d1b039e9bd565d029a3df493e766b",
+          "snippet_sha256": "92033704cc5fe4e2d76395dbe3434c347974d4977e4a9fb457187551ae3a0c9f",
           "quote": "Abstract Submission Deadline | 18 October 2026",
           "highlights": [
             "18 October 2026"
@@ -402,7 +422,7 @@
         },
         {
           "source": "research-track",
-          "snippet_sha256": "9fc28f82d77c31839661a26c6f9b7c10a06d1b039e9bd565d029a3df493e766b",
+          "snippet_sha256": "92033704cc5fe4e2d76395dbe3434c347974d4977e4a9fb457187551ae3a0c9f",
           "quote": "Full Paper Submission Deadline | 25 October 2026",
           "highlights": [
             "25 October 2026"
@@ -412,50 +432,66 @@
       "note": "人工确认采用来源中的日期 2026-10-25。 时刻按默认 23:59:59 AoE（UTC−12）计时。"
     },
     "current/www.review": {
-      "value": "2026-12-21T23:59:59-12:00",
+      "value": "2026-12-15T23:59:59-12:00",
       "status": "date_only",
       "evidence": [
         {
           "source": "research-track",
-          "snippet_sha256": "9fc28f82d77c31839661a26c6f9b7c10a06d1b039e9bd565d029a3df493e766b",
-          "quote": "Results Release | 21 December 2026",
+          "snippet_sha256": "92033704cc5fe4e2d76395dbe3434c347974d4977e4a9fb457187551ae3a0c9f",
+          "quote": "Results Release | 15 December 2026",
           "highlights": [
-            "21 December 2026"
+            "15 December 2026"
           ]
         },
         {
           "source": "important-dates",
-          "snippet_sha256": "e6675651be2dcae3764431981f057b72909213927bab020d110b9330a561db76"
+          "snippet_sha256": "e6675651be2dcae3764431981f057b72909213927bab020d110b9330a561db76",
+          "quote": "Result Release | 15 December 2026",
+          "highlights": [
+            "15 December 2026"
+          ]
         },
         {
           "source": "industry-track",
-          "snippet_sha256": "0d3992f75782c1373e288e9498e811bdf94f3e0f96dcbaf66fb64e9bdd38514e"
+          "snippet_sha256": "0d3992f75782c1373e288e9498e811bdf94f3e0f96dcbaf66fb64e9bdd38514e",
+          "quote": "15 December 2026 | Results Release",
+          "highlights": [
+            "15 December 2026"
+          ]
         }
       ],
-      "note": "用户在本地对话中确认「全部同意」。采用 Research Track 页面列出的初审结果 2026-12-21。Important Dates 与 Industry Track 本次仍列 2026-12-15，官方页面间存在日期差异。 时刻按默认 23:59:59 AoE（UTC−12）计时。"
+      "note": "用户在本地对话中确认「全部同意」。2026-10-16 核对：Research Track、Important Dates 与 Industry Track 均列初审结果为 2026-12-15。 时刻按默认 23:59:59 AoE（UTC−12）计时。"
     },
     "current/www.rebuttal": {
-      "value": "2026-12-31T23:59:59-12:00",
+      "value": "2026-12-20T23:59:59-12:00",
       "status": "date_only",
       "evidence": [
         {
           "source": "research-track",
-          "snippet_sha256": "9fc28f82d77c31839661a26c6f9b7c10a06d1b039e9bd565d029a3df493e766b",
-          "quote": "Research & Industry Track Paper Rebuttal Period | 21-31 December 2026",
+          "snippet_sha256": "92033704cc5fe4e2d76395dbe3434c347974d4977e4a9fb457187551ae3a0c9f",
+          "quote": "Research & Industry Track Paper Rebuttal Period | 15-20 December 2026",
           "highlights": [
-            "31 December 2026"
+            "20 December 2026"
           ]
         },
         {
           "source": "important-dates",
-          "snippet_sha256": "e6675651be2dcae3764431981f057b72909213927bab020d110b9330a561db76"
+          "snippet_sha256": "e6675651be2dcae3764431981f057b72909213927bab020d110b9330a561db76",
+          "quote": "Rebuttal Period | 15-20 December 2026",
+          "highlights": [
+            "20 December 2026"
+          ]
         },
         {
           "source": "industry-track",
-          "snippet_sha256": "0d3992f75782c1373e288e9498e811bdf94f3e0f96dcbaf66fb64e9bdd38514e"
+          "snippet_sha256": "0d3992f75782c1373e288e9498e811bdf94f3e0f96dcbaf66fb64e9bdd38514e",
+          "quote": "15-20 December 2026 | Research & Industry Track Paper Rebuttal Period",
+          "highlights": [
+            "20 December 2026"
+          ]
         }
       ],
-      "note": "用户在本地对话中确认「全部同意」。采用 Research Track 页面列出的作者回复截止 2026-12-31。Important Dates 与 Industry Track 本次仍列 2026-12-20，官方页面间存在日期差异。 时刻按默认 23:59:59 AoE（UTC−12）计时。"
+      "note": "用户在本地对话中确认「全部同意」。2026-10-16 核对：Research Track、Important Dates 与 Industry Track 均列作者回复窗口为 2026-12-15 至 2026-12-20；作者回复截止采用窗口结束日 2026-12-20。 时刻按默认 23:59:59 AoE（UTC−12）计时。"
     },
     "current/www.decision": {
       "value": "2027-01-04T23:59:59-12:00",
@@ -471,7 +507,7 @@
         },
         {
           "source": "research-track",
-          "snippet_sha256": "9fc28f82d77c31839661a26c6f9b7c10a06d1b039e9bd565d029a3df493e766b",
+          "snippet_sha256": "92033704cc5fe4e2d76395dbe3434c347974d4977e4a9fb457187551ae3a0c9f",
           "quote": "Notification | 04 January 2027",
           "highlights": [
             "04 January 2027"
@@ -486,14 +522,30 @@
       "evidence": [
         {
           "source": "research-track",
-          "snippet_sha256": "9fc28f82d77c31839661a26c6f9b7c10a06d1b039e9bd565d029a3df493e766b",
+          "snippet_sha256": "92033704cc5fe4e2d76395dbe3434c347974d4977e4a9fb457187551ae3a0c9f",
           "quote": "ACM Web Conference in Dublin | 10-14 May 2027",
           "highlights": [
             "10-14 May 2027"
           ]
+        },
+        {
+          "source": "conference-site",
+          "snippet_sha256": "519d04a2de9125bb1b5e444503dcd093aae7c46a76461114eea28f4ddd349095",
+          "quote": "📅 May 10-11, 2027: Workshop, Tutorial, Web4All",
+          "highlights": [
+            "May 10-11, 2027"
+          ]
+        },
+        {
+          "source": "conference-site",
+          "snippet_sha256": "c51eab8fe6784728fe2437c89c45a69f054b2e7bc27a90c32afa9ca2b8da44e8",
+          "quote": "📅 May 12-14, 2027: Main conference",
+          "highlights": [
+            "May 12-14, 2027"
+          ]
         }
       ],
-      "note": "2026-09-13 核对：官网 Research Track 明确会期为 2027-05-10 至 05-14，与现有开幕日期一致；未公布开幕的具体时刻。"
+      "note": "2026-10-21 核对：官网首页新列 2027-05-10 至 05-11 为 Workshop、Tutorial、Web4All，05-12 至 05-14 为主会。App 的会议开幕保持完整会期首日 2027-05-10，不改为只计算主会；官网未公布具体开幕时刻。"
     },
     "history/2022/abstract_deadline": {
       "value": "2021-10-14",
@@ -1761,6 +1813,216 @@
         "after_sha256": "50f4611a31b6d295b6a24a02bef00e01cd4668c1427b3e901ed78ebbf972f300",
         "guard_sha256": "f8fffdc6befefee6761bbadbcc5d9dfeb113e545c910a8e1a4d6f904f9f171e1",
         "sha256": "f6d64fe1ec611d8ddee38ac12ee4abd92abc44a70018e93dec05d6d885b4c677"
+      }
+    },
+    {
+      "target": "current/www.review",
+      "action": "accept",
+      "reviewed_at": "2026-10-16T05:59:23Z",
+      "reason": "用户在本地对话中确认「全部同意」。2026-10-16 核对：Research Track、Important Dates 与 Industry Track 均列初审结果为 2026-12-15。",
+      "previous_value": "2026-12-21T23:59:59-12:00",
+      "proposal": {
+        "value": "2026-12-15",
+        "status": "date_only",
+        "note": "2026-10-16 核对：Research Track、Important Dates 与 Industry Track 均列初审结果为 2026-12-15。",
+        "evidence": [
+          {
+            "source": "research-track",
+            "snippet_sha256": "92033704cc5fe4e2d76395dbe3434c347974d4977e4a9fb457187551ae3a0c9f",
+            "quote": "Results Release | 15 December 2026",
+            "highlights": [
+              "15 December 2026"
+            ]
+          },
+          {
+            "source": "important-dates",
+            "snippet_sha256": "e6675651be2dcae3764431981f057b72909213927bab020d110b9330a561db76",
+            "quote": "Result Release | 15 December 2026",
+            "highlights": [
+              "15 December 2026"
+            ]
+          },
+          {
+            "source": "industry-track",
+            "snippet_sha256": "0d3992f75782c1373e288e9498e811bdf94f3e0f96dcbaf66fb64e9bdd38514e",
+            "quote": "15 December 2026 | Results Release",
+            "highlights": [
+              "15 December 2026"
+            ]
+          }
+        ]
+      },
+      "proposal_sha256": "8f34411a98949b28bff4c482dfc111e363cbc236f38b172c18784a321c343503",
+      "undo": {
+        "before": {
+          "record": {
+            "id": "www.review",
+            "title": "初审结果公布",
+            "compact_title": "WWW 初审",
+            "at": "2026-12-21T23:59:59-12:00",
+            "date_label": "2026 年 12 月 21 日 23:59:59 AoE",
+            "detail_label": "北京时间 2026 年 12 月 22 日 19:59:59",
+            "symbol": "doc.text.fill"
+          },
+          "claim": {
+            "value": "2026-12-21T23:59:59-12:00",
+            "status": "conflict",
+            "evidence": [
+              {
+                "source": "research-track",
+                "snippet_sha256": "92033704cc5fe4e2d76395dbe3434c347974d4977e4a9fb457187551ae3a0c9f"
+              },
+              {
+                "source": "important-dates",
+                "snippet_sha256": "e6675651be2dcae3764431981f057b72909213927bab020d110b9330a561db76"
+              },
+              {
+                "source": "industry-track",
+                "snippet_sha256": "0d3992f75782c1373e288e9498e811bdf94f3e0f96dcbaf66fb64e9bdd38514e"
+              }
+            ],
+            "note": "2026-10-16 核对：Research Track 本次重新显示初审结果 2026-12-15，与 Important Dates、Industry Track 一致，但与上轮已采用的 2026-12-21 不同。现有倒计时不变，将本轮三处官方页面一致的日期列为候选。",
+            "candidate": {
+              "value": "2026-12-15",
+              "status": "date_only",
+              "note": "2026-10-16 核对：Research Track、Important Dates 与 Industry Track 均列初审结果为 2026-12-15。",
+              "evidence": [
+                {
+                  "source": "research-track",
+                  "snippet_sha256": "92033704cc5fe4e2d76395dbe3434c347974d4977e4a9fb457187551ae3a0c9f",
+                  "quote": "Results Release | 15 December 2026",
+                  "highlights": [
+                    "15 December 2026"
+                  ]
+                },
+                {
+                  "source": "important-dates",
+                  "snippet_sha256": "e6675651be2dcae3764431981f057b72909213927bab020d110b9330a561db76",
+                  "quote": "Result Release | 15 December 2026",
+                  "highlights": [
+                    "15 December 2026"
+                  ]
+                },
+                {
+                  "source": "industry-track",
+                  "snippet_sha256": "0d3992f75782c1373e288e9498e811bdf94f3e0f96dcbaf66fb64e9bdd38514e",
+                  "quote": "15 December 2026 | Results Release",
+                  "highlights": [
+                    "15 December 2026"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "after_sha256": "70ed9c24d2e8c313c5679226918a9f025a666c2a1c1685d8fab31e92926ac86c",
+        "guard_sha256": "223a2474f3b5353b0b52be235ec66b456afde05b3b34a511e798bda1ae67ea0a",
+        "sha256": "44dae75c259311095193a11b66af959f07676074fbe84b400af374b03010d7b9"
+      }
+    },
+    {
+      "target": "current/www.rebuttal",
+      "action": "accept",
+      "reviewed_at": "2026-10-16T05:59:23Z",
+      "reason": "用户在本地对话中确认「全部同意」。2026-10-16 核对：Research Track、Important Dates 与 Industry Track 均列作者回复窗口为 2026-12-15 至 2026-12-20；作者回复截止采用窗口结束日 2026-12-20。",
+      "previous_value": "2026-12-31T23:59:59-12:00",
+      "proposal": {
+        "value": "2026-12-20",
+        "status": "date_only",
+        "note": "2026-10-16 核对：Research Track、Important Dates 与 Industry Track 均列作者回复窗口为 2026-12-15 至 2026-12-20；作者回复截止采用窗口结束日 2026-12-20。",
+        "evidence": [
+          {
+            "source": "research-track",
+            "snippet_sha256": "92033704cc5fe4e2d76395dbe3434c347974d4977e4a9fb457187551ae3a0c9f",
+            "quote": "Research & Industry Track Paper Rebuttal Period | 15-20 December 2026",
+            "highlights": [
+              "20 December 2026"
+            ]
+          },
+          {
+            "source": "important-dates",
+            "snippet_sha256": "e6675651be2dcae3764431981f057b72909213927bab020d110b9330a561db76",
+            "quote": "Rebuttal Period | 15-20 December 2026",
+            "highlights": [
+              "20 December 2026"
+            ]
+          },
+          {
+            "source": "industry-track",
+            "snippet_sha256": "0d3992f75782c1373e288e9498e811bdf94f3e0f96dcbaf66fb64e9bdd38514e",
+            "quote": "15-20 December 2026 | Research & Industry Track Paper Rebuttal Period",
+            "highlights": [
+              "20 December 2026"
+            ]
+          }
+        ]
+      },
+      "proposal_sha256": "6c6a9ddcfcce92d8c19c524cb3c9d987b15e1528f85c47d8457929b5e2c3959f",
+      "undo": {
+        "before": {
+          "record": {
+            "id": "www.rebuttal",
+            "title": "作者回复截止",
+            "compact_title": "WWW 回复",
+            "at": "2026-12-31T23:59:59-12:00",
+            "date_label": "2026 年 12 月 31 日 23:59:59 AoE",
+            "detail_label": "北京时间 2027 年 1 月 1 日 19:59:59",
+            "symbol": "bubble.left.and.bubble.right.fill"
+          },
+          "claim": {
+            "value": "2026-12-31T23:59:59-12:00",
+            "status": "conflict",
+            "evidence": [
+              {
+                "source": "research-track",
+                "snippet_sha256": "92033704cc5fe4e2d76395dbe3434c347974d4977e4a9fb457187551ae3a0c9f"
+              },
+              {
+                "source": "important-dates",
+                "snippet_sha256": "e6675651be2dcae3764431981f057b72909213927bab020d110b9330a561db76"
+              },
+              {
+                "source": "industry-track",
+                "snippet_sha256": "0d3992f75782c1373e288e9498e811bdf94f3e0f96dcbaf66fb64e9bdd38514e"
+              }
+            ],
+            "note": "2026-10-16 核对：Research Track 本次重新显示作者回复截止 2026-12-20，与 Important Dates、Industry Track 一致，但与上轮已采用的 2026-12-31 不同。现有倒计时不变，将本轮三处官方页面一致的日期列为候选。",
+            "candidate": {
+              "value": "2026-12-20",
+              "status": "date_only",
+              "note": "2026-10-16 核对：Research Track、Important Dates 与 Industry Track 均列作者回复窗口为 2026-12-15 至 2026-12-20；作者回复截止采用窗口结束日 2026-12-20。",
+              "evidence": [
+                {
+                  "source": "research-track",
+                  "snippet_sha256": "92033704cc5fe4e2d76395dbe3434c347974d4977e4a9fb457187551ae3a0c9f",
+                  "quote": "Research & Industry Track Paper Rebuttal Period | 15-20 December 2026",
+                  "highlights": [
+                    "20 December 2026"
+                  ]
+                },
+                {
+                  "source": "important-dates",
+                  "snippet_sha256": "e6675651be2dcae3764431981f057b72909213927bab020d110b9330a561db76",
+                  "quote": "Rebuttal Period | 15-20 December 2026",
+                  "highlights": [
+                    "20 December 2026"
+                  ]
+                },
+                {
+                  "source": "industry-track",
+                  "snippet_sha256": "0d3992f75782c1373e288e9498e811bdf94f3e0f96dcbaf66fb64e9bdd38514e",
+                  "quote": "15-20 December 2026 | Research & Industry Track Paper Rebuttal Period",
+                  "highlights": [
+                    "20 December 2026"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "after_sha256": "c0afa8a606b1554cd520d4ef9d124dc09ce6099f46fe19c07726fddd9ef54a3b",
+        "guard_sha256": "223a2474f3b5353b0b52be235ec66b456afde05b3b34a511e798bda1ae67ea0a",
+        "sha256": "ab7068b4d65298ec49e46d2215b7fbc3cf74d13b8798488208f70714fbf3be11"
       }
     }
   ]

@@ -8,7 +8,7 @@
       "url": "https://aaai.org/conference/aaai/aaai-27/",
       "final_url": "https://aaai.org/conference/aaai/aaai-27/",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:19Z",
+      "retrieved_at": "2026-11-04T01:20:15Z",
       "snippets": [
         {
           "section": "",
@@ -58,7 +58,7 @@
       "url": "https://aaai.org/conference/aaai/aaai-22/",
       "final_url": "https://aaai.org/conference/aaai/aaai-22/",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:20Z",
+      "retrieved_at": "2026-11-04T01:20:16Z",
       "snippets": [
         {
           "section": "AAAI 2022 Conference",
@@ -75,7 +75,7 @@
       "url": "https://aaai.org/conference/aaai/aaai-23/",
       "final_url": "https://aaai.org/conference/aaai/aaai-23/",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:20Z",
+      "retrieved_at": "2026-11-04T01:20:17Z",
       "snippets": [
         {
           "section": "AAAI 2023 Conference",
@@ -102,7 +102,7 @@
       "url": "https://aaai.org/conference/aaai/aaai-24/",
       "final_url": "https://aaai.org/conference/aaai/aaai-24/",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:20Z",
+      "retrieved_at": "2026-11-04T01:20:17Z",
       "snippets": [
         {
           "section": "",
@@ -149,7 +149,7 @@
       "url": "https://aaai.org/conference/aaai/aaai-25/",
       "final_url": "https://aaai.org/conference/aaai/aaai-25/",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:21Z",
+      "retrieved_at": "2026-11-04T01:20:17Z",
       "snippets": [
         {
           "section": "",
@@ -191,7 +191,7 @@
       "url": "https://aaai.org/conference/aaai/aaai-26/",
       "final_url": "https://aaai.org/conference/aaai/aaai-26/",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:21Z",
+      "retrieved_at": "2026-11-04T01:20:17Z",
       "snippets": [
         {
           "section": "",
@@ -228,7 +228,7 @@
       "url": "https://api2.openreview.net/groups?id=AAAI.org/2027/Conference",
       "final_url": "https://api2.openreview.net/groups?id=AAAI.org/2027/Conference",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:19Z",
+      "retrieved_at": "2026-11-04T01:20:16Z",
       "snippets": [
         {
           "section": "/groups/0/cdate",
@@ -270,7 +270,7 @@
       "url": "https://aaai.org/conference/aaai/aaai-27/main-technical-track-call/",
       "final_url": "https://aaai.org/conference/aaai/aaai-27/main-technical-track-call/",
       "status": 200,
-      "retrieved_at": "2026-10-12T05:16:05Z",
+      "retrieved_at": "2026-11-04T01:20:15Z",
       "snippets": [
         {
           "section": "Main Conference Timetable for Authors",

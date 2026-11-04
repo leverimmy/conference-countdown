@@ -8,7 +8,7 @@
       "url": "https://2027.ieeeicassp.org/call-for-papers/",
       "final_url": "https://2027.ieeeicassp.org/call-for-papers/",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:08Z",
+      "retrieved_at": "2026-11-04T01:20:02Z",
       "snippets": [
         {
           "section": "“Transforming signals – Enriching Perception”",
@@ -34,7 +34,7 @@
       "url": "https://2022.ieeeicassp.org/wp-content/uploads/2021/08/Call-for-Papers.pdf",
       "final_url": "https://2022.ieeeicassp.org/wp-content/uploads/2021/08/Call-for-Papers.pdf",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:09Z",
+      "retrieved_at": "2026-10-27T16:10:19Z",
       "snippets": [
         {
           "section": "PDF",
@@ -66,7 +66,7 @@
       "url": "https://2023.ieeeicassp.org/important-dates/",
       "final_url": "https://2023.ieeeicassp.org/important-dates/",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:09Z",
+      "retrieved_at": "2026-11-04T01:20:05Z",
       "snippets": [
         {
           "section": "Important Dates",
@@ -123,7 +123,7 @@
       "url": "https://cmsworkshops.com/ICASSP2024/papers/paper_kit.php",
       "final_url": "https://cmsworkshops.com/ICASSP2024/papers/paper_kit.php",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:09Z",
+      "retrieved_at": "2026-11-04T01:20:05Z",
       "snippets": [
         {
           "section": "",
@@ -180,7 +180,7 @@
       "url": "https://signalprocessingsociety.org/events/icassp-2025-2025-ieee-international-conference-acoustics-speech-and-signal-processing",
       "final_url": "https://signalprocessingsociety.org/events/icassp-2025-2025-ieee-international-conference-acoustics-speech-and-signal-processing",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:10Z",
+      "retrieved_at": "2026-11-04T01:20:05Z",
       "snippets": [
         {
           "section": "06",
@@ -197,7 +197,7 @@
       "url": "https://2026.ieeeicassp.org/call-for-papers/",
       "final_url": "https://2026.ieeeicassp.org/call-for-papers/",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:09Z",
+      "retrieved_at": "2026-11-04T01:20:05Z",
       "snippets": [
         {
           "section": "2026 IEEE International Conference on Acoustics, Speech, and Signal Processing",
@@ -208,6 +208,46 @@
           "section": "Top Reading",
           "text": "Top Reading",
           "sha256": "f77b372f457dcbe67074c4125f51d797070e076a72f03b1fa6332fb62a03e67c"
+        },
+        {
+          "section": "Paper submission is now open",
+          "text": "Paper submission is now open\ntoday 2025-07-17",
+          "sha256": "2ab91ed4e3e804ccd6dadc40305778d48b83bdff8fb1a8aa229239ce5c39e56a"
+        },
+        {
+          "section": "Open Preview is now active",
+          "text": "Open Preview is now active\ntoday 2026-04-25",
+          "sha256": "32a39dcbb9c08eaf4db5820f2086ff2a86d35637735967af7213bc6c426b50e8"
+        },
+        {
+          "section": "Call for Papers Released",
+          "text": "Call for Papers Released\ntoday 2025-03-19",
+          "sha256": "b4ef3f194fbd0de4846e6c25e23336a0236a8465907d1116f72e4355646210db"
+        },
+        {
+          "section": "Most Upvoted",
+          "text": "Most Upvoted",
+          "sha256": "3ac35255f5849b003e4a5eb5ffead6f57caa4b913ec24fe94afa0574010e92d2"
+        },
+        {
+          "section": "Paper submission is now open",
+          "text": "Paper submission is now open\ntoday 2025-07-17",
+          "sha256": "2ab91ed4e3e804ccd6dadc40305778d48b83bdff8fb1a8aa229239ce5c39e56a"
+        },
+        {
+          "section": "Open Preview is now active",
+          "text": "Open Preview is now active\ntoday 2026-04-25",
+          "sha256": "32a39dcbb9c08eaf4db5820f2086ff2a86d35637735967af7213bc6c426b50e8"
+        },
+        {
+          "section": "Call for Papers Released",
+          "text": "Call for Papers Released\ntoday 2025-03-19",
+          "sha256": "b4ef3f194fbd0de4846e6c25e23336a0236a8465907d1116f72e4355646210db"
+        },
+        {
+          "section": "Most Upvoted",
+          "text": "Most Upvoted",
+          "sha256": "3ac35255f5849b003e4a5eb5ffead6f57caa4b913ec24fe94afa0574010e92d2"
         },
         {
           "section": "Call for Papers",
@@ -221,7 +261,7 @@
         }
       ],
       "links": [],
-      "sha256": "e903e3e0588d56998e4555d2b28495f7c544db4dae050dc4753c88c28fd84cf4"
+      "sha256": "1cafd920b993b113d4342ad900d124bd36779f7bb8ef261cc7f0896789d893b1"
     },
     "important-dates": {
       "extractor": "date-context-v1",
@@ -229,7 +269,7 @@
       "url": "https://2027.ieeeicassp.org/important-dates/",
       "final_url": "https://2027.ieeeicassp.org/important-dates/",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:08Z",
+      "retrieved_at": "2026-11-04T01:20:02Z",
       "snippets": [
         {
           "section": "2027 IEEE International Conference on Acoustics, Speech, and Signal Processing 2027 IEEE International Conference on Acoustics, Speech, and Signal Processing",
@@ -251,7 +291,7 @@
       "url": "https://cmsworkshops.com/ICASSP2027/papers/paper_kit.php",
       "final_url": "https://cmsworkshops.com/ICASSP2027/papers/paper_kit.php",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:09Z",
+      "retrieved_at": "2026-11-04T01:20:05Z",
       "snippets": [
         {
           "section": "Important Dates",
@@ -278,7 +318,7 @@
       "url": "https://cmsworkshops.com/ICASSP2027/papers.php",
       "final_url": "https://cmsworkshops.com/ICASSP2027/papers.php",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:09Z",
+      "retrieved_at": "2026-11-04T01:20:03Z",
       "snippets": [
         {
           "section": "Equivalent Global Times for Paper Submission Deadline",

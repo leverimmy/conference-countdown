@@ -4,26 +4,21 @@
   "sources": {
     "acl-announcement": {
       "extractor": "date-context-v1",
-      "config_sha256": "c3bbbdfad1df2d4d600cd9bb4a0e1dda3447395f56efe9440aad9ece71e357c6",
+      "config_sha256": "8dac6a13322aa56e3a46b5e3fe6597a33f8bf7c380b2641be66d1d24210214ea",
       "url": "https://www.aclweb.org/portal/content/joint-call-workshops-proposals-2027",
       "final_url": "https://www.aclweb.org/portal/content/joint-call-workshops-proposals-2027",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:16Z",
+      "retrieved_at": "2026-11-04T01:20:11Z",
       "snippets": [
         {
           "section": "Joint Call for Workshops Proposals 2027",
-          "text": "Joint Call for Workshops Proposals 2027\nJuly 20, 2026 | BY blvns\nEvent Notification Type:",
-          "sha256": "9cf1bd5a2a67cb3a79ec39b0291e96f46ba0e7e4b5c990055ee01eb408f735e7"
+          "text": "Submission Deadline:\nFriday, 4 September 2026\nContact:",
+          "sha256": "ae07c3eac7090ca9ea1924d8fb29fe3ae8b941a0b785155539e18e22796c31fe"
         },
         {
           "section": "Joint Call for Workshops Proposals 2027",
-          "text": "Submission Deadline:\nFriday, 4 September 2026\nThe Association for Computational Linguistics invites proposals for workshops to be held in conjunction with one of the following conferences: EACL 2027, COLING 2027, NAACL 2027, ACL 2027, or EMNLP 2027. We solicit proposals in all areas of computational linguistics, broadly conceived to include related disciplines such as linguistics, speech, information retrieval, and multimodal processing.\nWorkshops will be held at one of the following conference venues:\nEACL 2027 (The 20th Conference of the European Chapter of the Association for Computational Linguistics), which will be held as a hybrid conference, and physically held in Athens, Greece, from March 9-14, 2027.\nCOLING 2027 (The 32nd International Conference on Computational Linguistics), which will be held as a hybrid conference, and physically held in Macau, China, from May 9-14.\nNAACL 2027 (The 2027 Annual Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics), which will be held as a hybrid conference, and physically held in San Francisco, USA, June 1-5, 2027.\nACL 2027 (The 65th Annual Meeting of the Association for Computational Linguistics), which will be held as a hybrid conference in the summer of 2027, physically held in Japan August 17-22.",
-          "sha256": "41686716589eb22b1b25fdce54c2d53f819f91a235260e93c466ab381a45f8bb"
-        },
-        {
-          "section": "Joint Call for Workshops Proposals 2027",
-          "text": "EMNLP 2027 (The 2027 Conference on Empirical Methods in Natural Language Processing), which will be held as a hybrid conference, tentatively scheduled for early November 2027 and physically held in Mexico or Central America.",
-          "sha256": "996f93a7a28795ed1a3ea2e24f9bf7e1081e197f0d7b81a9228d870b77fcbeac"
+          "text": "Workshops will be held at one of the following conference venues:\nEACL 2027 (The 20th Conference of the European Chapter of the Association for Computational Linguistics), which will be held as a hybrid conference, and physically held in Athens, Greece, from March 9-14, 2027.\nCOLING 2027 (The 32nd International Conference on Computational Linguistics), which will be held as a hybrid conference, and physically held in Macau, China, from May 9-14.\nNAACL 2027 (The 2027 Annual Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics), which will be held as a hybrid conference, and physically held in San Francisco, USA, June 1-5, 2027.\nACL 2027 (The 65th Annual Meeting of the Association for Computational Linguistics), which will be held as a hybrid conference in the summer of 2027, physically held in Japan August 17-22.\nEMNLP 2027 (The 2027 Conference on Empirical Methods in Natural Language Processing), which will be held as a hybrid conference, tentatively scheduled for early November 2027 and physically held in Mexico or Central America.",
+          "sha256": "2467edb21ecf5853f1672dd00d242164d38ce02d8babc811860783cdcaa9ef23"
         },
         {
           "section": "Joint Call for Workshops Proposals 2027",
@@ -39,24 +34,10 @@
           "section": "Joint Call for Workshops Proposals 2027",
           "text": "EMNLP 2027 (TBA)\nConference dates: TBA\nWorkshop Chairs",
           "sha256": "2ead97dbae19d00fff22f664d2d7df08d09efc2bef7f29ed0ae5ba733642c43d"
-        },
-        {
-          "section": "Latest Events",
-          "text": "Latest Events\nReminder: Call for Papers – Special Issue on the Ethics of NLP and CL, Computational Linguistics (deadline: 27 November 2026)\nPhilology Meets AI: Second Workshop on the Analysis of Rare Scripts",
-          "sha256": "b37e38c544aa0ac640249b052a2a57df5db4c4feef9186e6eef2c7c94ce06a83"
         }
       ],
-      "links": [
-        {
-          "url": "https://www.aclweb.org/portal/content/acl-2027-first-call-papers",
-          "title": "ACL 2027: First Call for Papers"
-        },
-        {
-          "url": "https://www.aclweb.org/portal/content/reminder-call-papers-special-issue-ethics-nlp-and-cl-computational-linguistics-deadline-27",
-          "title": "Reminder: Call for Papers – Special Issue on the Ethics of NLP and CL, Computational Linguistics (deadline: 27 November 2026)"
-        }
-      ],
-      "sha256": "13cdc83c9bf0210f7cbc21b510dc13da3238a490d7e02978d650d669a24c4b49"
+      "links": [],
+      "sha256": "14d8609a739e75e99a78ee29c88db870b65bff6f090eb3be2bbe7c8d7c048693"
     },
     "history-2022": {
       "extractor": "date-context-v1",
@@ -64,7 +45,7 @@
       "url": "https://2022.emnlp.org/calls/main_conference_papers/",
       "final_url": "https://2022.emnlp.org/calls/main_conference_papers/",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:17Z",
+      "retrieved_at": "2026-11-04T01:20:12Z",
       "snippets": [
         {
           "section": "Cross Submission Policy with ARR",
@@ -116,7 +97,7 @@
       "url": "https://2023.emnlp.org/",
       "final_url": "https://2023.emnlp.org/",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:18Z",
+      "retrieved_at": "2026-11-04T01:20:13Z",
       "snippets": [
         {
           "section": "The 2023 Conference on Empirical Methods in Natural Language Processing",
@@ -178,7 +159,7 @@
       "url": "https://2024.emnlp.org/calls/main_conference_papers/",
       "final_url": "https://2024.emnlp.org/calls/main_conference_papers/",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:18Z",
+      "retrieved_at": "2026-11-04T01:20:13Z",
       "snippets": [
         {
           "section": "Important Dates for EMNLP 2024",
@@ -195,7 +176,7 @@
       "url": "https://2025.emnlp.org/calls/main_conference_papers/",
       "final_url": "https://2025.emnlp.org/calls/main_conference_papers/",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:18Z",
+      "retrieved_at": "2026-11-04T01:20:13Z",
       "snippets": [
         {
           "section": "Important Dates",
@@ -227,7 +208,7 @@
       "url": "https://2026.emnlp.org/calls/main_conference_papers/",
       "final_url": "https://2026.emnlp.org/calls/main_conference_papers/",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:18Z",
+      "retrieved_at": "2026-11-04T01:20:14Z",
       "snippets": [
         {
           "section": "Important Dates",
@@ -256,7 +237,11 @@
       "evidence": [
         {
           "source": "acl-announcement",
-          "snippet_sha256": "996f93a7a28795ed1a3ea2e24f9bf7e1081e197f0d7b81a9228d870b77fcbeac"
+          "snippet_sha256": "2467edb21ecf5853f1672dd00d242164d38ce02d8babc811860783cdcaa9ef23",
+          "quote": "EMNLP 2027 (The 2027 Conference on Empirical Methods in Natural Language Processing), which will be held as a hybrid conference, tentatively scheduled for early November 2027 and physically held in Mexico or Central America.",
+          "highlights": [
+            "early November 2027"
+          ]
         }
       ],
       "note": "2026-10-02 核对：ACL 联合 Workshop 征集公告仅暂定 EMNLP 2027 在 11 月上旬举行，具体会期为 TBA；未找到主会投稿、作者回复、Commitment 或录用通知的确切日期。不将 Workshop 征集日期作为主会日期。"
@@ -267,7 +252,11 @@
       "evidence": [
         {
           "source": "acl-announcement",
-          "snippet_sha256": "996f93a7a28795ed1a3ea2e24f9bf7e1081e197f0d7b81a9228d870b77fcbeac"
+          "snippet_sha256": "2467edb21ecf5853f1672dd00d242164d38ce02d8babc811860783cdcaa9ef23",
+          "quote": "EMNLP 2027 (The 2027 Conference on Empirical Methods in Natural Language Processing), which will be held as a hybrid conference, tentatively scheduled for early November 2027 and physically held in Mexico or Central America.",
+          "highlights": [
+            "early November 2027"
+          ]
         }
       ],
       "note": "2026-10-02 核对：ACL 联合 Workshop 征集公告仅暂定 EMNLP 2027 在 11 月上旬举行，具体会期为 TBA；未找到主会投稿、作者回复、Commitment 或录用通知的确切日期。不将 Workshop 征集日期作为主会日期。"
@@ -278,7 +267,11 @@
       "evidence": [
         {
           "source": "acl-announcement",
-          "snippet_sha256": "996f93a7a28795ed1a3ea2e24f9bf7e1081e197f0d7b81a9228d870b77fcbeac"
+          "snippet_sha256": "2467edb21ecf5853f1672dd00d242164d38ce02d8babc811860783cdcaa9ef23",
+          "quote": "EMNLP 2027 (The 2027 Conference on Empirical Methods in Natural Language Processing), which will be held as a hybrid conference, tentatively scheduled for early November 2027 and physically held in Mexico or Central America.",
+          "highlights": [
+            "early November 2027"
+          ]
         }
       ],
       "note": "2026-10-02 核对：ACL 联合 Workshop 征集公告仅暂定 EMNLP 2027 在 11 月上旬举行，具体会期为 TBA；未找到主会投稿、作者回复、Commitment 或录用通知的确切日期。不将 Workshop 征集日期作为主会日期。"
@@ -289,7 +282,11 @@
       "evidence": [
         {
           "source": "acl-announcement",
-          "snippet_sha256": "996f93a7a28795ed1a3ea2e24f9bf7e1081e197f0d7b81a9228d870b77fcbeac"
+          "snippet_sha256": "2467edb21ecf5853f1672dd00d242164d38ce02d8babc811860783cdcaa9ef23",
+          "quote": "EMNLP 2027 (The 2027 Conference on Empirical Methods in Natural Language Processing), which will be held as a hybrid conference, tentatively scheduled for early November 2027 and physically held in Mexico or Central America.",
+          "highlights": [
+            "early November 2027"
+          ]
         }
       ],
       "note": "2026-10-02 核对：ACL 联合 Workshop 征集公告仅暂定 EMNLP 2027 在 11 月上旬举行，具体会期为 TBA；未找到主会投稿、作者回复、Commitment 或录用通知的确切日期。不将 Workshop 征集日期作为主会日期。"
@@ -300,7 +297,11 @@
       "evidence": [
         {
           "source": "acl-announcement",
-          "snippet_sha256": "996f93a7a28795ed1a3ea2e24f9bf7e1081e197f0d7b81a9228d870b77fcbeac"
+          "snippet_sha256": "2467edb21ecf5853f1672dd00d242164d38ce02d8babc811860783cdcaa9ef23",
+          "quote": "EMNLP 2027 (The 2027 Conference on Empirical Methods in Natural Language Processing), which will be held as a hybrid conference, tentatively scheduled for early November 2027 and physically held in Mexico or Central America.",
+          "highlights": [
+            "early November 2027"
+          ]
         }
       ],
       "note": "2026-10-02 核对：ACL 联合 Workshop 征集公告仅暂定 EMNLP 2027 在 11 月上旬举行，具体会期为 TBA；未找到主会投稿、作者回复、Commitment 或录用通知的确切日期。不将 Workshop 征集日期作为主会日期。"
@@ -311,7 +312,11 @@
       "evidence": [
         {
           "source": "acl-announcement",
-          "snippet_sha256": "996f93a7a28795ed1a3ea2e24f9bf7e1081e197f0d7b81a9228d870b77fcbeac"
+          "snippet_sha256": "2467edb21ecf5853f1672dd00d242164d38ce02d8babc811860783cdcaa9ef23",
+          "quote": "EMNLP 2027 (The 2027 Conference on Empirical Methods in Natural Language Processing), which will be held as a hybrid conference, tentatively scheduled for early November 2027 and physically held in Mexico or Central America.",
+          "highlights": [
+            "early November 2027"
+          ]
         }
       ],
       "note": "2026-10-02 核对：ACL 联合 Workshop 征集公告仅暂定 EMNLP 2027 在 11 月上旬举行，具体会期为 TBA；未找到主会投稿、作者回复、Commitment 或录用通知的确切日期。不将 Workshop 征集日期作为主会日期。"

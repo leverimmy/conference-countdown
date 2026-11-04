@@ -4,34 +4,20 @@
   "sources": {
     "acl-portal": {
       "extractor": "date-context-v1",
-      "config_sha256": "d02b745e9d686bc0a912913a6ae3f794675abb98aea988a79a03d2db1a6c4e26",
+      "config_sha256": "56fcee77edac857133cb7272694503df2ccf5d7d5cc4868138967577da56b67e",
       "url": "https://www.aclweb.org/portal/",
       "final_url": "https://www.aclweb.org/portal/",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:00Z",
+      "retrieved_at": "2026-11-04T01:19:59Z",
       "snippets": [
         {
           "section": "Statement from ACL and EACL 2026 Organizers",
           "text": "Statement from ACL and EACL 2026 Organizers\nNovember 29, 2025 | BY webmaster\nOn Nov 27, OpenReview was notified of a software bug that allowed unauthorized access to authors, reviewers, and area chairs. We are grateful to the OpenReview team for fixing the issue quickly.\nRead more about Statement from ACL and EACL 2026 Organizers",
           "sha256": "6f90c9d116e5891135342a26bde8ee37c5cf702b8d2970a9f12148abcdb59023"
-        },
-        {
-          "section": "Latest Events",
-          "text": "Latest Events\nReminder: Call for Papers – Special Issue on the Ethics of NLP and CL, Computational Linguistics (deadline: 27 November 2026)\nPhilology Meets AI: Second Workshop on the Analysis of Rare Scripts",
-          "sha256": "b37e38c544aa0ac640249b052a2a57df5db4c4feef9186e6eef2c7c94ce06a83"
         }
       ],
-      "links": [
-        {
-          "url": "https://www.aclweb.org/portal/content/acl-2027-first-call-papers",
-          "title": "ACL 2027: First Call for Papers"
-        },
-        {
-          "url": "https://www.aclweb.org/portal/content/reminder-call-papers-special-issue-ethics-nlp-and-cl-computational-linguistics-deadline-27",
-          "title": "Reminder: Call for Papers – Special Issue on the Ethics of NLP and CL, Computational Linguistics (deadline: 27 November 2026)"
-        }
-      ],
-      "sha256": "4a1e63affb09eb0e2c285e672ea8c2ae91b3e57d548c725e13cb56176c69537f"
+      "links": [],
+      "sha256": "e8f04b21587aac5235331b3f3079b9b473aebe760bf3edcd47d4cce26bccbb6f"
     },
     "conference-site": {
       "extractor": "date-context-v1",
@@ -39,7 +25,7 @@
       "url": "https://2027.aclweb.org/",
       "final_url": "https://2027.aclweb.org/",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:01Z",
+      "retrieved_at": "2026-11-04T01:19:58Z",
       "snippets": [
         {
           "section": "The 65th Annual Meeting of the Association for Computational Linguistics",
@@ -81,7 +67,7 @@
       "url": "https://2022.aclweb.org/post/acl-2022-chair-blog-post-faq.html",
       "final_url": "https://2022.aclweb.org/post/acl-2022-chair-blog-post-faq.html",
       "status": 200,
-      "retrieved_at": "2026-10-12T05:13:34Z",
+      "retrieved_at": "2026-11-04T01:19:59Z",
       "snippets": [
         {
           "section": "FAQ for Paper Submission and Commitment and for Reviewers/Action Editors for ARR w.r.t. ACL 2022",
@@ -123,7 +109,7 @@
       "url": "https://2023.aclweb.org/calls/main_conference/",
       "final_url": "https://2023.aclweb.org/calls/main_conference/",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:08Z",
+      "retrieved_at": "2026-11-04T01:19:59Z",
       "snippets": [
         {
           "section": "Main Conference",
@@ -175,7 +161,7 @@
       "url": "https://2024.aclweb.org/calls/main_conference_papers/",
       "final_url": "https://2024.aclweb.org/calls/main_conference_papers/",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:02Z",
+      "retrieved_at": "2026-11-04T01:19:59Z",
       "snippets": [
         {
           "section": "ACL 2024",
@@ -202,7 +188,7 @@
       "url": "https://2025.aclweb.org/calls/main_conference_papers/",
       "final_url": "https://2025.aclweb.org/calls/main_conference_papers/",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:08Z",
+      "retrieved_at": "2026-11-04T01:20:00Z",
       "snippets": [
         {
           "section": "ACL 2025",
@@ -229,7 +215,7 @@
       "url": "https://2026.aclweb.org/",
       "final_url": "https://2026.aclweb.org/",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:03Z",
+      "retrieved_at": "2026-11-04T01:20:00Z",
       "snippets": [
         {
           "section": "The 64th Annual Meeting of the Association for Computational Linguistics",
@@ -271,12 +257,12 @@
       "url": "https://aclrollingreview.org/dates",
       "final_url": "https://aclrollingreview.org/dates",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:00Z",
+      "retrieved_at": "2026-11-04T01:19:58Z",
       "snippets": [
         {
           "section": "Reviewing Schedule",
-          "text": "Cycle | Submission | Reviewer registration | Reviews due | Author Response | Meta-reviews release date | Cycle End\nMarch 2026 | March 16 | March 18 | April 20 | April 28-May 4 | May 21 | May 24\nMay 2026 | May 25 | May 27 | July 2 | July 8-July 14 | July 30 | August 2\nAugust 2026 | August 3 | August 5 | September 7 | September 14-September 24* | October 8 | October 11\nOctober 2026 | October 12 | October 14 | November 16 | November 24-November 30 | December 17 | December 20\n*Note: in August 2026 cycle, the author response period is split into 3 phases, where the initial author response is due on September 19. Please see the instructions emailed to the authors.\nNote that in addition to submission and author response dates, the following action points are now listed, as non-compliance may result in desk rejection or sanctions (see more details at https://aclrollingreview.org/incentives2025):",
-          "sha256": "c7971e184798ee192cf92a9324c5d10dec7786c4326e6cc85a4cd1d1a4a2b6a2"
+          "text": "Cycle | Submission | Reviewer registration | Reviews due | Author Response | Meta-reviews release date | Cycle End\nMarch 2026 | March 16 | March 18 | April 20 | April 28-May 4 | May 21 | May 24\nMay 2026 | May 25 | May 27 | July 2 | July 8-July 14 | July 30 | August 2\nAugust 2026 | August 3 | August 5 | September 7 | September 14-September 24* | October 8 | October 11\nOctober 2026 | October 12 | October 14 | November 16 | November 24-November 30 | December 17 | December 20\nNote that in addition to submission and author response dates, the following action points are now listed, as non-compliance may result in desk rejection or sanctions:",
+          "sha256": "5b721da42665d32086762326363a67bca81a14c138b453fa6b1daa7c08c668ce"
         },
         {
           "section": "Submission to Participating Venues",
@@ -285,7 +271,7 @@
         }
       ],
       "links": [],
-      "sha256": "4a5c8eda859a1b1dee4bab126c2ddff1a3a5b7fd6c383eb8fc84a2a6fa519939"
+      "sha256": "eb3c0c8862517e2df453d07beb487f0177e6a60a413de2f46e00130c0ec3dabf"
     },
     "main-papers": {
       "extractor": "date-context-v1",
@@ -293,7 +279,7 @@
       "url": "https://2027.aclweb.org/calls/main/",
       "final_url": "https://2027.aclweb.org/calls/main/",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:01Z",
+      "retrieved_at": "2026-11-04T01:19:58Z",
       "snippets": [
         {
           "section": "Important Dates",
@@ -310,7 +296,7 @@
       "url": "https://www.aclweb.org/portal/content/acl-2027-first-call-papers",
       "final_url": "https://www.aclweb.org/portal/content/acl-2027-first-call-papers",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:00Z",
+      "retrieved_at": "2026-11-04T01:19:59Z",
       "snippets": [
         {
           "section": "ACL 2027: First Call for Papers",
@@ -364,7 +350,7 @@
         },
         {
           "source": "arr-dates",
-          "snippet_sha256": "c7971e184798ee192cf92a9324c5d10dec7786c4326e6cc85a4cd1d1a4a2b6a2"
+          "snippet_sha256": "5b721da42665d32086762326363a67bca81a14c138b453fa6b1daa7c08c668ce"
         }
       ],
       "note": "2026-10-08 核对：官网及 ACL Member Portal 的主会 CFP 明确 ARR 投稿截止为 2027-01-04，但未列出该轮作者回复窗口；ARR Reviewing Schedule 仍只列至 2026 年 10 月轮次。保留预测，不套用其他轮次或 Workshop 的日程。"
@@ -379,7 +365,7 @@
         },
         {
           "source": "arr-dates",
-          "snippet_sha256": "c7971e184798ee192cf92a9324c5d10dec7786c4326e6cc85a4cd1d1a4a2b6a2"
+          "snippet_sha256": "5b721da42665d32086762326363a67bca81a14c138b453fa6b1daa7c08c668ce"
         }
       ],
       "note": "2026-10-08 核对：官网及 ACL Member Portal 的主会 CFP 明确 ARR 投稿截止为 2027-01-04，但未列出该轮作者回复窗口；ARR Reviewing Schedule 仍只列至 2026 年 10 月轮次。保留预测，不套用其他轮次或 Workshop 的日程。"

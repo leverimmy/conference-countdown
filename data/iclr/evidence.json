@@ -8,7 +8,7 @@
       "url": "https://iclr.cc/Conferences/2027/Dates",
       "final_url": "https://iclr.cc/Conferences/2027/Dates",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:02Z",
+      "retrieved_at": "2026-11-04T01:20:00Z",
       "snippets": [
         {
           "section": "ICLR 2027 Meeting Dates",
@@ -48,7 +48,7 @@
       "url": "https://iclr.cc/Conferences/2022/Dates",
       "final_url": "https://iclr.cc/Conferences/2022/Dates",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:03Z",
+      "retrieved_at": "2026-11-04T01:20:00Z",
       "snippets": [
         {
           "section": "ICLR 2022 Meeting Dates",
@@ -85,7 +85,7 @@
       "url": "https://iclr.cc/Conferences/2023/Dates",
       "final_url": "https://iclr.cc/Conferences/2023/Dates",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:03Z",
+      "retrieved_at": "2026-11-04T01:20:01Z",
       "snippets": [
         {
           "section": "ICLR 2023 Meeting Dates",
@@ -127,7 +127,7 @@
       "url": "https://iclr.cc/Conferences/2024/Dates",
       "final_url": "https://iclr.cc/Conferences/2024/Dates",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:03Z",
+      "retrieved_at": "2026-11-04T01:20:01Z",
       "snippets": [
         {
           "section": "ICLR 2024 Meeting Dates",
@@ -169,7 +169,7 @@
       "url": "https://iclr.cc/Conferences/2025/Dates",
       "final_url": "https://iclr.cc/Conferences/2025/Dates",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:04Z",
+      "retrieved_at": "2026-11-04T01:20:01Z",
       "snippets": [
         {
           "section": "ICLR 2025 Meeting Dates",
@@ -211,7 +211,7 @@
       "url": "https://iclr.cc/Conferences/2026/Dates",
       "final_url": "https://iclr.cc/Conferences/2026/Dates",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:04Z",
+      "retrieved_at": "2026-11-04T01:20:01Z",
       "snippets": [
         {
           "section": "ICLR 2026 Meeting Dates",
@@ -253,7 +253,7 @@
       "url": "https://api2.openreview.net/groups?id=ICLR.cc/2027/Conference",
       "final_url": "https://api2.openreview.net/groups?id=ICLR.cc/2027/Conference",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:02Z",
+      "retrieved_at": "2026-11-04T01:19:59Z",
       "snippets": [
         {
           "section": "/groups/0/cdate",
@@ -267,8 +267,8 @@
         },
         {
           "section": "/groups/0/mdate",
-          "text": "{\"path\": \"/groups/0/mdate\", \"value\": 1791600722116}\nUTC: 2026-10-10T02:52:02.116000+00:00",
-          "sha256": "148d5a44acea607f156bad93c47eec976c0a5531223924e20a420a52493170ab"
+          "text": "{\"path\": \"/groups/0/mdate\", \"value\": 1793721235392}\nUTC: 2026-11-03T15:53:55.392000+00:00",
+          "sha256": "5e3899b6982dd6359a66a6eab287bfc8b1267865e2ca8e0434d9798ca170c0a0"
         },
         {
           "section": "/groups/0/tcdate",
@@ -277,12 +277,12 @@
         },
         {
           "section": "/groups/0/tmdate",
-          "text": "{\"path\": \"/groups/0/tmdate\", \"value\": 1791600722116}\nUTC: 2026-10-10T02:52:02.116000+00:00",
-          "sha256": "c461351ecbd24bbb5f15a18deefcfacefec4551c0c9128f55f08f8955ed9e61c"
+          "text": "{\"path\": \"/groups/0/tmdate\", \"value\": 1793721235392}\nUTC: 2026-11-03T15:53:55.392000+00:00",
+          "sha256": "33ab8f1378a71e87f9c72d792a0a2dcb78b5ee798dac04044d53dc2f2d54c93d"
         }
       ],
       "links": [],
-      "sha256": "e3937dc8d59dd08f7d80800450801a980c6601cadec5d8d4cd1c0e666302a90b"
+      "sha256": "e088f6993f195978cf9f0b26c542eb74be49cb3e669337664b984462061897e5"
     },
     "call-for-papers": {
       "extractor": "date-context-v1",
@@ -290,7 +290,7 @@
       "url": "https://iclr.cc/Conferences/2027/CallForPapers",
       "final_url": "https://iclr.cc/Conferences/2027/CallForPapers",
       "status": 200,
-      "retrieved_at": "2026-10-12T04:59:02Z",
+      "retrieved_at": "2026-11-04T01:20:00Z",
       "snippets": [
         {
           "section": "Key dates",
@@ -401,9 +401,17 @@
           "highlights": [
             "April 26 - 28"
           ]
+        },
+        {
+          "source": "dates",
+          "snippet_sha256": "dbf3eb2d7b42288cafaf3ae15ba4046f2e20f270fffacecb3cef7c994b4eeddd",
+          "quote": "Workshops | April 29 - 30",
+          "highlights": [
+            "April 29 - 30"
+          ]
         }
       ],
-      "note": "该段落直接对应事件的日历日期；它不完整证明 App 使用的精确时刻或时区。"
+      "note": "2026-10-21 核对：官方 Dates 页列主会为 2027-04-26 至 04-28，Workshops 为 04-29 至 04-30；会议开幕与显示范围采用包含 Workshops 的整体会期 04-26 至 04-30。原文不证明具体开幕时刻或时区。"
     },
     "history/2022/abstract_deadline": {
       "value": "2021-09-28",

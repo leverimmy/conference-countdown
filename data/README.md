@@ -25,7 +25,9 @@ data/
 - `review_release`、`rebuttal_deadline`、`final_decision`
 - `conference_start`、`conference_end`
 
-日期为 `YYYY-MM-DD`。会期可能包括教程、研讨会或 Expo，应在证据说明中写清范围。
+日期为 `YYYY-MM-DD`。投稿、评审、作者回复和录用通知只维护主会（Main Conference / Main Technical Track），不收录 Workshop、Tutorial 等附属活动的独立投稿日程。
+
+会议开幕及历史记录的 `conference_start` / `conference_end` 则采用官方公布的整体会期，包含 Workshop、Tutorial、Expo 等活动，不限于 Main Conference 的日期。来源页面可以包含多种活动：投稿相关证据须对应主会条目，会期证据须对应整体会议。
 
 预测器使用历届事件相对开幕的提前天数中位数；目标会期也未公布时，先估计开幕月日。显示的误差是样本相对中位数的最大绝对偏差，并非官方置信区间。
 
