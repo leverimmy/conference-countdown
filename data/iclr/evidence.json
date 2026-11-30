@@ -8,7 +8,7 @@
       "url": "https://iclr.cc/Conferences/2027/Dates",
       "final_url": "https://iclr.cc/Conferences/2027/Dates",
       "status": 200,
-      "retrieved_at": "2026-11-04T01:20:00Z",
+      "retrieved_at": "2026-11-30T03:41:48Z",
       "snippets": [
         {
           "section": "ICLR 2027 Meeting Dates",
@@ -16,14 +16,19 @@
           "sha256": "dbf3eb2d7b42288cafaf3ae15ba4046f2e20f270fffacecb3cef7c994b4eeddd"
         },
         {
-          "section": "Dates and Deadlines",
-          "text": "Paper Submissions\nAbstract Deadline | Sep 18 '26 (Anywhere on Earth)\nPaper Deadline | Sep 25 '26 (Anywhere on Earth)\nReviews Released | Nov 05 '26\nAuthor- Reviewer Discussion Begins | Nov 05 '26\nAuthor- Reviewer Discussion Ends | Nov 18 '26\nReviewer- A C Discussion and Meta-reviewing Begins | Nov 19 '26\nReviewer- A C Discussion and Meta-reviewing Ends | Dec 16 '26",
-          "sha256": "c4d6cef4a2ec54b974f91e2d7038b8b9f9f35353902f6b6c4c27d50fbd174046"
+          "section": "Important Dates and Deadlines",
+          "text": "Name | Date (America/Los_Angeles) | Countdown\nCareers Site Opens | Dec 23 '26 05:00 AM PST\nRegistration Open | Dec 23 '26 10:00 AM PST\nSponsorApplicationClose | Apr 19 '27 10:55 AM PDT\nSponsorInsuranceDeadline | Apr 19 '27 10:56 AM PDT\nCareers Site Posting Deadline | Apr 23 '27 02:00 PM PDT\nCareers Site Closes | May 26 '27 12:00 AM PDT",
+          "sha256": "fd39da484d003f318c61a38b1f89b6b7552ed680e94badb58fada9aa89d919f0"
         },
         {
           "section": "Dates and Deadlines",
-          "text": "Final Decisions | Dec 16 '26\nSuccessful Page Load",
-          "sha256": "5f1173a6b2d6d80d7c1759fe453f1777a9cd85d456c9f59d341222091a8fa5a7"
+          "text": "Dates and Deadlines\nPaper Submissions\nAbstract Deadline | Sep 18 '26 (Anywhere on Earth)\nPaper Deadline | Sep 25 '26 (Anywhere on Earth)\nReviews Released | Nov 05 '26\nAuthor- Reviewer Discussion Begins | Nov 05 '26\nAuthor- Reviewer Discussion Ends | Nov 18 '26\nReviewer- A C Discussion and Meta-reviewing Begins | Nov 19 '26",
+          "sha256": "c24d79b93ff4c1c6b7a855caebe011a4edd439311ec37a3498c93f513ae39c5d"
+        },
+        {
+          "section": "Dates and Deadlines",
+          "text": "Reviewer- A C Discussion and Meta-reviewing Ends | Dec 16 '26\nFinal Decisions | Dec 16 '26\nSponsors\nSponsor Portal Open | Nov 06 '26 09:00 PM UTC\nSuccessful Page Load",
+          "sha256": "15c90b7124395a71040574a4e5f0d3a5aa1ca5327a1620d5d0b22ddd59983210"
         }
       ],
       "links": [
@@ -40,7 +45,7 @@
           "title": "ICLR Proceedings at OpenReview"
         }
       ],
-      "sha256": "cb86669b4fe60eb6b158c88dc485d1c91b6d745e5a599ee13972c9485e63a87f"
+      "sha256": "6453bd0249106eae8c79854e56704e627d03973766baeab0e6e6ecf40a735e3f"
     },
     "history-2022": {
       "extractor": "date-context-v1",
@@ -253,7 +258,7 @@
       "url": "https://api2.openreview.net/groups?id=ICLR.cc/2027/Conference",
       "final_url": "https://api2.openreview.net/groups?id=ICLR.cc/2027/Conference",
       "status": 200,
-      "retrieved_at": "2026-11-04T01:19:59Z",
+      "retrieved_at": "2026-11-30T03:41:47Z",
       "snippets": [
         {
           "section": "/groups/0/cdate",
@@ -267,8 +272,8 @@
         },
         {
           "section": "/groups/0/mdate",
-          "text": "{\"path\": \"/groups/0/mdate\", \"value\": 1793721235392}\nUTC: 2026-11-03T15:53:55.392000+00:00",
-          "sha256": "5e3899b6982dd6359a66a6eab287bfc8b1267865e2ca8e0434d9798ca170c0a0"
+          "text": "{\"path\": \"/groups/0/mdate\", \"value\": 1793965894011}\nUTC: 2026-11-06T11:51:34.011000+00:00",
+          "sha256": "d8d624f8ee28aaa12e8991ff2bc57937802c210032983a037a3396bf55d021e3"
         },
         {
           "section": "/groups/0/tcdate",
@@ -277,12 +282,12 @@
         },
         {
           "section": "/groups/0/tmdate",
-          "text": "{\"path\": \"/groups/0/tmdate\", \"value\": 1793721235392}\nUTC: 2026-11-03T15:53:55.392000+00:00",
-          "sha256": "33ab8f1378a71e87f9c72d792a0a2dcb78b5ee798dac04044d53dc2f2d54c93d"
+          "text": "{\"path\": \"/groups/0/tmdate\", \"value\": 1793965894011}\nUTC: 2026-11-06T11:51:34.011000+00:00",
+          "sha256": "12090afd73cbff86a2494c1b1a75878bed629776793de930ba5ce9e9ea47ce3b"
         }
       ],
       "links": [],
-      "sha256": "e088f6993f195978cf9f0b26c542eb74be49cb3e669337664b984462061897e5"
+      "sha256": "51ec9712e9f7a2067f8859ce467ea239c464c943fe9b9c5183c44c29c57885fb"
     },
     "call-for-papers": {
       "extractor": "date-context-v1",
@@ -339,7 +344,11 @@
       "evidence": [
         {
           "source": "dates",
-          "snippet_sha256": "c4d6cef4a2ec54b974f91e2d7038b8b9f9f35353902f6b6c4c27d50fbd174046"
+          "snippet_sha256": "c24d79b93ff4c1c6b7a855caebe011a4edd439311ec37a3498c93f513ae39c5d",
+          "quote": "Reviews Released | Nov 05 '26",
+          "highlights": [
+            "Nov 05 '26"
+          ]
         },
         {
           "source": "call-for-papers",
@@ -358,7 +367,11 @@
       "evidence": [
         {
           "source": "dates",
-          "snippet_sha256": "c4d6cef4a2ec54b974f91e2d7038b8b9f9f35353902f6b6c4c27d50fbd174046"
+          "snippet_sha256": "c24d79b93ff4c1c6b7a855caebe011a4edd439311ec37a3498c93f513ae39c5d",
+          "quote": "Author- Reviewer Discussion Ends | Nov 18 '26",
+          "highlights": [
+            "Nov 18 '26"
+          ]
         },
         {
           "source": "call-for-papers",
@@ -377,7 +390,11 @@
       "evidence": [
         {
           "source": "dates",
-          "snippet_sha256": "5f1173a6b2d6d80d7c1759fe453f1777a9cd85d456c9f59d341222091a8fa5a7"
+          "snippet_sha256": "15c90b7124395a71040574a4e5f0d3a5aa1ca5327a1620d5d0b22ddd59983210",
+          "quote": "Final Decisions | Dec 16 '26",
+          "highlights": [
+            "Dec 16 '26"
+          ]
         },
         {
           "source": "call-for-papers",

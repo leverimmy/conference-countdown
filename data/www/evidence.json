@@ -8,7 +8,7 @@
       "url": "https://acmweb2027.org/",
       "final_url": "https://www2027.thewebconf.org/",
       "status": 200,
-      "retrieved_at": "2026-11-04T01:19:58Z",
+      "retrieved_at": "2026-11-30T03:41:48Z",
       "snippets": [
         {
           "section": "",
@@ -27,8 +27,13 @@
         },
         {
           "section": "📍 Dublin Royal Convention Centre, Dublin, Ireland",
-          "text": "📍 Dublin Royal Convention Centre, Dublin, Ireland\nNews & Updates\n03 November 2026\nNotice to authors: Preprints during the review period",
-          "sha256": "e11d5066a02397e3cf6307157bd231f1b6fbb9100947642f0014b34b62945a71"
+          "text": "📍 Dublin Royal Convention Centre, Dublin, Ireland\nNews & Updates\n17 November 2026\nImportant dates for Web4All 2027 are now available.\n11 November 2026\nCall for Industry Innovation Forum proposals is now open.\nList of accepted workshops for The ACM Web Conference 2027 is now available.\n03 November 2026",
+          "sha256": "574def2f65d2b1a66d5574ffb5ee25f2995329a1d0c18aed2010bc14066caeeb"
+        },
+        {
+          "section": "📍 Dublin Royal Convention Centre, Dublin, Ireland",
+          "text": "Notice to authors: Preprints during the review period",
+          "sha256": "326db2fab7b16c542eba78e49daef33be0040a22cda61b6e4fd11ff3685b1c52"
         },
         {
           "section": "📍 Dublin Royal Convention Centre, Dublin, Ireland",
@@ -80,7 +85,7 @@
           "title": "Call for Resource Submissions"
         }
       ],
-      "sha256": "ee7419299db3f4bd50efd244710ff9190040091cf69302e3c940a1fb17e01db3"
+      "sha256": "455361c1c925048bae31e629450c104c6f75b9eeef070d0490c174ebcf384d36"
     },
     "history-2022": {
       "extractor": "date-context-v1",
@@ -248,12 +253,12 @@
       "url": "https://acmweb2027.org/important-dates/",
       "final_url": "https://acmweb2027.org/important-dates/",
       "status": 200,
-      "retrieved_at": "2026-11-04T01:19:57Z",
+      "retrieved_at": "2026-11-30T03:41:43Z",
       "snippets": [
         {
           "section": "Research & Industry Track Papers",
-          "text": "Research & Industry Track Papers\nAbstract Submission | 18 October 2026\nPaper Submission | 25 October 2026\nResult Release | 15 December 2026\nRebuttal Period | 15-20 December 2026\nNotification | 4 January 2027\nFinal Version Deadline | 31 January 2027",
-          "sha256": "e6675651be2dcae3764431981f057b72909213927bab020d110b9330a561db76"
+          "text": "Research & Industry Track Papers\nAbstract Submission | [removed] 18 October 2026 [/removed]\nPaper Submission | [removed] 25 October 2026 [/removed]\nResult Release | 15 December 2026\nRebuttal Period | 15-20 December 2026\nNotification | 04 January 2027\nFinal Version Deadline | 31 January 2027",
+          "sha256": "704d2ef562c87e748b205e3c7ba12aadb162f5884fa9c5c42534fcaa2696ca84"
         }
       ],
       "links": [
@@ -274,7 +279,7 @@
           "title": "Research Track Papers"
         }
       ],
-      "sha256": "e0d91a28c0306e8c36bdb95f73da85be3e38de5dd68c136f4b872a312be85a2a"
+      "sha256": "d8b0bedbf20ee55c3c35ee64a748c3bf4ea5a8bbdd58d584cbaa23718d03f729"
     },
     "openreview": {
       "extractor": "date-context-v1",
@@ -282,7 +287,7 @@
       "url": "https://api2.openreview.net/groups?id=ACM.org/TheWebConf/2027/Conference_Long_Papers",
       "final_url": "https://api2.openreview.net/groups?id=ACM.org/TheWebConf/2027/Conference_Long_Papers",
       "status": 200,
-      "retrieved_at": "2026-11-04T01:19:55Z",
+      "retrieved_at": "2026-11-30T03:41:43Z",
       "snippets": [
         {
           "section": "/groups/0/cdate",
@@ -301,8 +306,8 @@
         },
         {
           "section": "/groups/0/mdate",
-          "text": "{\"path\": \"/groups/0/mdate\", \"value\": 1792059063180}\nUTC: 2026-10-15T10:11:03.180000+00:00",
-          "sha256": "d644156a293325df45a1a70ea7848c3fea6bd7e710cd06acb63bcc51d0793225"
+          "text": "{\"path\": \"/groups/0/mdate\", \"value\": 1795900611201}\nUTC: 2026-11-28T21:16:51.201000+00:00",
+          "sha256": "807b3ae7eb54b1b6b3b51434d61e5a83772d05b19ad99f1f4ebcd95174d9c45e"
         },
         {
           "section": "/groups/0/tcdate",
@@ -311,12 +316,12 @@
         },
         {
           "section": "/groups/0/tmdate",
-          "text": "{\"path\": \"/groups/0/tmdate\", \"value\": 1792059063180}\nUTC: 2026-10-15T10:11:03.180000+00:00",
-          "sha256": "cd839b4fa4354efab8f03a175fc7448e39c2260377a6f272537fa70071852751"
+          "text": "{\"path\": \"/groups/0/tmdate\", \"value\": 1795900611201}\nUTC: 2026-11-28T21:16:51.201000+00:00",
+          "sha256": "162b7e5f693dff29a1c67c6d798ff2231e26d3cd1fcfe572e05027e6405171f7"
         }
       ],
       "links": [],
-      "sha256": "03d7daed7458d404b32c80765882b48862c5369697c3e7f5a4d4aaf34d53b975"
+      "sha256": "efecf3a7aabd77ebc956f85e860c35274ab271f944add88a4cadc388e6087cc4"
     },
     "research-track": {
       "extractor": "date-context-v1",
@@ -324,7 +329,7 @@
       "url": "https://www2027.thewebconf.org/research-track-papers/",
       "final_url": "https://www2027.thewebconf.org/research-track-papers/",
       "status": 200,
-      "retrieved_at": "2026-11-04T01:19:58Z",
+      "retrieved_at": "2026-11-30T03:41:43Z",
       "snippets": [
         {
           "section": "Call for Research Track Papers",
@@ -332,18 +337,18 @@
           "sha256": "c5e0081589013818a67a57d5089e6fe6882fe41f2c257d549609726e7c5bd166"
         },
         {
-          "section": "Important Dates",
-          "text": "Important Dates\nAbstract Submission Deadline | 18 October 2026\nFull Paper Submission Deadline | 25 October 2026\nResults Release | 15 December 2026\nResearch & Industry Track Paper Rebuttal Period | 15-20 December 2026\nNotification | 04 January 2027\nResearch & Industry Track Paper Final Version Deadline | 31 January 2027\nACM Web Conference in Dublin | 10-14 May 2027",
-          "sha256": "92033704cc5fe4e2d76395dbe3434c347974d4977e4a9fb457187551ae3a0c9f"
+          "section": "Long Papers",
+          "text": "Long Papers\nAbstract Submission Deadline | 18 October 2026\nFull Paper Submission Deadline | 25 October 2026\nResults Release | 15 December 2026\nRebuttal Period | 15-20 December 2026\nNotification | 04 January 2027\nFinal Version Deadline | 31 January 2027",
+          "sha256": "239c46b3b47b35752b7c9f7b0764d334095c719668acc35a1b1d16d117dc7cb2"
         },
         {
-          "section": "Important Dates",
-          "text": "All submission deadlines are end-of-day in Anywhere on Earth (AoE) time zone.",
-          "sha256": "0f514a1bff15ac1b261f1c1a57219066f9d107f2fba7594de34a324dac60d95b"
+          "section": "Short Papers",
+          "text": "Short Papers\nAbstract Submission Deadline | 09 November 2026\nFull Paper Submission Deadline | 16 November 2026\nNotification | 04 January 2027\nFinal Version Deadline | 31 January 2027\nAll submission deadlines are end-of-day in Anywhere on Earth (AoE) time zone.",
+          "sha256": "2f8fc293c1ce92d82d8903d5992084c7828dd5afb4543ab67b45b67966563c6a"
         }
       ],
       "links": [],
-      "sha256": "99ad03d49b3ff6d83e511e1699aeb130c234d03812230f05007c56995cc82f68"
+      "sha256": "c3ee7bb1c7df0790e58a87a8692ad5eaf000a32bc00f140fd4f33e117fda83a5"
     },
     "industry-track": {
       "extractor": "date-context-v1",
@@ -375,8 +380,8 @@
       "evidence": [
         {
           "source": "important-dates",
-          "snippet_sha256": "e6675651be2dcae3764431981f057b72909213927bab020d110b9330a561db76",
-          "quote": "Abstract Submission | 18 October 2026",
+          "snippet_sha256": "704d2ef562c87e748b205e3c7ba12aadb162f5884fa9c5c42534fcaa2696ca84",
+          "quote": "Abstract Submission | [removed] 18 October 2026 [/removed]",
           "highlights": [
             "18 October 2026"
           ]
@@ -391,7 +396,7 @@
         },
         {
           "source": "research-track",
-          "snippet_sha256": "92033704cc5fe4e2d76395dbe3434c347974d4977e4a9fb457187551ae3a0c9f",
+          "snippet_sha256": "239c46b3b47b35752b7c9f7b0764d334095c719668acc35a1b1d16d117dc7cb2",
           "quote": "Abstract Submission Deadline | 18 October 2026",
           "highlights": [
             "18 October 2026"
@@ -406,8 +411,8 @@
       "evidence": [
         {
           "source": "important-dates",
-          "snippet_sha256": "e6675651be2dcae3764431981f057b72909213927bab020d110b9330a561db76",
-          "quote": "Paper Submission | 25 October 2026",
+          "snippet_sha256": "704d2ef562c87e748b205e3c7ba12aadb162f5884fa9c5c42534fcaa2696ca84",
+          "quote": "Paper Submission | [removed] 25 October 2026 [/removed]",
           "highlights": [
             "25 October 2026"
           ]
@@ -422,7 +427,7 @@
         },
         {
           "source": "research-track",
-          "snippet_sha256": "92033704cc5fe4e2d76395dbe3434c347974d4977e4a9fb457187551ae3a0c9f",
+          "snippet_sha256": "239c46b3b47b35752b7c9f7b0764d334095c719668acc35a1b1d16d117dc7cb2",
           "quote": "Full Paper Submission Deadline | 25 October 2026",
           "highlights": [
             "25 October 2026"
@@ -437,7 +442,7 @@
       "evidence": [
         {
           "source": "research-track",
-          "snippet_sha256": "92033704cc5fe4e2d76395dbe3434c347974d4977e4a9fb457187551ae3a0c9f",
+          "snippet_sha256": "239c46b3b47b35752b7c9f7b0764d334095c719668acc35a1b1d16d117dc7cb2",
           "quote": "Results Release | 15 December 2026",
           "highlights": [
             "15 December 2026"
@@ -445,7 +450,7 @@
         },
         {
           "source": "important-dates",
-          "snippet_sha256": "e6675651be2dcae3764431981f057b72909213927bab020d110b9330a561db76",
+          "snippet_sha256": "704d2ef562c87e748b205e3c7ba12aadb162f5884fa9c5c42534fcaa2696ca84",
           "quote": "Result Release | 15 December 2026",
           "highlights": [
             "15 December 2026"
@@ -468,15 +473,15 @@
       "evidence": [
         {
           "source": "research-track",
-          "snippet_sha256": "92033704cc5fe4e2d76395dbe3434c347974d4977e4a9fb457187551ae3a0c9f",
-          "quote": "Research & Industry Track Paper Rebuttal Period | 15-20 December 2026",
+          "snippet_sha256": "239c46b3b47b35752b7c9f7b0764d334095c719668acc35a1b1d16d117dc7cb2",
+          "quote": "Rebuttal Period | 15-20 December 2026",
           "highlights": [
             "20 December 2026"
           ]
         },
         {
           "source": "important-dates",
-          "snippet_sha256": "e6675651be2dcae3764431981f057b72909213927bab020d110b9330a561db76",
+          "snippet_sha256": "704d2ef562c87e748b205e3c7ba12aadb162f5884fa9c5c42534fcaa2696ca84",
           "quote": "Rebuttal Period | 15-20 December 2026",
           "highlights": [
             "20 December 2026"
@@ -499,15 +504,15 @@
       "evidence": [
         {
           "source": "important-dates",
-          "snippet_sha256": "e6675651be2dcae3764431981f057b72909213927bab020d110b9330a561db76",
-          "quote": "Notification | 4 January 2027",
+          "snippet_sha256": "704d2ef562c87e748b205e3c7ba12aadb162f5884fa9c5c42534fcaa2696ca84",
+          "quote": "Notification | 04 January 2027",
           "highlights": [
-            "4 January 2027"
+            "04 January 2027"
           ]
         },
         {
           "source": "research-track",
-          "snippet_sha256": "92033704cc5fe4e2d76395dbe3434c347974d4977e4a9fb457187551ae3a0c9f",
+          "snippet_sha256": "239c46b3b47b35752b7c9f7b0764d334095c719668acc35a1b1d16d117dc7cb2",
           "quote": "Notification | 04 January 2027",
           "highlights": [
             "04 January 2027"
@@ -522,10 +527,10 @@
       "evidence": [
         {
           "source": "research-track",
-          "snippet_sha256": "92033704cc5fe4e2d76395dbe3434c347974d4977e4a9fb457187551ae3a0c9f",
-          "quote": "ACM Web Conference in Dublin | 10-14 May 2027",
+          "snippet_sha256": "c5e0081589013818a67a57d5089e6fe6882fe41f2c257d549609726e7c5bd166",
+          "quote": "We invite contributions to the research tracks of The Web Conference 2027 (formerly known as WWW), which is going to be held in Dublin, Ireland on 10th-14th May, 2027.",
           "highlights": [
-            "10-14 May 2027"
+            "10th-14th May, 2027"
           ]
         },
         {

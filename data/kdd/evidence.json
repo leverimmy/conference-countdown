@@ -260,6 +260,96 @@
       ],
       "links": [],
       "sha256": "1fc88cf14318e30496571bb3bdf7a80e24b362a63475cdf2e336c510c55d449d"
+    },
+    "cycle2-openreview": {
+      "extractor": "date-context-v1",
+      "config_sha256": "22b689d00985d89a7360ffa706d489297e2ba8554e6983721780cf6c871cfc3e",
+      "url": "https://api2.openreview.net/groups?id=KDD.org/2027/Research_Track_Cycle_2",
+      "final_url": "https://api2.openreview.net/groups?id=KDD.org/2027/Research_Track_Cycle_2",
+      "status": 200,
+      "retrieved_at": "2026-11-30T03:54:29Z",
+      "snippets": [
+        {
+          "section": "/groups/0/cdate",
+          "text": "{\"path\": \"/groups/0/cdate\", \"value\": 1795027599238}\nUTC: 2026-11-18T18:46:39.238000+00:00",
+          "sha256": "b6882a55ebf4eebb1fe0941e60ca958e37d0d5922d98756602fc6d027d522637"
+        },
+        {
+          "section": "/groups/0/content/start_date",
+          "text": "{\"path\": \"/groups/0/content/start_date\", \"value\": 1817136000000}\nUTC: 2027-08-01T16:00:00+00:00",
+          "sha256": "721c69f396eed3d72a4e9dd8816af5e8b61547563a6781d205a834a648eed13e"
+        },
+        {
+          "section": "/groups/0/mdate",
+          "text": "{\"path\": \"/groups/0/mdate\", \"value\": 1795027621530}\nUTC: 2026-11-18T18:47:01.530000+00:00",
+          "sha256": "bd02eb1a5ac3e6763f7c2d39078bd8e05291b571047a8f84be5d6cb1eb73cde4"
+        },
+        {
+          "section": "/groups/0/tcdate",
+          "text": "{\"path\": \"/groups/0/tcdate\", \"value\": 1795027599238}\nUTC: 2026-11-18T18:46:39.238000+00:00",
+          "sha256": "bc721231dd938177aaac7c9621ad656310bb1f046553e7601eb7ff81b84f9ca6"
+        },
+        {
+          "section": "/groups/0/tmdate",
+          "text": "{\"path\": \"/groups/0/tmdate\", \"value\": 1795027621530}\nUTC: 2026-11-18T18:47:01.530000+00:00",
+          "sha256": "5c99285ef3b59d618860beb22d0e63a2b0f7f60653f8153b80e0ff7555d5eaae"
+        }
+      ],
+      "links": [],
+      "sha256": "7f355ea4503d947b56015146240f4061261aa4ca6b224bd96333e61ab01160cd"
+    },
+    "cycle2-registration": {
+      "extractor": "date-context-v1",
+      "config_sha256": "30d55c75b57d811aff6d12400070faa838c861f9a85ef623abf0ed5346c4ba28",
+      "url": "https://api2.openreview.net/invitations?id=KDD.org/2027/Research_Track_Cycle_2/-/Submission",
+      "final_url": "https://api2.openreview.net/invitations?id=KDD.org/2027/Research_Track_Cycle_2/-/Submission",
+      "status": 200,
+      "retrieved_at": "2026-11-30T03:54:29Z",
+      "snippets": [
+        {
+          "section": "/invitations/0/cdate",
+          "text": "{\"path\": \"/invitations/0/cdate\", \"value\": 1795435200000}\nUTC: 2026-11-23T12:00:00+00:00",
+          "sha256": "9f807d1823149277c0410c0450ef97ab1fb84a3d5a727bb06a5b3025a69ca068"
+        },
+        {
+          "section": "/invitations/0/duedate",
+          "text": "{\"path\": \"/invitations/0/duedate\", \"value\": 1800360000000}\nUTC: 2027-01-19T12:00:00+00:00",
+          "sha256": "a06ca0138ef3d6535e170bb11c70c82e4601152b9409a1395e637dc0d6876e1e"
+        },
+        {
+          "section": "/invitations/0/expdate",
+          "text": "{\"path\": \"/invitations/0/expdate\", \"value\": 1800361800000}\nUTC: 2027-01-19T12:30:00+00:00",
+          "sha256": "1d349a79ee478cac32ebe6a2db4ec0cd4e8cd3ad75424aa4321ba694df7f56ab"
+        },
+        {
+          "section": "/invitations/0/mdate",
+          "text": "{\"path\": \"/invitations/0/mdate\", \"value\": 1795027622362}\nUTC: 2026-11-18T18:47:02.362000+00:00",
+          "sha256": "0bd3e44d7a7333cb1537f70884682b9432d4abdec94e164479d5eaf96cc55807"
+        },
+        {
+          "section": "/invitations/0/tcdate",
+          "text": "{\"path\": \"/invitations/0/tcdate\", \"value\": 1795027622362}\nUTC: 2026-11-18T18:47:02.362000+00:00",
+          "sha256": "ac4ba700a82a7d28cd917a910d1630d9b65f7fa629f3917e3fbbf00a7af3cc4b"
+        },
+        {
+          "section": "/invitations/0/tmdate",
+          "text": "{\"path\": \"/invitations/0/tmdate\", \"value\": 1795027622362}\nUTC: 2026-11-18T18:47:02.362000+00:00",
+          "sha256": "0869a11860a00ae99eb2cbebc656e69cba38c1301d9025d693422a1941e06982"
+        }
+      ],
+      "links": [],
+      "sha256": "5ce34b9c302a7215e92f5f63449a21d98d99397e1fa0d0f2c130284bbf7846c5"
+    },
+    "cycle2-full-submission": {
+      "extractor": "date-context-v1",
+      "config_sha256": "fb4fcbcf0c2742940ff6879e05a68647c2370125ba6cb92d4680f098c3417ecb",
+      "url": "https://api2.openreview.net/invitations?id=KDD.org/2027/Research_Track_Cycle_2/-/Full_Submission",
+      "final_url": "https://api2.openreview.net/invitations?id=KDD.org/2027/Research_Track_Cycle_2/-/Full_Submission",
+      "status": 404,
+      "retrieved_at": "2026-11-30T03:54:29Z",
+      "snippets": [],
+      "links": [],
+      "sha256": "8943b0a66e9c4619df09b8953dfb2485fdb8a2ca490c55ba0ae3fb39f2c97742"
     }
   },
   "claims": {
@@ -325,9 +415,17 @@
         {
           "source": "faq",
           "snippet_sha256": "7e4b1d966360330072c941958755611dfa68df563778b01488e1c4c9c46eadc9"
+        },
+        {
+          "source": "cycle2-registration",
+          "snippet_sha256": "a06ca0138ef3d6535e170bb11c70c82e4601152b9409a1395e637dc0d6876e1e",
+          "quote": "{\"path\": \"/invitations/0/duedate\", \"value\": 1800360000000}\nUTC: 2027-01-19T12:00:00+00:00",
+          "highlights": [
+            "2027-01-19T12:00:00+00:00"
+          ]
         }
       ],
-      "note": "2026-10-02 核对：官网 FAQ 明确第二轮最终通知日仍待确认，本轮未找到第二轮投稿或作者回复窗口的确切日期。第一轮沿用 Research Track 的日程，不将 FAQ 的轮次名称解释为具体截止日期。"
+      "note": "主会研究轨 CFP 提及二月轮次，但未公布全文的准确截止日。OpenReview 已设置初次投稿登记时刻；独立的 Full_Submission 入口尚未公开，不能用登记时间代替全文截止。"
     },
     "current/kdd.cycle2.review": {
       "value": null,
@@ -338,7 +436,7 @@
           "snippet_sha256": "7e4b1d966360330072c941958755611dfa68df563778b01488e1c4c9c46eadc9"
         }
       ],
-      "note": "2026-10-02 核对：官网 FAQ 明确第二轮最终通知日仍待确认，本轮未找到第二轮投稿或作者回复窗口的确切日期。第一轮沿用 Research Track 的日程，不将 FAQ 的轮次名称解释为具体截止日期。"
+      "note": "官网及新的 OpenReview 第二轮登记入口尚未公布本项可核实的具体日期；第一轮日程不作为第二轮的依据。"
     },
     "current/kdd.cycle2.rebuttal": {
       "value": null,
@@ -349,7 +447,7 @@
           "snippet_sha256": "7e4b1d966360330072c941958755611dfa68df563778b01488e1c4c9c46eadc9"
         }
       ],
-      "note": "2026-10-02 核对：官网 FAQ 明确第二轮最终通知日仍待确认，本轮未找到第二轮投稿或作者回复窗口的确切日期。第一轮沿用 Research Track 的日程，不将 FAQ 的轮次名称解释为具体截止日期。"
+      "note": "官网及新的 OpenReview 第二轮登记入口尚未公布本项可核实的具体日期；第一轮日程不作为第二轮的依据。"
     },
     "current/kdd.cycle2.decision": {
       "value": null,
@@ -360,7 +458,7 @@
           "snippet_sha256": "7e4b1d966360330072c941958755611dfa68df563778b01488e1c4c9c46eadc9"
         }
       ],
-      "note": "2026-10-02 核对：官网 FAQ 明确第二轮最终通知日仍待确认，本轮未找到第二轮投稿或作者回复窗口的确切日期。第一轮沿用 Research Track 的日程，不将 FAQ 的轮次名称解释为具体截止日期。"
+      "note": "官网及新的 OpenReview 第二轮登记入口尚未公布本项可核实的具体日期；第一轮日程不作为第二轮的依据。"
     },
     "current/kdd.conference": {
       "value": "2027-08-01T00:00:00-07:00",
@@ -630,6 +728,103 @@
         }
       ],
       "note": "对应 Jeju 会期的结束日 2026-08-13。"
+    },
+    "current/kdd.cycle2.registration": {
+      "value": "2027-01-19T12:00:00+00:00",
+      "status": "supported",
+      "evidence": [
+        {
+          "source": "cycle2-registration",
+          "snippet_sha256": "a06ca0138ef3d6535e170bb11c70c82e4601152b9409a1395e637dc0d6876e1e",
+          "quote": "{\"path\": \"/invitations/0/duedate\", \"value\": 1800360000000}\nUTC: 2027-01-19T12:00:00+00:00",
+          "highlights": [
+            "2027-01-19T12:00:00+00:00"
+          ]
+        }
+      ],
+      "note": "本轮在本地对话中批准。KDD 2027 研究主轨第二轮 OpenReview 的初次投稿表（Submission）把 duedate 设为 1 月 19 日 12:00 UTC（北京时间 20:00）。该表要求摘要，PDF 当前为可选项；组配置另列 Full_Submission。此候选仅对应投稿登记，不是全文截止，也不使用系统宽限关闭时间 expdate。"
     }
-  }
+  },
+  "decisions": [
+    {
+      "target": "current/kdd.cycle2.registration",
+      "action": "accept",
+      "reviewed_at": "2026-11-30T04:00:40Z",
+      "reason": "本轮在本地对话中批准。KDD 2027 研究主轨第二轮 OpenReview 的初次投稿表（Submission）把 duedate 设为 1 月 19 日 12:00 UTC（北京时间 20:00）。该表要求摘要，PDF 当前为可选项；组配置另列 Full_Submission。此候选仅对应投稿登记，不是全文截止，也不使用系统宽限关闭时间 expdate。",
+      "previous_value": null,
+      "proposal": {
+        "value": "2027-01-19T12:00:00+00:00",
+        "status": "supported",
+        "evidence": [
+          {
+            "source": "cycle2-registration",
+            "snippet_sha256": "a06ca0138ef3d6535e170bb11c70c82e4601152b9409a1395e637dc0d6876e1e",
+            "quote": "{\"path\": \"/invitations/0/duedate\", \"value\": 1800360000000}\nUTC: 2027-01-19T12:00:00+00:00",
+            "highlights": [
+              "2027-01-19T12:00:00+00:00"
+            ]
+          }
+        ],
+        "note": "KDD 2027 研究主轨第二轮 OpenReview 的初次投稿表（Submission）把 duedate 设为 1 月 19 日 12:00 UTC（北京时间 20:00）。该表要求摘要，PDF 当前为可选项；组配置另列 Full_Submission。此候选仅对应投稿登记，不是全文截止，也不使用系统宽限关闭时间 expdate。",
+        "display": {
+          "date_label": "2027 年 1 月 19 日 12:00 UTC",
+          "detail_label": "北京时间 1 月 19 日 20:00 · 投稿登记"
+        }
+      },
+      "proposal_sha256": "30e9efc0b19cf8d69f89c3566a7f7c34d462b701a3aeef0735ada727609e3ba5",
+      "undo": {
+        "before": {
+          "record": {
+            "id": "kdd.cycle2.registration",
+            "at": null,
+            "title": "第二轮投稿登记截止",
+            "compact_title": "KDD 二轮登记",
+            "symbol": "doc.text"
+          },
+          "claim": {
+            "value": null,
+            "new_event": {
+              "title": "第二轮投稿登记截止",
+              "compact_title": "KDD 二轮登记",
+              "symbol": "doc.text"
+            },
+            "status": "newly_announced",
+            "evidence": [
+              {
+                "source": "cycle2-registration",
+                "snippet_sha256": "a06ca0138ef3d6535e170bb11c70c82e4601152b9409a1395e637dc0d6876e1e",
+                "quote": "{\"path\": \"/invitations/0/duedate\", \"value\": 1800360000000}\nUTC: 2027-01-19T12:00:00+00:00",
+                "highlights": [
+                  "2027-01-19T12:00:00+00:00"
+                ]
+              }
+            ],
+            "note": "KDD 2027 研究主轨第二轮 OpenReview 的初次投稿表（Submission）把 duedate 设为 1 月 19 日 12:00 UTC（北京时间 20:00）。该表要求摘要，PDF 当前为可选项；组配置另列 Full_Submission。此候选仅对应投稿登记，不是全文截止，也不使用系统宽限关闭时间 expdate。",
+            "candidate": {
+              "value": "2027-01-19T12:00:00+00:00",
+              "status": "supported",
+              "evidence": [
+                {
+                  "source": "cycle2-registration",
+                  "snippet_sha256": "a06ca0138ef3d6535e170bb11c70c82e4601152b9409a1395e637dc0d6876e1e",
+                  "quote": "{\"path\": \"/invitations/0/duedate\", \"value\": 1800360000000}\nUTC: 2027-01-19T12:00:00+00:00",
+                  "highlights": [
+                    "2027-01-19T12:00:00+00:00"
+                  ]
+                }
+              ],
+              "note": "KDD 2027 研究主轨第二轮 OpenReview 的初次投稿表（Submission）把 duedate 设为 1 月 19 日 12:00 UTC（北京时间 20:00）。该表要求摘要，PDF 当前为可选项；组配置另列 Full_Submission。此候选仅对应投稿登记，不是全文截止，也不使用系统宽限关闭时间 expdate。",
+              "display": {
+                "date_label": "2027 年 1 月 19 日 12:00 UTC",
+                "detail_label": "北京时间 1 月 19 日 20:00 · 投稿登记"
+              }
+            }
+          }
+        },
+        "after_sha256": "0f5bea6003b650a9bdfe20458d96f074af18ef8eb4b126cadac827b1d208976e",
+        "guard_sha256": "f67c4ba0021be5e6a0edfabbe76cbad0876d2c7e0a23385b0d003e185f091a50",
+        "sha256": "80ce97dcc7c8ce383b6a47ed569f0ea9779227dec144ab81b638ec5430736920"
+      }
+    }
+  ]
 }

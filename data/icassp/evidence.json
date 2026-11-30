@@ -197,7 +197,7 @@
       "url": "https://2026.ieeeicassp.org/call-for-papers/",
       "final_url": "https://2026.ieeeicassp.org/call-for-papers/",
       "status": 200,
-      "retrieved_at": "2026-11-04T01:20:05Z",
+      "retrieved_at": "2026-11-30T03:41:57Z",
       "snippets": [
         {
           "section": "2026 IEEE International Conference on Acoustics, Speech, and Signal Processing",
@@ -210,11 +210,6 @@
           "sha256": "f77b372f457dcbe67074c4125f51d797070e076a72f03b1fa6332fb62a03e67c"
         },
         {
-          "section": "Paper submission is now open",
-          "text": "Paper submission is now open\ntoday 2025-07-17",
-          "sha256": "2ab91ed4e3e804ccd6dadc40305778d48b83bdff8fb1a8aa229239ce5c39e56a"
-        },
-        {
           "section": "Open Preview is now active",
           "text": "Open Preview is now active\ntoday 2026-04-25",
           "sha256": "32a39dcbb9c08eaf4db5820f2086ff2a86d35637735967af7213bc6c426b50e8"
@@ -223,6 +218,11 @@
           "section": "Call for Papers Released",
           "text": "Call for Papers Released\ntoday 2025-03-19",
           "sha256": "b4ef3f194fbd0de4846e6c25e23336a0236a8465907d1116f72e4355646210db"
+        },
+        {
+          "section": "Paper submission is now open",
+          "text": "Paper submission is now open\ntoday 2025-07-17",
+          "sha256": "2ab91ed4e3e804ccd6dadc40305778d48b83bdff8fb1a8aa229239ce5c39e56a"
         },
         {
           "section": "Most Upvoted",
@@ -230,11 +230,6 @@
           "sha256": "3ac35255f5849b003e4a5eb5ffead6f57caa4b913ec24fe94afa0574010e92d2"
         },
         {
-          "section": "Paper submission is now open",
-          "text": "Paper submission is now open\ntoday 2025-07-17",
-          "sha256": "2ab91ed4e3e804ccd6dadc40305778d48b83bdff8fb1a8aa229239ce5c39e56a"
-        },
-        {
           "section": "Open Preview is now active",
           "text": "Open Preview is now active\ntoday 2026-04-25",
           "sha256": "32a39dcbb9c08eaf4db5820f2086ff2a86d35637735967af7213bc6c426b50e8"
@@ -243,6 +238,11 @@
           "section": "Call for Papers Released",
           "text": "Call for Papers Released\ntoday 2025-03-19",
           "sha256": "b4ef3f194fbd0de4846e6c25e23336a0236a8465907d1116f72e4355646210db"
+        },
+        {
+          "section": "Paper submission is now open",
+          "text": "Paper submission is now open\ntoday 2025-07-17",
+          "sha256": "2ab91ed4e3e804ccd6dadc40305778d48b83bdff8fb1a8aa229239ce5c39e56a"
         },
         {
           "section": "Most Upvoted",
@@ -261,7 +261,7 @@
         }
       ],
       "links": [],
-      "sha256": "1cafd920b993b113d4342ad900d124bd36779f7bb8ef261cc7f0896789d893b1"
+      "sha256": "791224843c02b053dbc09c6a4090f66db2186dfbb1533829703b9d0f1445c8a7"
     },
     "important-dates": {
       "extractor": "date-context-v1",

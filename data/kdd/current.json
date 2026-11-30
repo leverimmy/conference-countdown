@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_verified": "2026-08-14",
+  "last_verified": "2026-11-30",
   "id": "kdd",
   "edition": 2027,
   "name": "KDD 2027",
@@ -62,7 +62,7 @@
       "compact_title": "KDD 二轮全文",
       "at": null,
       "date_label": "官方尚未公布",
-      "detail_label": "预计于 2027 年初公布确切日期",
+      "detail_label": "全文截止未公布，与 OpenReview 投稿登记分开",
       "symbol": "paperplane",
       "historical_key": "paper_deadline",
       "target_year": 2027
@@ -108,6 +108,15 @@
       "date_label": "2027 年 8 月 1–5 日",
       "detail_label": "美国 · 圣何塞",
       "symbol": "building.columns.fill"
+    },
+    {
+      "id": "kdd.cycle2.registration",
+      "at": "2027-01-19T12:00:00+00:00",
+      "title": "第二轮投稿登记截止",
+      "compact_title": "KDD 二轮登记",
+      "symbol": "doc.text",
+      "date_label": "2027 年 1 月 19 日 12:00 UTC",
+      "detail_label": "北京时间 1 月 19 日 20:00 · 投稿登记"
     }
   ]
 }

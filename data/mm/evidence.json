@@ -4,20 +4,20 @@
   "sources": {
     "conference-site": {
       "extractor": "date-context-v1",
-      "config_sha256": "3535a8b383cd4d33a56d3b3ee0f03cdc72f00bd2a233a037ca4f1929c303274d",
+      "config_sha256": "c6de985c62d0a50dc5c8d9260a19295a0fdd3303628a5610ae23f27b6e054418",
       "url": "https://www.acmmm.org/",
       "final_url": "https://www.acmmm.org/",
       "status": 200,
-      "retrieved_at": "2026-11-04T01:20:03Z",
+      "retrieved_at": "2026-11-30T03:48:04Z",
       "snippets": [
         {
-          "section": "Announcements",
-          "text": "Nov 2025\nACM MM 2027 will be in Hong Kong. Dates to be announced.\n▶ Show older announcements",
-          "sha256": "be466fd5cba1729537806ba18d8c27a1d3bd1b1206451ac42d846e188af903b2"
+          "section": "ACM Multimedia",
+          "text": "Next Conference\nACM MM 2027 · Hong Kong\nNovember 8–12, 2027\n2027.acmmm.org",
+          "sha256": "03888f196f5b98ddac671a5789afe49c6d64ae307023781de5dbff2b73bf6c2a"
         }
       ],
       "links": [],
-      "sha256": "822946924213279ee3660b8a05716b10c4f00b1786642413651bfa0142b90fe1"
+      "sha256": "25885e640fc41f6b3fe66c111d10f2db432f17a7ff8bb75f6690249da194cae8"
     },
     "history-2022": {
       "extractor": "date-context-v1",
@@ -148,6 +148,28 @@
       ],
       "links": [],
       "sha256": "ec5f6d45419982f871d7840bf74a0e112025d307c06ca26339e8fd462598603b"
+    },
+    "edition-site": {
+      "extractor": "date-context-v1",
+      "config_sha256": "919edbbaea049ecddec73337a74fbb03144aa368fa205a6e6e053f3a47b0a020",
+      "url": "https://2027.acmmm.org/",
+      "final_url": "https://2027.acmmm.org/",
+      "status": 200,
+      "retrieved_at": "2026-11-30T03:42:51Z",
+      "snippets": [
+        {
+          "section": "The 35th ACM International Conference on Multimedia",
+          "text": "The 35th ACM International Conference on Multimedia\n8–12 November 2027\nAsiaWorld-Expo, Hong Kong SAR, China",
+          "sha256": "76665237506f8d409fb443d1b0490e4fc2e599bb5fb357a310dd266d4496b94e"
+        },
+        {
+          "section": "Welcome to ACM Multimedia 2027",
+          "text": "Date\n8–12 November 2027\nVenue",
+          "sha256": "432517548821fc34ec8765c05bae1e20a3f2d11793e0312b44161cc410a53b92"
+        }
+      ],
+      "links": [],
+      "sha256": "a7d1c36c6f69a18b217296e48b08993c7f5be44b3432c43158c66af3851ad773"
     }
   },
   "claims": {
@@ -156,55 +178,83 @@
       "status": "predicted",
       "evidence": [
         {
-          "source": "conference-site",
-          "snippet_sha256": "be466fd5cba1729537806ba18d8c27a1d3bd1b1206451ac42d846e188af903b2"
+          "source": "edition-site",
+          "snippet_sha256": "76665237506f8d409fb443d1b0490e4fc2e599bb5fb357a310dd266d4496b94e",
+          "quote": "The 35th ACM International Conference on Multimedia\n8–12 November 2027\nAsiaWorld-Expo, Hong Kong SAR, China",
+          "highlights": [
+            "8–12 November 2027"
+          ]
         }
       ],
-      "note": "2026-10-02 核对：ACM Multimedia 官方公告只确认 2027 年在香港举办，日期仍为 “Dates to be announced”；本轮未找到主会投稿、作者回复或最终通知的日期。"
+      "note": "当届官网已公布香港会期，尚未列出主会论文投稿、评审、作者回复或最终通知的具体日期。"
     },
     "current/mm.review": {
       "value": null,
       "status": "predicted",
       "evidence": [
         {
-          "source": "conference-site",
-          "snippet_sha256": "be466fd5cba1729537806ba18d8c27a1d3bd1b1206451ac42d846e188af903b2"
+          "source": "edition-site",
+          "snippet_sha256": "76665237506f8d409fb443d1b0490e4fc2e599bb5fb357a310dd266d4496b94e",
+          "quote": "The 35th ACM International Conference on Multimedia\n8–12 November 2027\nAsiaWorld-Expo, Hong Kong SAR, China",
+          "highlights": [
+            "8–12 November 2027"
+          ]
         }
       ],
-      "note": "2026-10-02 核对：ACM Multimedia 官方公告只确认 2027 年在香港举办，日期仍为 “Dates to be announced”；本轮未找到主会投稿、作者回复或最终通知的日期。"
+      "note": "当届官网已公布香港会期，尚未列出主会论文投稿、评审、作者回复或最终通知的具体日期。"
     },
     "current/mm.rebuttal": {
       "value": null,
       "status": "predicted",
       "evidence": [
         {
-          "source": "conference-site",
-          "snippet_sha256": "be466fd5cba1729537806ba18d8c27a1d3bd1b1206451ac42d846e188af903b2"
+          "source": "edition-site",
+          "snippet_sha256": "76665237506f8d409fb443d1b0490e4fc2e599bb5fb357a310dd266d4496b94e",
+          "quote": "The 35th ACM International Conference on Multimedia\n8–12 November 2027\nAsiaWorld-Expo, Hong Kong SAR, China",
+          "highlights": [
+            "8–12 November 2027"
+          ]
         }
       ],
-      "note": "2026-10-02 核对：ACM Multimedia 官方公告只确认 2027 年在香港举办，日期仍为 “Dates to be announced”；本轮未找到主会投稿、作者回复或最终通知的日期。"
+      "note": "当届官网已公布香港会期，尚未列出主会论文投稿、评审、作者回复或最终通知的具体日期。"
     },
     "current/mm.decision": {
       "value": null,
       "status": "predicted",
       "evidence": [
         {
-          "source": "conference-site",
-          "snippet_sha256": "be466fd5cba1729537806ba18d8c27a1d3bd1b1206451ac42d846e188af903b2"
+          "source": "edition-site",
+          "snippet_sha256": "76665237506f8d409fb443d1b0490e4fc2e599bb5fb357a310dd266d4496b94e",
+          "quote": "The 35th ACM International Conference on Multimedia\n8–12 November 2027\nAsiaWorld-Expo, Hong Kong SAR, China",
+          "highlights": [
+            "8–12 November 2027"
+          ]
         }
       ],
-      "note": "2026-10-02 核对：ACM Multimedia 官方公告只确认 2027 年在香港举办，日期仍为 “Dates to be announced”；本轮未找到主会投稿、作者回复或最终通知的日期。"
+      "note": "当届官网已公布香港会期，尚未列出主会论文投稿、评审、作者回复或最终通知的具体日期。"
     },
     "current/mm.conference": {
-      "value": null,
-      "status": "predicted",
+      "value": "2027-11-08T23:59:59-12:00",
+      "status": "date_only",
       "evidence": [
         {
+          "source": "edition-site",
+          "snippet_sha256": "76665237506f8d409fb443d1b0490e4fc2e599bb5fb357a310dd266d4496b94e",
+          "quote": "The 35th ACM International Conference on Multimedia\n8–12 November 2027\nAsiaWorld-Expo, Hong Kong SAR, China",
+          "highlights": [
+            "8–12 November 2027"
+          ]
+        },
+        {
           "source": "conference-site",
-          "snippet_sha256": "be466fd5cba1729537806ba18d8c27a1d3bd1b1206451ac42d846e188af903b2"
+          "snippet_sha256": "03888f196f5b98ddac671a5789afe49c6d64ae307023781de5dbff2b73bf6c2a",
+          "quote": "ACM MM 2027 · Hong Kong\nNovember 8–12, 2027",
+          "highlights": [
+            "November 8–12, 2027"
+          ]
         }
       ],
-      "note": "2026-10-02 核对：ACM Multimedia 官方公告只确认 2027 年在香港举办，日期仍为 “Dates to be announced”；本轮未找到主会投稿、作者回复或最终通知的日期。"
+      "note": "本轮在本地对话中批准。ACM MM 2027 当届官网和系列官网均确认香港完整会期为 11 月 8–12 日，地点为亚洲国际博览馆。开幕取首日 11 月 8 日，未公布具体时刻。 时刻按默认 23:59:59 AoE（UTC−12）计时。"
     },
     "history/2022/abstract_deadline": {
       "value": "2022-03-31",
@@ -572,6 +622,101 @@
         "after_sha256": "5bbe8a949f2b582dfc6bc58beb84c0a6096d242167ae1cfc6d085e1dbe22c467",
         "guard_sha256": "f0a1ecc5039e44bcd8cbd4c8b95d35b3a118cac7b45352e99bdef49fe6faefbc",
         "sha256": "a2bff8731e3e35d1e256e3d95de54ee03fcf90e84bf5d8af3731715f3d0ef72c"
+      }
+    },
+    {
+      "target": "current/mm.conference",
+      "action": "accept",
+      "reviewed_at": "2026-11-30T04:00:40Z",
+      "reason": "本轮在本地对话中批准。ACM MM 2027 当届官网和系列官网均确认香港完整会期为 11 月 8–12 日，地点为亚洲国际博览馆。开幕取首日 11 月 8 日，未公布具体时刻。",
+      "previous_value": null,
+      "proposal": {
+        "value": "2027-11-08",
+        "status": "date_only",
+        "evidence": [
+          {
+            "source": "edition-site",
+            "snippet_sha256": "76665237506f8d409fb443d1b0490e4fc2e599bb5fb357a310dd266d4496b94e",
+            "quote": "The 35th ACM International Conference on Multimedia\n8–12 November 2027\nAsiaWorld-Expo, Hong Kong SAR, China",
+            "highlights": [
+              "8–12 November 2027"
+            ]
+          },
+          {
+            "source": "conference-site",
+            "snippet_sha256": "03888f196f5b98ddac671a5789afe49c6d64ae307023781de5dbff2b73bf6c2a",
+            "quote": "ACM MM 2027 · Hong Kong\nNovember 8–12, 2027",
+            "highlights": [
+              "November 8–12, 2027"
+            ]
+          }
+        ],
+        "note": "ACM MM 2027 当届官网和系列官网均确认香港完整会期为 11 月 8–12 日，地点为亚洲国际博览馆。开幕取首日 11 月 8 日，未公布具体时刻。"
+      },
+      "proposal_sha256": "a8d7c85e9b6ee7d3d9f11d97ab4a8eddffdf0f11a52e941a1a364a7d905483a4",
+      "undo": {
+        "before": {
+          "record": {
+            "id": "mm.conference",
+            "title": "会议开幕",
+            "compact_title": "MM 开会",
+            "at": null,
+            "date_label": "日期尚未公布",
+            "detail_label": "中国香港 · 亚洲国际博览馆",
+            "symbol": "building.columns",
+            "historical_key": "conference_start",
+            "target_year": 2027
+          },
+          "claim": {
+            "value": null,
+            "status": "newly_announced",
+            "evidence": [
+              {
+                "source": "edition-site",
+                "snippet_sha256": "76665237506f8d409fb443d1b0490e4fc2e599bb5fb357a310dd266d4496b94e",
+                "quote": "The 35th ACM International Conference on Multimedia\n8–12 November 2027\nAsiaWorld-Expo, Hong Kong SAR, China",
+                "highlights": [
+                  "8–12 November 2027"
+                ]
+              },
+              {
+                "source": "conference-site",
+                "snippet_sha256": "03888f196f5b98ddac671a5789afe49c6d64ae307023781de5dbff2b73bf6c2a",
+                "quote": "ACM MM 2027 · Hong Kong\nNovember 8–12, 2027",
+                "highlights": [
+                  "November 8–12, 2027"
+                ]
+              }
+            ],
+            "note": "ACM MM 2027 当届官网和系列官网均确认香港完整会期为 11 月 8–12 日，地点为亚洲国际博览馆。开幕取首日 11 月 8 日，未公布具体时刻。",
+            "candidate": {
+              "value": "2027-11-08",
+              "status": "date_only",
+              "evidence": [
+                {
+                  "source": "edition-site",
+                  "snippet_sha256": "76665237506f8d409fb443d1b0490e4fc2e599bb5fb357a310dd266d4496b94e",
+                  "quote": "The 35th ACM International Conference on Multimedia\n8–12 November 2027\nAsiaWorld-Expo, Hong Kong SAR, China",
+                  "highlights": [
+                    "8–12 November 2027"
+                  ]
+                },
+                {
+                  "source": "conference-site",
+                  "snippet_sha256": "03888f196f5b98ddac671a5789afe49c6d64ae307023781de5dbff2b73bf6c2a",
+                  "quote": "ACM MM 2027 · Hong Kong\nNovember 8–12, 2027",
+                  "highlights": [
+                    "November 8–12, 2027"
+                  ]
+                }
+              ],
+              "note": "ACM MM 2027 当届官网和系列官网均确认香港完整会期为 11 月 8–12 日，地点为亚洲国际博览馆。开幕取首日 11 月 8 日，未公布具体时刻。"
+            }
+          }
+        },
+        "after_sha256": "aa76343481211bf55078dd32bfe683b3f08cf02eb0b66c26f4838ac429107b1a",
+        "guard_sha256": "1563f7ce44ae6a68eed7cb1e69d4c53495b2a4e351fec7ab89d95faef0453e4b",
+        "sha256": "b31d74c51317422e01c52314cda1b3b8ffed3787d80573f8e72e63685cadf3ca"
       }
     }
   ]

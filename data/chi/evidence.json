@@ -293,7 +293,7 @@
       "url": "https://chi2027.acm.org/authors/papers/",
       "final_url": "https://chi2027.acm.org/authors/papers/",
       "status": 200,
-      "retrieved_at": "2026-11-04T01:20:12Z",
+      "retrieved_at": "2026-11-30T03:42:07Z",
       "snippets": [
         {
           "section": "",
@@ -301,18 +301,23 @@
           "sha256": "e27d6a5b2fc3320d80f8db8a758aa7fe9bc209d1acfd7b676b99b33aa0b25cf3"
         },
         {
-          "section": "Important Dates",
-          "text": "All times are in Anywhere on Earth (AoE) time zone. When the deadline is day D , the last time to submit is when D ends AoE. Check your local time in AoE.\nThursday, August 13, 2026 : Submission site open\nNote that there is no abstract deadline.\nThursday, September 10, 2026 : Paper submission deadline, including videos and supplementary materials\nThursday, November 5, 2026 : Reviews released\nThursday, November 5–Thursday, December 3, 2026 : Revise papers\nThursday, December 3, 2026 : Resubmission deadline\nThursday, December 17, 2026 : Final notification",
-          "sha256": "ad547a57551b1be9056f880c27e29a58468b3aee1623c1a903002ed1e54e7e76"
+          "section": "Papers",
+          "text": "Papers resubmission deadline 3 December 2026, Anywhere on Earth",
+          "sha256": "68e6837d53642bbc918d7db2c0c0726b8956f59b6e32a2089416ef8eb7d3c831"
         },
         {
           "section": "Important Dates",
-          "text": "Thursday, January 7, 2027 : E-Rights completion deadline\nThursday, January 14, 2027 : TAPS submission deadline (Author must upload their final paper source to TAPS for processing)\nThursday, February 18, 2027 : Publication-Ready deadline (Authors upload final TAPS-approved version to PCS, including supplemental materials and optional video previews)\nThursday, March 4, 2027 : Conference registration deadline\nThursday, March 4, 2027 : Video presentation deadline\nNote: All deadlines include a 24-hour grace period in which submissions can still be edited. This period is provided solely for contingency and should not be treated as an extension. No support will be available, and authors should not contact the chairs regarding submission issues once the official deadline has passed.",
-          "sha256": "98deba9d134b37853774b4859ebb15b1a7b90fa64389c012cf99ff424d23833c"
+          "text": "Important Dates\nAll times are in Anywhere on Earth (AoE) time zone. When the deadline is day D , the last time to submit is when D ends AoE. Check your local time in AoE.\nThursday, August 13, 2026 : Submission site open\nNote that there is no abstract deadline.\nThursday, September 10, 2026 : Paper submission deadline, including videos and supplementary materials\nThursday, November 5, 2026 : Reviews released\nThursday, November 5–Thursday, December 3, 2026 : Revise papers\nThursday, December 3, 2026 : Resubmission deadline",
+          "sha256": "e67f5e7ac40c0aed8c29022634d40e23a2967c3941a723e18f9ccabb12b51b5c"
+        },
+        {
+          "section": "Important Dates",
+          "text": "Thursday, December 17, 2026 : Final notification\nThursday, January 7, 2027 : E-Rights completion deadline\nThursday, January 14, 2027 : TAPS submission deadline (Author must upload their final paper source to TAPS for processing)\nThursday, February 18, 2027 : Publication-Ready deadline (Authors upload final TAPS-approved version to PCS, including supplemental materials and optional video previews)\nThursday, March 4, 2027 : Conference registration deadline\nThursday, March 4, 2027 : Video presentation deadline\nNote: All deadlines include a 24-hour grace period in which submissions can still be edited. This period is provided solely for contingency and should not be treated as an extension. No support will be available, and authors should not contact the chairs regarding submission issues once the official deadline has passed.",
+          "sha256": "419aeec6098f8bc98f837de58c7acf7aae1a5cf19c4b7747214b52d6fd61b0b5"
         }
       ],
       "links": [],
-      "sha256": "dc4656989219a1d0ec3e1a953c05d9cc40ba0f0821354111eb7734f91bf0548f"
+      "sha256": "7e9f78f2ee38a1ab42a12e7d4e3d211a53abb6b5661711c0f5c3134f5687ecb1"
     }
   },
   "claims": {
@@ -322,7 +327,7 @@
       "evidence": [
         {
           "source": "papers",
-          "snippet_sha256": "ad547a57551b1be9056f880c27e29a58468b3aee1623c1a903002ed1e54e7e76",
+          "snippet_sha256": "e67f5e7ac40c0aed8c29022634d40e23a2967c3941a723e18f9ccabb12b51b5c",
           "quote": "Thursday, September 10, 2026 : Paper submission deadline, including videos and supplementary materials",
           "highlights": [
             "September 10, 2026"
@@ -337,7 +342,7 @@
       "evidence": [
         {
           "source": "papers",
-          "snippet_sha256": "ad547a57551b1be9056f880c27e29a58468b3aee1623c1a903002ed1e54e7e76",
+          "snippet_sha256": "e67f5e7ac40c0aed8c29022634d40e23a2967c3941a723e18f9ccabb12b51b5c",
           "quote": "Thursday, November 5, 2026 : Reviews released",
           "highlights": [
             "November 5, 2026"
@@ -352,7 +357,7 @@
       "evidence": [
         {
           "source": "papers",
-          "snippet_sha256": "ad547a57551b1be9056f880c27e29a58468b3aee1623c1a903002ed1e54e7e76",
+          "snippet_sha256": "e67f5e7ac40c0aed8c29022634d40e23a2967c3941a723e18f9ccabb12b51b5c",
           "quote": "Thursday, December 3, 2026 : Resubmission deadline",
           "highlights": [
             "December 3, 2026"
@@ -367,7 +372,7 @@
       "evidence": [
         {
           "source": "papers",
-          "snippet_sha256": "ad547a57551b1be9056f880c27e29a58468b3aee1623c1a903002ed1e54e7e76",
+          "snippet_sha256": "419aeec6098f8bc98f837de58c7acf7aae1a5cf19c4b7747214b52d6fd61b0b5",
           "quote": "Thursday, December 17, 2026 : Final notification",
           "highlights": [
             "December 17, 2026"

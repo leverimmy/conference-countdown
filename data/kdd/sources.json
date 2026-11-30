@@ -28,6 +28,28 @@
       "end_text": "I have a paper accepted at the conference — do I have to register to the conference?"
     },
     {
+      "id": "cycle2-openreview",
+      "url": "https://api2.openreview.net/groups?id=KDD.org/2027/Research_Track_Cycle_2",
+      "kind": "json",
+      "edition": 2027,
+      "discover_links": false
+    },
+    {
+      "id": "cycle2-registration",
+      "url": "https://api2.openreview.net/invitations?id=KDD.org/2027/Research_Track_Cycle_2/-/Submission",
+      "kind": "json",
+      "edition": 2027,
+      "discover_links": false
+    },
+    {
+      "id": "cycle2-full-submission",
+      "url": "https://api2.openreview.net/invitations?id=KDD.org/2027/Research_Track_Cycle_2/-/Full_Submission",
+      "kind": "json",
+      "edition": 2027,
+      "discover_links": false,
+      "allow_missing": true
+    },
+    {
       "id": "history-2022",
       "url": "https://www.kdd.org/kdd2022/cfpResearch.html",
       "kind": "html",

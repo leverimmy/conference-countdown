@@ -37,9 +37,7 @@
       "url": "https://icml.cc/Conferences/2027/CallForPapers",
       "kind": "html",
       "edition": 2027,
-      "discover_links": false,
-      "start_text": "The ICML 2027 Call for Papers will be posted here soon.",
-      "end_text": "Successful Page Load"
+      "discover_links": false
     },
     {
       "id": "call-for-position-papers",
@@ -47,8 +45,24 @@
       "kind": "html",
       "edition": 2027,
       "discover_links": false,
-      "start_text": "The ICML 2027 Call for Position Papers will be posted here soon.",
-      "end_text": "Successful Page Load"
+      "start_text": "Submission Procedure",
+      "end_text": "Reviewing Criteria"
+    },
+    {
+      "id": "reviewer-instructions",
+      "edition": 2027,
+      "kind": "html",
+      "url": "https://icml.cc/Conferences/2027/ReviewerInstructions",
+      "section_pattern": "^Important Dates$"
+    },
+    {
+      "id": "author-response-guide",
+      "url": "https://icml.cc/Conferences/2027/AuthorInstructions",
+      "kind": "html",
+      "edition": 2027,
+      "discover_links": false,
+      "start_text": "Reviewing and Author Response",
+      "end_text": "Camera-Ready Papers and Post-Conference Revisions"
     },
     {
       "id": "history-2022",

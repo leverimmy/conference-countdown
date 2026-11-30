@@ -153,7 +153,7 @@
       "url": "https://ieee-cas.org/event/conference/2027-ieee-international-conference-multimedia-expo-icme",
       "final_url": "https://ieee-cas.org/event/conference/2027-ieee-international-conference-multimedia-expo-icme",
       "status": 200,
-      "retrieved_at": "2026-11-04T01:20:05Z",
+      "retrieved_at": "2026-11-30T03:41:57Z",
       "snippets": [
         {
           "section": "2027 IEEE International Conference on Multimedia & Expo (ICME)",
@@ -173,19 +173,19 @@
       ],
       "links": [
         {
-          "url": "https://ieee-cas.org/files/ieeecass/2026-10/icme27-cfp_web-05.pdf",
+          "url": "https://ieee-cas.org/files/ieeecass/2026-11/icme27-cfp_web-06.pdf",
           "title": "ICME 2027 CFP.pdf"
         }
       ],
-      "sha256": "9578e5a45b83f840a7c500fe2b9196d0dcce13281f360def49d334f616b5583e"
+      "sha256": "085aa061014cfcff5a4ad397b46658556f376c6cd47a81763078c59384c24aa8"
     },
     "call-for-papers": {
       "extractor": "date-context-v1",
-      "config_sha256": "baed5336918fc08caa99d7706e53abca108ac889dc7ef07ca4f5764c6ca7b988",
-      "url": "https://ieee-cas.org/files/ieeecass/2026-10/icme27-cfp_web-05.pdf",
-      "final_url": "https://ieee-cas.org/files/ieeecass/2026-10/icme27-cfp_web-05.pdf",
+      "config_sha256": "d4bad9e6fd26778dd6a5504e4e492622300e50a7719454ee9ecdd25f207dcab0",
+      "url": "https://ieee-cas.org/files/ieeecass/2026-11/icme27-cfp_web-06.pdf",
+      "final_url": "https://ieee-cas.org/files/ieeecass/2026-11/icme27-cfp_web-06.pdf",
       "status": 200,
-      "retrieved_at": "2026-11-04T01:20:06Z",
+      "retrieved_at": "2026-11-30T03:43:51Z",
       "snippets": [
         {
           "section": "PDF",
@@ -209,7 +209,7 @@
         }
       ],
       "links": [],
-      "sha256": "007954d944eaf4fd2b20fa018025a100f945c46939a0d57b0d06d06c3809b7b5"
+      "sha256": "db770f08294a6d7435048630abcc66c49041b58e7c10f8840d25c29f3479a7dc"
     },
     "important-dates": {
       "extractor": "date-context-v1",

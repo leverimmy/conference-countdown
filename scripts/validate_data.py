@@ -277,7 +277,17 @@ def validate_evidence(documents: dict, evidence_path: Path, source_ids: set[str]
 
     claims = evidence.get("claims")
     expected = date_claims(current, history)
-    require(isinstance(claims, dict) and set(claims) == set(expected), f"{evidence_path}: claim coverage differs from current/history dates")
+    require(isinstance(claims, dict), f"{evidence_path}: missing claims")
+    for target, claim in claims.items():
+        if not isinstance(claim, dict) or "new_event" not in claim:
+            continue
+        event = claim["new_event"]
+        require(target not in expected and re.fullmatch(rf"current/{re.escape(conference_id)}\.[\w.-]+", target)
+                and isinstance(event, dict) and set(event) == {"title", "compact_title", "symbol"}
+                and all(isinstance(v, str) and v.strip() for v in event.values())
+                and claim.get("status") == "newly_announced", f"{evidence_path}: invalid new event {target}")
+        expected[target] = None  # A new stage has no App record or historical prediction until accepted.
+    require(set(claims) == set(expected), f"{evidence_path}: claim coverage differs from current/history dates")
     for target, value in expected.items():
         claim = claims[target]
         location = f"{evidence_path}: claims.{target}"

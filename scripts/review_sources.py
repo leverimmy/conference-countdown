@@ -175,7 +175,7 @@ def data_updates(conference: dict) -> list[dict]:
     after = date_claims(local["current"], local["history"])
     claims = local.get("claims", {})
     updates = []
-    for target in before | after:
+    for target in before | after | claims:
         old, new = before.get(target, MISSING), after.get(target, MISSING)
         claim = claims.get(target, {})
         entries = []
@@ -204,7 +204,9 @@ def date_title(conference: dict, target: str) -> str:
         _, year, field = target.split("/")
         return f"{year} · {HISTORY_LABELS[field]}"
     events = {f"current/{e['id']}": e for data in (conference["current"], conference.get("local", conference)["current"]) for e in data["events"]}
-    return events[target]["title"]
+    if target in events:
+        return events[target]["title"]
+    return conference.get("local", conference)["claims"][target]["new_event"]["title"]
 
 
 def date_table(conference: dict, scope: str, targets: set[str]) -> str:

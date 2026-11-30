@@ -126,6 +126,9 @@ def load_documents(files: dict, conference_id: str) -> dict:
 def date_record(documents: dict, target: str) -> tuple[dict, str]:
     scope, identifier = target.split("/", 1)
     if scope == "current":
+        template = documents["evidence"]["claims"][target].get("new_event")
+        if template:
+            return {"id": identifier, "at": None, **template}, "at"
         return next(e for e in documents[scope]["events"] if e["id"] == identifier), "at"
     year, field = identifier.split("/")
     return next(r for r in documents[scope]["records"] if r["year"] == int(year)), field
@@ -184,6 +187,8 @@ def apply_choice(documents: dict, target: str, action: str, reason: str, reviewe
             record[field] = candidate["value"]
             if scope == "current":
                 record.update(current_event(candidate))
+                if claim.pop("new_event", None):
+                    documents["current"]["events"].append(record)
                 record.pop("historical_key", None)
                 record.pop("target_year", None)
             documents[scope]["last_verified"] = reviewed_at[:10]
@@ -247,8 +252,12 @@ def undo_choice(documents: dict, index: int, reason: str, reviewed_at: str, base
         changed.add("sources")
     else:
         record, _ = date_record(documents, target)
-        record.clear()
-        record.update(previous["record"])
+        if "new_event" in previous["claim"]:
+            if receipt["action"] == "accept":
+                documents["current"]["events"].remove(record)
+        else:
+            record.clear()
+            record.update(previous["record"])
         evidence["claims"][target] = previous["claim"]
         if receipt["action"] == "accept":
             scope = target.split("/", 1)[0]

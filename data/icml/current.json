@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_verified": "2026-11-04",
+  "last_verified": "2026-11-30",
   "id": "icml",
   "edition": 2027,
   "name": "ICML 2027",
@@ -15,23 +15,19 @@
       "id": "icml.abstract",
       "title": "摘要提交截止",
       "compact_title": "ICML 摘要",
-      "at": null,
-      "date_label": "官方尚未公布",
-      "detail_label": "里约热内卢；主会 CFP 尚未公布",
-      "symbol": "doc.text",
-      "historical_key": "abstract_deadline",
-      "target_year": 2027
+      "at": "2027-01-14T23:59:00-12:00",
+      "date_label": "2027 年 1 月 14 日 23:59 AoE",
+      "detail_label": "北京时间 1 月 15 日 19:59",
+      "symbol": "doc.text"
     },
     {
       "id": "icml.paper",
       "title": "全文提交截止",
       "compact_title": "ICML 全文",
-      "at": null,
-      "date_label": "官方尚未公布",
-      "detail_label": "公布后替换历史预测",
-      "symbol": "paperplane.fill",
-      "historical_key": "paper_deadline",
-      "target_year": 2027
+      "at": "2027-01-22T23:59:00-12:00",
+      "date_label": "2027 年 1 月 22 日 23:59 AoE",
+      "detail_label": "北京时间 1 月 23 日 19:59",
+      "symbol": "paperplane.fill"
     },
     {
       "id": "icml.review",
@@ -46,25 +42,21 @@
     },
     {
       "id": "icml.rebuttal",
-      "title": "作者回复截止",
+      "title": "作者回复／讨论截止",
       "compact_title": "ICML 回复",
-      "at": null,
-      "date_label": "官方尚未公布",
-      "detail_label": "公布后替换历史预测",
-      "symbol": "bubble.left.and.bubble.right.fill",
-      "historical_key": "rebuttal_deadline",
-      "target_year": 2027
+      "at": "2027-04-13T23:59:00-12:00",
+      "date_label": "暂定 2027 年 4 月 13 日 23:59 AoE",
+      "detail_label": "作者讨论结束 · 北京时间 4 月 14 日 19:59",
+      "symbol": "bubble.left.and.bubble.right.fill"
     },
     {
       "id": "icml.decision",
       "title": "最终结果公布",
       "compact_title": "ICML 终审",
-      "at": null,
-      "date_label": "官方尚未公布",
-      "detail_label": "公布后替换历史预测",
-      "symbol": "checkmark.seal.fill",
-      "historical_key": "final_decision",
-      "target_year": 2027
+      "at": "2027-05-03T23:59:59-12:00",
+      "date_label": "2027 年 5 月 3 日 23:59:59 AoE",
+      "detail_label": "北京时间 2027 年 5 月 4 日 19:59:59",
+      "symbol": "checkmark.seal.fill"
     },
     {
       "id": "icml.conference",
@@ -74,6 +66,24 @@
       "date_label": "2027 年 7 月 31 日 23:59:59 AoE",
       "detail_label": "北京时间 2027 年 8 月 1 日 19:59:59",
       "symbol": "building.columns.fill"
+    },
+    {
+      "id": "icml.phase1",
+      "at": "2027-02-23T23:59:59-12:00",
+      "title": "第一阶段拒稿通知",
+      "compact_title": "ICML 初筛",
+      "symbol": "doc.text.magnifyingglass",
+      "date_label": "2027 年 2 月 23 日 23:59:59 AoE",
+      "detail_label": "北京时间 2027 年 2 月 24 日 19:59:59"
+    },
+    {
+      "id": "icml.discussion",
+      "at": "2027-04-07T23:59:59-12:00",
+      "title": "作者与审稿人讨论开始（暂定）",
+      "compact_title": "ICML 讨论",
+      "symbol": "bubble.left.and.bubble.right",
+      "date_label": "2027 年 4 月 7 日 23:59:59 AoE",
+      "detail_label": "北京时间 2027 年 4 月 8 日 19:59:59"
     }
   ]
 }

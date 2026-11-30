@@ -99,6 +99,8 @@ Codex 将提取结果直接写入 `data/<会议>/evidence.json`。`conflict` 或
 
 `candidate.value` 支持日期或带时区的日期时间；只公布日期的公告在候选中仍只存日期，采用时再应用默认时刻。位置由来源、章节、段落 hash 和唯一的 quote 定位；`quote` 必须完整、唯一地出现在所引用的 snippet 中，`highlights` 必须逐字出现在 quote 中。报告保留相邻上下文，并只高亮这些指定文字；完整快照仍可展开。每个候选至少需要一段高亮证据，也可附上额外的上下文段落。
 
+官网首次设置的阶段可以只在 `newly_announced` 的 claim 中提供 `new_event`（`title`、`compact_title`、`symbol`）和日期候选。采用后才将事件加入 App；拒绝或撤销采用不会留下倒计时，也不借用其他阶段的历史预测。
+
 提取新值时引用已保存到 `evidence.json.sources` 的完整快照，可从来源检查的 `after` 取得；也可以对未变化的快照补充之前漏掉的数据。格式校验只检查引用、位置与 hash 是否一致，不推断事件含义、最新性或审批结果。旧 CFP 与后来延期公告有冲突时，将观察到的值作为候选并说明原因，不能自动回退正式日期。
 
 运行 `python3 scripts/review_sources.py --serve`，在本机页面点击决定。采用时，代码更新 current/history、claim 的 value 和证据，移除 candidate，并更新所改文件的 last_verified；拒绝时只移除 candidate，保留原值和原有证据质量说明。两种决定均追加到 decisions，暂不处理则不写文件。候选状态只由用户决定，不根据 status 或 hash 自动审批。

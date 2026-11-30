@@ -8,16 +8,16 @@
       "url": "https://www.aclweb.org/portal/",
       "final_url": "https://www.aclweb.org/portal/",
       "status": 200,
-      "retrieved_at": "2026-11-04T01:19:59Z",
+      "retrieved_at": "2026-11-30T03:41:44Z",
       "snippets": [
         {
           "section": "Statement from ACL and EACL 2026 Organizers",
-          "text": "Statement from ACL and EACL 2026 Organizers\nNovember 29, 2025 | BY webmaster\nOn Nov 27, OpenReview was notified of a software bug that allowed unauthorized access to authors, reviewers, and area chairs. We are grateful to the OpenReview team for fixing the issue quickly.\nRead more about Statement from ACL and EACL 2026 Organizers",
-          "sha256": "6f90c9d116e5891135342a26bde8ee37c5cf702b8d2970a9f12148abcdb59023"
+          "text": "Statement from ACL and EACL 2026 Organizers\nNovember 29, 2025 | By webmaster\nOn Nov 27, OpenReview was notified of a software bug that allowed unauthorized access to authors, reviewers, and area chairs. We are grateful to the OpenReview team for fixing the issue quickly.\nRead more about Statement from ACL and EACL 2026 Organizers",
+          "sha256": "9755a7fe0b11572cdc0be6ce9ce9712434cd2735edc2e503e8eb07418eece691"
         }
       ],
       "links": [],
-      "sha256": "e8f04b21587aac5235331b3f3079b9b473aebe760bf3edcd47d4cce26bccbb6f"
+      "sha256": "dfb446310db8ec03a3749835e84c939165b2755ebefaa989df5484cc124d91d6"
     },
     "conference-site": {
       "extractor": "date-context-v1",

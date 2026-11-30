@@ -10,6 +10,13 @@
       "discover_links": false
     },
     {
+      "id": "acl-sponsorship",
+      "url": "https://2027.aclweb.org/assets/docs/Sponsorship_brochure_for_ACL_2027_Conferences_-_2026-11-11.pdf",
+      "kind": "pdf",
+      "edition": 2027,
+      "discover_links": false
+    },
+    {
       "id": "history-2022",
       "url": "https://2022.emnlp.org/calls/main_conference_papers/",
       "kind": "html",

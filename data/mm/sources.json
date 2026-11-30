@@ -7,6 +7,15 @@
       "url": "https://www.acmmm.org/",
       "kind": "html",
       "edition": 2027,
+      "discover_links": true,
+      "start_text": "Next Conference",
+      "end_text": "Coming up"
+    },
+    {
+      "id": "edition-site",
+      "url": "https://2027.acmmm.org/",
+      "kind": "html",
+      "edition": 2027,
       "discover_links": true
     },
     {

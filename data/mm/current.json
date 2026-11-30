@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_verified": "2026-08-14",
+  "last_verified": "2026-11-30",
   "id": "mm",
   "edition": 2027,
   "name": "ACM MM 2027",
   "short_name": "MM",
   "subtitle": "ACM Multimedia · Hong Kong",
   "symbol": "photo.on.rectangle.angled",
-  "official_url": "https://www.acmmm.org/",
+  "official_url": "https://2027.acmmm.org/",
   "time_zone": "Asia/Hong_Kong",
   "default_event_id": "mm.paper",
   "events": [
@@ -59,12 +59,10 @@
       "id": "mm.conference",
       "title": "会议开幕",
       "compact_title": "MM 开会",
-      "at": null,
-      "date_label": "日期尚未公布",
-      "detail_label": "中国香港",
-      "symbol": "building.columns",
-      "historical_key": "conference_start",
-      "target_year": 2027
+      "at": "2027-11-08T23:59:59-12:00",
+      "date_label": "2027 年 11 月 8 日 23:59:59 AoE",
+      "detail_label": "北京时间 2027 年 11 月 9 日 19:59:59",
+      "symbol": "building.columns"
     }
   ]
 }

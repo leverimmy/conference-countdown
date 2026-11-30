@@ -320,7 +320,7 @@
       "url": "https://icml.cc/Conferences/2027",
       "final_url": "https://icml.cc/Conferences/2027",
       "status": 200,
-      "retrieved_at": "2026-11-04T01:21:00Z",
+      "retrieved_at": "2026-11-30T03:42:03Z",
       "snippets": [
         {
           "section": "ICML 2027",
@@ -334,22 +334,32 @@
         },
         {
           "section": "Latest ICML Blog Entries",
-          "text": "Socials at ICML 2026\nJul 02, 2026\nICML 2026 Registration Update: Capacity Limits and What Attendees Need to Know\nMay 24, 2026\nAnnouncing the ICML 2026 Invited Talks",
-          "sha256": "1829b71b1b515780445819dbf2e534ffabb3abdc377160547caac23c51f9893a"
+          "text": "New Peer Review Policies for ICML 2027\nNov 24, 2026\nWhat the ICML 2026 Communications Chairs Were Up To",
+          "sha256": "9d31608b3c1101a5a9e51f8718bbe0b029e40c744367288a0415e4b84516b439"
         },
         {
           "section": "Latest ICML Blog Entries",
-          "text": "ICML 2026 Lay Summaries\nMay 08, 2026",
-          "sha256": "a0c0aa53a532ce852b7833ebf9e134329e5050c9d5a3f79671fbf5fefe472777"
+          "text": "Socials at ICML 2026\nJul 02, 2026\nICML 2026 Registration Update: Capacity Limits and What Attendees Need to Know\nMay 24, 2026\nAnnouncing the ICML 2026 Invited Talks\nMay 18, 2026",
+          "sha256": "f843c0bb88ec3dda72e7fb8ca0967592c462e3dcd16bf2a295a64fa3ffae9674"
         },
         {
           "section": "Important Dates",
           "text": "Important Dates",
           "sha256": "96345edc68e820b696aab0d3d9d04e2316fbea817b178a248ee30a01c47d507c"
+        },
+        {
+          "section": "Important Dates",
+          "text": "Paper Submission Opens for Main Conference\nJan 08 '27 *\nAbstract Submission Deadline\nJan 14 '27 (Anywhere on Earth)\nFull Paper Submission Deadline\nJan 22 '27 (Anywhere on Earth)\nAuthor Notification ( Final Decisions)\nMay 03 '27 *",
+          "sha256": "7820e0aa467a1a66242678eea101df8c73326f28499731e91c6ee8fb7ad6eb2a"
+        },
+        {
+          "section": "Important Dates",
+          "text": "View All Dates",
+          "sha256": "50aed5e52ef40f0030bcc47cf8de7191991889095164d76a682326d911b68f9b"
         }
       ],
       "links": [],
-      "sha256": "f3fa0d485473a519955d0e4fe26b7c7f16758d84a10decdc05c2d6260d9b6cbc"
+      "sha256": "861c07642ae76da1fc6a739cc180f1467bc5ca74f68b1aa24f24ec76a639ad0c"
     },
     "dates": {
       "extractor": "date-context-v1",
@@ -357,107 +367,225 @@
       "url": "https://icml.cc/Conferences/2027/Dates",
       "final_url": "https://icml.cc/Conferences/2027/Dates",
       "status": 200,
-      "retrieved_at": "2026-11-04T01:21:00Z",
+      "retrieved_at": "2026-11-30T03:42:04Z",
       "snippets": [
         {
           "section": "ICML 2027 Meeting Dates",
           "text": "ICML 2027 Meeting Dates\nExpo Day | Sat Jul 31st\nTutorials | Sun Aug 1st\nMain Conference | Mon Aug 2nd through Wed the 4th\nWorkshops | Thu Aug 5th through Fri the 6th\nYour time zone is: Conference local time zone",
           "sha256": "b78222cf6c57ad65a1e119c195ae7d173944c48745c0ecda28a012e1a9c0ceb5"
+        },
+        {
+          "section": "Dates and Deadlines",
+          "text": "Paper Submissions\nSuggested OpenReview Account Creation Deadline | Dec 31 '26 (Anywhere on Earth)\nPaper Submission Opens for Main Conference | Jan 08 '27\nAbstract Submission Deadline | Jan 14 '27 (Anywhere on Earth)\nFull Paper Submission Deadline | Jan 22 '27 (Anywhere on Earth)\nFirst-Stage Rejection Notification | Feb 23 '27\nAuthor Notification (Final Decisions) | May 03 '27\nSuccessful Page Load",
+          "sha256": "3689839ef40ba14b1b160c55210e45422ca7bfa87cf23782dd1eeebdc9852d04"
         }
       ],
       "links": [],
-      "sha256": "ea3ded1f3ecdbf17d56667f73ce82a7c936f7ca27ea840bf17022c9c3ab7de56"
+      "sha256": "cb426608e462b1fde6c1e55f30a722d82420af8d62b3845acc5b707ca3bcc7ae"
     },
     "call-for-papers": {
       "extractor": "date-context-v1",
-      "config_sha256": "f05b85dee70aaee8c3ea18b5899d13484dc741cadff192813e0f651b174df7d9",
+      "config_sha256": "6baf0b392d83fb7b5fe138cf1fe17fb200f23551319707763b8405d5b0f79856",
       "url": "https://icml.cc/Conferences/2027/CallForPapers",
       "final_url": "https://icml.cc/Conferences/2027/CallForPapers",
       "status": 200,
-      "retrieved_at": "2026-11-04T01:23:14Z",
+      "retrieved_at": "2026-11-30T03:42:49Z",
       "snippets": [
         {
-          "section": "ICML 2027 Call for Papers",
-          "text": "The ICML 2027 Call for Papers will be posted here soon.",
-          "sha256": "4b3184b670e17d3d3e919dc0f5dddf728a1a72d4242c895989121ce93c614f54"
+          "section": "ICML 2027 Call For Papers",
+          "text": "ICML 2027 Call For Papers\nThe 44th International Conference on Machine Learning (ICML 2027) will be held in Rio de Janeiro, Brazil, July 31-August 6 , as an in-person event. In addition to the main conference sessions, the conference will include tutorials, workshops and an expo.\nWe invite submissions of papers on original and rigorous research of significant interest to the machine learning community for the main conference proceedings. All papers will be reviewed in a double-blind process and accepted papers will be presented at the conference. Papers must be prepared and submitted as a single file: 8 pages for the main paper, with unlimited pages for references, the impact statement, and appendices. There will be no separate deadline for the submission of supplementary material. The final versions of accepted papers will be allowed one extra page for the main paper.\nNote: ICML is planning to make some updates to the submission process (but not the submission format). We will announce them by late November, please stay tuned.\nChange in policy: two-stage reviewing process: ICML 2027 will review submissions in two stages. In the first stage, the area chair assigned to each paper decides whether it should proceed to the second stage. Papers that would clearly not be accepted receive a first-stage rejection. Every proposed first-stage reject must be confirmed by a senior area chair, and when in doubt, papers go to full review. Authors of papers that receive a first-stage rejection will be notified by February 23, 2027 with a short justification. All other papers go through the usual review process, and final decisions will be announced on May 3, 2027. This process is similar to the expedited initial review used by many top journals, where an editor or senior reviewer assesses whether a submission is sufficiently competitive to warrant a full round of external review. We recognize that any early-stage review process carries some risk that a good paper could be rejected prematurely. The requirement that every first-stage rejection be reviewed by both an AC and an SAC, together with the principle that papers should proceed to full review whenever there is doubt, is intended to minimize this risk. The goal of this process is to reduce the number of low-quality papers that go through full review.\nChange in policy: contribution type in submission/reviewing: ICML 2027 asks all authors to select the Contribution Type that best reflects the primary scientific contribution of their submission. The available types are General (most papers) , Theory , Application-driven , Concept and Feasibility , Negative Results , Datasets, Evaluations and Benchmarks, and Position papers. Contribution types were introduced at NeurIPS 2026. They will be used to help guide reviewing and as one factor in reviewer and Area Chair matching. Authors should select the type that best represents the main contribution of the paper, recognizing that submissions may naturally contain elements of multiple types. Please see the full ICML 2027 Contribution Types Policy and Guidance for detailed descriptions and reviewing expectations.",
+          "sha256": "fab5d2417ccdc5383dcfd9d7426bcf22cf775c379edf445a12fed474b631d06c"
+        },
+        {
+          "section": "Important Dates and Submission Site",
+          "text": "Important Dates and Submission Site\nSubmission site opens: January 8, 2027.\nSuggested OpenReview account creation deadline: December 31, 2026 AOE. (If you do not already have an OpenReview account, please register by this date, otherwise we cannot guarantee that your account will be activated in time.**)\nAbstract submission deadline: January 14, 2027 11:59 PM AOE or\nFull paper submission deadline: January 22, 2027 11:59 PM AOE or\nAbstracts and papers can be submitted through OpenReview: https://openreview.net/group?id=ICML.cc/2027/Conference",
+          "sha256": "01d376b3d8f719b9c67902f099e450ac7ea1bb8c74fe0cd431079f5bf760f7e7"
+        },
+        {
+          "section": "Self-Rankings",
+          "text": "Continuing the practice introduced at ICML 2026, authors with multiple submissions will be required to provide a self-assessment of the quality of their own submissions through a ranking. Disagreements between author rankings and reviewer scores will be used to flag papers that may warrant additional attention from area chairs and to help guide the assignment of emergency reviewers. Submitted self-rankings will be accessible only to the program chairs, associate program chairs, and integrity chairs. Area chairs will have access only to a coarse measure of disagreement between author rankings and reviewer scores.\n# Nov. 13th: initial version # Nov. 17h: clarification added \"Since serving on the program committee in any role requires meeting the reciprocal reviewer eligibility criteria, an author who does not meet them may appear on at most 2 submissions.\" # Nov. 20th: call for position papers is out. Added position paper as contribution type.\nSuccessful Page Load",
+          "sha256": "4d904b3ce9308448e2e787c8850090c0d9cfdd93018322d8f2e628cd3d0a23bb"
         }
       ],
       "links": [],
-      "sha256": "71db8380d9fc29ad3bfecbf2c2e71ff01422104690ecb734acc36c28ce168dfe"
+      "sha256": "58fded0266772b8bb7cb615b18464a4cb9d87714a83347fbe566a724215e3e0f"
     },
     "call-for-position-papers": {
       "extractor": "date-context-v1",
-      "config_sha256": "7009d6ee9e6c27f435a13a9f2c2ea4a570aadadf4544cfce6ab001384cf4ec21",
+      "config_sha256": "5e0a7ce858664addd73706efae206f6a6f724a9f51c36e1e63fbf326213dcc4d",
       "url": "https://icml.cc/Conferences/2027/CallForPositionPapers",
       "final_url": "https://icml.cc/Conferences/2027/CallForPositionPapers",
       "status": 200,
-      "retrieved_at": "2026-11-04T01:23:14Z",
+      "retrieved_at": "2026-11-30T03:47:32Z",
       "snippets": [
         {
-          "section": "ICML 2027 Call for Position Papers",
-          "text": "The ICML 2027 Call for Position Papers will be posted here soon.",
-          "sha256": "25a09f34441074de574988c43e36b7dbd35cdd74db9ae7382d10943d46846a82"
+          "section": "Submission Procedure",
+          "text": "Submission Procedure\nThis year, ICML adopts a simplified procedure: Position papers are submitted through the main track by selecting “Position Paper” as the Contribution Type. They are subject to the same submission quotas and reciprocal reviewing requirements as all other submissions, but are evaluated according to dedicated reviewing guidelines.",
+          "sha256": "b519eab31f135dc7ed66d8e39a69b406241b01d45022cc041d2849736c227d50"
         }
       ],
       "links": [],
-      "sha256": "491c67e7b7c15fe48a34bad248ba41b449483d10d7d405a9b5b2ee310a1a4762"
+      "sha256": "bde2a271f83cc5729e16103589c638e43d33bdebcecaa9f77c84ebb433f84550"
+    },
+    "reviewer-instructions": {
+      "extractor": "date-context-v1",
+      "config_sha256": "f05cb30eeafa95464287f667fe1340007b41c5dbf2e9e1eda8b30115fe730650",
+      "url": "https://icml.cc/Conferences/2027/ReviewerInstructions",
+      "final_url": "https://icml.cc/Conferences/2027/ReviewerInstructions",
+      "status": 200,
+      "retrieved_at": "2026-11-30T03:47:32Z",
+      "snippets": [
+        {
+          "section": "Important Dates",
+          "text": "Here is a tentative timeline of the reviewing process. All deadlines are 11:59 PM AoE (Anywhere on Earth, UTC−12):\nFull paper submission deadline: January 22, 2027 AOE\nBidding period : February 5 - February 11, 2027\nReviewing period : February 24 - March 16, 2027\nDeadline for reviews : March 16, 2027\nReviewer-Author discussion period : April 7 - April 13, 2027\nReviewer-AC discussion period : April 14 - April 22, 2027\nAuthor notification: May 3, 2027",
+          "sha256": "493fc8c5988df1cb2610938ffc8ab85b6ceb503b154adf856f469d8acdc8b8a5"
+        }
+      ],
+      "links": [],
+      "sha256": "247bb695bf26ad52b26310a8a1b9d1933f691f1be69e52b1581b092b1370b5ce"
+    },
+    "author-response-guide": {
+      "extractor": "date-context-v1",
+      "config_sha256": "532dd4f450493df3f6a8b9e98e03c100b95b520e41c7407423aa012ce4fd29c5",
+      "url": "https://icml.cc/Conferences/2027/AuthorInstructions",
+      "final_url": "https://icml.cc/Conferences/2027/AuthorInstructions",
+      "status": 200,
+      "retrieved_at": "2026-11-30T03:50:03Z",
+      "snippets": [
+        {
+          "section": "Reviewing and Author Response",
+          "text": "Reviewing and Author Response\nSubmitted papers will not be publicly accessible during the review period. Only accepted papers will be made public through OpenReview. Reviewers are forbidden from sharing papers they receive for review, or using the material in any way other than to provide their review.\nAfter initial reviews, authors will have the opportunity to respond to reviewer comments. During this response period, authors can see the reviews and respond to their content, but these responses will only be visible to the reviewers after this period. During the subsequent discussion period, reviewers and authors will be able to engage in one additional round of communication, to follow up on any remaining questions or concerns.\nAny of the authors of a paper can enter/edit the responses. As reviewing is double-blind, the response should not contain information that could reveal the authors’ identities. In addition, the response should not contain non-anonymized URLs, URLs for personal websites, or “shortened” URLs (e.g., as provided via tinyurl, which could log a reviewer’s IP). Reviewers are not expected to follow external URLs in the response.\nKeep in mind that there is no need to respond to every minor question or suggestion for improvement. Rather, the response is a good opportunity for addressing issues like a reviewer’s uncertainty about a point, a reviewer making an incorrect assumption, or a reviewer misunderstanding some part of the paper. Responses that use professional and polite language are generally the most effective.\nPapers that proceed to the second stage of reviewing normally receive three reviews, although the precise number may vary. Papers rejected in the first stage receive a short justification from the area chair. The reviewer IDs uniquely specify the reviewers of the paper but are otherwise arbitrary. The structure of the author response is up to the authors. It is typical to organize the response by reviewers and to use the reviewer IDs to refer to the particular reviews.\nThere is no option to upload a revised version of the paper during the author feedback period.",
+          "sha256": "d5d1cf50a03162f7cf87dbf42244b4122e31998565e9ab8e85c779e092267e91"
+        }
+      ],
+      "links": [],
+      "sha256": "f98345cba1c540728c4f3da4c4c87ee47fec67b6a1848c105e2195f9afde90f2"
     }
   },
   "claims": {
     "current/icml.abstract": {
-      "value": null,
-      "status": "predicted",
+      "value": "2027-01-14T23:59:00-12:00",
+      "status": "supported",
       "evidence": [
         {
           "source": "call-for-papers",
-          "snippet_sha256": "4b3184b670e17d3d3e919dc0f5dddf728a1a72d4242c895989121ce93c614f54"
+          "snippet_sha256": "01d376b3d8f719b9c67902f099e450ac7ea1bb8c74fe0cd431079f5bf760f7e7",
+          "quote": "Abstract submission deadline: January 14, 2027 11:59 PM AOE",
+          "highlights": [
+            "January 14, 2027 11:59 PM AOE"
+          ]
+        },
+        {
+          "source": "dates",
+          "snippet_sha256": "3689839ef40ba14b1b160c55210e45422ca7bfa87cf23782dd1eeebdc9852d04",
+          "quote": "Abstract Submission Deadline | Jan 14 '27 (Anywhere on Earth)",
+          "highlights": [
+            "Jan 14 '27"
+          ]
         }
       ],
-      "note": "2026-11-04 核对：ICML 官网已公布里约热内卢及 2027-07-31 至 08-06 的完整会期；主会 CFP 页面仍写明 will be posted here soon，未公布摘要、全文、评审、作者回复或录用通知日期。OpenReview 的创建和修改时间不是这些事件的日程。"
+      "note": "本轮在本地对话中批准。ICML 2027 主会 CFP 明确规定摘要截止为 1 月 14 日 23:59 AoE；官方日期表也列出同一天。"
     },
     "current/icml.paper": {
-      "value": null,
-      "status": "predicted",
+      "value": "2027-01-22T23:59:00-12:00",
+      "status": "supported",
       "evidence": [
         {
           "source": "call-for-papers",
-          "snippet_sha256": "4b3184b670e17d3d3e919dc0f5dddf728a1a72d4242c895989121ce93c614f54"
+          "snippet_sha256": "01d376b3d8f719b9c67902f099e450ac7ea1bb8c74fe0cd431079f5bf760f7e7",
+          "quote": "Full paper submission deadline: January 22, 2027 11:59 PM AOE",
+          "highlights": [
+            "January 22, 2027 11:59 PM AOE"
+          ]
+        },
+        {
+          "source": "dates",
+          "snippet_sha256": "3689839ef40ba14b1b160c55210e45422ca7bfa87cf23782dd1eeebdc9852d04",
+          "quote": "Full Paper Submission Deadline | Jan 22 '27 (Anywhere on Earth)",
+          "highlights": [
+            "Jan 22 '27"
+          ]
         }
       ],
-      "note": "2026-11-04 核对：ICML 官网已公布里约热内卢及 2027-07-31 至 08-06 的完整会期；主会 CFP 页面仍写明 will be posted here soon，未公布摘要、全文、评审、作者回复或录用通知日期。OpenReview 的创建和修改时间不是这些事件的日程。"
+      "note": "本轮在本地对话中批准。ICML 2027 主会 CFP 明确规定全文截止为 1 月 22 日 23:59 AoE；官方日期表也列出同一天。"
     },
     "current/icml.review": {
       "value": null,
       "status": "predicted",
       "evidence": [
         {
-          "source": "call-for-papers",
-          "snippet_sha256": "4b3184b670e17d3d3e919dc0f5dddf728a1a72d4242c895989121ce93c614f54"
+          "source": "author-response-guide",
+          "snippet_sha256": "d5d1cf50a03162f7cf87dbf42244b4122e31998565e9ab8e85c779e092267e91",
+          "quote": "During the subsequent discussion period, reviewers and authors will be able to engage in one additional round of communication, to follow up on any remaining questions or concerns.",
+          "highlights": [
+            "subsequent discussion period"
+          ]
+        },
+        {
+          "source": "reviewer-instructions",
+          "snippet_sha256": "493fc8c5988df1cb2610938ffc8ab85b6ceb503b154adf856f469d8acdc8b8a5",
+          "quote": "Reviewer-Author discussion period : April 7 - April 13, 2027",
+          "highlights": [
+            "April 7 - April 13, 2027"
+          ]
         }
       ],
-      "note": "2026-11-04 核对：ICML 官网已公布里约热内卢及 2027-07-31 至 08-06 的完整会期；主会 CFP 页面仍写明 will be posted here soon，未公布摘要、全文、评审、作者回复或录用通知日期。OpenReview 的创建和修改时间不是这些事件的日程。"
+      "note": "作者指南区分初次看到评审并提交回复与后续讨论。暂定日程只明确 4 月 7–13 日的讨论，未单列首次放出评审的时间；3 月 16 日为审稿人内部交稿截止。"
     },
     "current/icml.rebuttal": {
-      "value": null,
-      "status": "predicted",
+      "value": "2027-04-13T23:59:00-12:00",
+      "status": "supported",
       "evidence": [
         {
-          "source": "call-for-papers",
-          "snippet_sha256": "4b3184b670e17d3d3e919dc0f5dddf728a1a72d4242c895989121ce93c614f54"
+          "source": "reviewer-instructions",
+          "snippet_sha256": "493fc8c5988df1cb2610938ffc8ab85b6ceb503b154adf856f469d8acdc8b8a5",
+          "quote": "Reviewer-Author discussion period : April 7 - April 13, 2027",
+          "highlights": [
+            "April 13, 2027"
+          ]
+        },
+        {
+          "source": "reviewer-instructions",
+          "snippet_sha256": "493fc8c5988df1cb2610938ffc8ab85b6ceb503b154adf856f469d8acdc8b8a5",
+          "quote": "Here is a tentative timeline of the reviewing process. All deadlines are 11:59 PM AoE (Anywhere on Earth, UTC−12):",
+          "highlights": [
+            "tentative timeline",
+            "11:59 PM AoE"
+          ]
+        },
+        {
+          "source": "author-response-guide",
+          "snippet_sha256": "d5d1cf50a03162f7cf87dbf42244b4122e31998565e9ab8e85c779e092267e91",
+          "quote": "During the subsequent discussion period, reviewers and authors will be able to engage in one additional round of communication, to follow up on any remaining questions or concerns.",
+          "highlights": [
+            "subsequent discussion period"
+          ]
         }
       ],
-      "note": "2026-11-04 核对：ICML 官网已公布里约热内卢及 2027-07-31 至 08-06 的完整会期；主会 CFP 页面仍写明 will be posted here soon，未公布摘要、全文、评审、作者回复或录用通知日期。OpenReview 的创建和修改时间不是这些事件的日程。"
+      "note": "本轮在本地对话中批准。审稿人指南暂列 4 月 13 日结束作者可参与的讨论，截止按 23:59 AoE。尚未找到单列的首次 rebuttal 截止，按讨论结束记，不使用后续审稿人与领域主席的内部讨论日期。"
     },
     "current/icml.decision": {
-      "value": null,
-      "status": "predicted",
+      "value": "2027-05-03T23:59:59-12:00",
+      "status": "date_only",
       "evidence": [
         {
           "source": "call-for-papers",
-          "snippet_sha256": "4b3184b670e17d3d3e919dc0f5dddf728a1a72d4242c895989121ce93c614f54"
+          "snippet_sha256": "fab5d2417ccdc5383dcfd9d7426bcf22cf775c379edf445a12fed474b631d06c",
+          "quote": "All other papers go through the usual review process, and final decisions will be announced on May 3, 2027.",
+          "highlights": [
+            "May 3, 2027"
+          ]
+        },
+        {
+          "source": "dates",
+          "snippet_sha256": "3689839ef40ba14b1b160c55210e45422ca7bfa87cf23782dd1eeebdc9852d04",
+          "quote": "Author Notification (Final Decisions) | May 03 '27",
+          "highlights": [
+            "May 03 '27"
+          ]
         }
       ],
-      "note": "2026-11-04 核对：ICML 官网已公布里约热内卢及 2027-07-31 至 08-06 的完整会期；主会 CFP 页面仍写明 will be posted here soon，未公布摘要、全文、评审、作者回复或录用通知日期。OpenReview 的创建和修改时间不是这些事件的日程。"
+      "note": "本轮在本地对话中批准。进入常规评审的主会论文将于 5 月 3 日收到最终通知。主会 CFP 与日期表一致，均未注明通知时刻。 时刻按默认 23:59:59 AoE（UTC−12）计时。"
     },
     "current/icml.conference": {
       "value": "2027-07-31T23:59:59-12:00",
@@ -844,6 +972,61 @@
         }
       ],
       "note": "会期包含该页列出的 Expo、教程、主会及研讨会。"
+    },
+    "current/icml.phase1": {
+      "value": "2027-02-23T23:59:59-12:00",
+      "status": "date_only",
+      "evidence": [
+        {
+          "source": "call-for-papers",
+          "snippet_sha256": "fab5d2417ccdc5383dcfd9d7426bcf22cf775c379edf445a12fed474b631d06c",
+          "quote": "Authors of papers that receive a first-stage rejection will be notified by February 23, 2027 with a short justification.",
+          "highlights": [
+            "February 23, 2027"
+          ]
+        },
+        {
+          "source": "dates",
+          "snippet_sha256": "3689839ef40ba14b1b160c55210e45422ca7bfa87cf23782dd1eeebdc9852d04",
+          "quote": "First-Stage Rejection Notification | Feb 23 '27",
+          "highlights": [
+            "Feb 23 '27"
+          ]
+        }
+      ],
+      "note": "本轮在本地对话中批准。主会采用两阶段评审。只有第一阶段被拒的作者会在 2 月 23 日或之前收到理由；不是所有作者收到正式评审的日期。官网未给出通知时刻。 时刻按默认 23:59:59 AoE（UTC−12）计时。"
+    },
+    "current/icml.discussion": {
+      "value": "2027-04-07T23:59:59-12:00",
+      "status": "date_only",
+      "evidence": [
+        {
+          "source": "reviewer-instructions",
+          "snippet_sha256": "493fc8c5988df1cb2610938ffc8ab85b6ceb503b154adf856f469d8acdc8b8a5",
+          "quote": "Reviewer-Author discussion period : April 7 - April 13, 2027",
+          "highlights": [
+            "April 7"
+          ]
+        },
+        {
+          "source": "reviewer-instructions",
+          "snippet_sha256": "493fc8c5988df1cb2610938ffc8ab85b6ceb503b154adf856f469d8acdc8b8a5",
+          "quote": "Here is a tentative timeline of the reviewing process. All deadlines are 11:59 PM AoE (Anywhere on Earth, UTC−12):",
+          "highlights": [
+            "tentative timeline",
+            "11:59 PM AoE"
+          ]
+        },
+        {
+          "source": "author-response-guide",
+          "snippet_sha256": "d5d1cf50a03162f7cf87dbf42244b4122e31998565e9ab8e85c779e092267e91",
+          "quote": "During the subsequent discussion period, reviewers and authors will be able to engage in one additional round of communication, to follow up on any remaining questions or concerns.",
+          "highlights": [
+            "subsequent discussion period"
+          ]
+        }
+      ],
+      "note": "本轮在本地对话中批准。审稿人指南暂列作者与审稿人的讨论从 4 月 7 日开始，未注明开始时刻。作者指南将首次回复与后续讨论区分，不能据此确定评审首次向作者公开的时间。 时刻按默认 23:59:59 AoE（UTC−12）计时。"
     }
   },
   "decisions": [
@@ -1029,6 +1212,656 @@
         "after_sha256": "d2481c6006fbb8cab783905f46e76688fbb257f78a71f1e15627ecc89a13e881",
         "guard_sha256": "95e31be0757f81f1c91c2b4d9e8e7b41e7da01577826e1097434eb5ddedd8439",
         "sha256": "ddd56b6b77b8891c4a9702ec36db7312ef5a441944dffa217e6e2dcedaace0bf"
+      }
+    },
+    {
+      "target": "current/icml.abstract",
+      "action": "accept",
+      "reviewed_at": "2026-11-30T04:00:40Z",
+      "reason": "本轮在本地对话中批准。ICML 2027 主会 CFP 明确规定摘要截止为 1 月 14 日 23:59 AoE；官方日期表也列出同一天。",
+      "previous_value": null,
+      "proposal": {
+        "value": "2027-01-14T23:59:00-12:00",
+        "status": "supported",
+        "evidence": [
+          {
+            "source": "call-for-papers",
+            "snippet_sha256": "01d376b3d8f719b9c67902f099e450ac7ea1bb8c74fe0cd431079f5bf760f7e7",
+            "quote": "Abstract submission deadline: January 14, 2027 11:59 PM AOE",
+            "highlights": [
+              "January 14, 2027 11:59 PM AOE"
+            ]
+          },
+          {
+            "source": "dates",
+            "snippet_sha256": "3689839ef40ba14b1b160c55210e45422ca7bfa87cf23782dd1eeebdc9852d04",
+            "quote": "Abstract Submission Deadline | Jan 14 '27 (Anywhere on Earth)",
+            "highlights": [
+              "Jan 14 '27"
+            ]
+          }
+        ],
+        "note": "ICML 2027 主会 CFP 明确规定摘要截止为 1 月 14 日 23:59 AoE；官方日期表也列出同一天。",
+        "display": {
+          "date_label": "2027 年 1 月 14 日 23:59 AoE",
+          "detail_label": "北京时间 1 月 15 日 19:59"
+        }
+      },
+      "proposal_sha256": "0e26941b3cb575aae8589eb902a2ceeeac6c7de5866ad873cabad53088bc819c",
+      "undo": {
+        "before": {
+          "record": {
+            "id": "icml.abstract",
+            "title": "摘要提交截止",
+            "compact_title": "ICML 摘要",
+            "at": null,
+            "date_label": "官方尚未公布",
+            "detail_label": "巴西 · 里约热内卢",
+            "symbol": "doc.text",
+            "historical_key": "abstract_deadline",
+            "target_year": 2027
+          },
+          "claim": {
+            "value": null,
+            "status": "newly_announced",
+            "evidence": [
+              {
+                "source": "call-for-papers",
+                "snippet_sha256": "01d376b3d8f719b9c67902f099e450ac7ea1bb8c74fe0cd431079f5bf760f7e7",
+                "quote": "Abstract submission deadline: January 14, 2027 11:59 PM AOE",
+                "highlights": [
+                  "January 14, 2027 11:59 PM AOE"
+                ]
+              },
+              {
+                "source": "dates",
+                "snippet_sha256": "3689839ef40ba14b1b160c55210e45422ca7bfa87cf23782dd1eeebdc9852d04",
+                "quote": "Abstract Submission Deadline | Jan 14 '27 (Anywhere on Earth)",
+                "highlights": [
+                  "Jan 14 '27"
+                ]
+              }
+            ],
+            "note": "ICML 2027 主会 CFP 明确规定摘要截止为 1 月 14 日 23:59 AoE；官方日期表也列出同一天。",
+            "candidate": {
+              "value": "2027-01-14T23:59:00-12:00",
+              "status": "supported",
+              "evidence": [
+                {
+                  "source": "call-for-papers",
+                  "snippet_sha256": "01d376b3d8f719b9c67902f099e450ac7ea1bb8c74fe0cd431079f5bf760f7e7",
+                  "quote": "Abstract submission deadline: January 14, 2027 11:59 PM AOE",
+                  "highlights": [
+                    "January 14, 2027 11:59 PM AOE"
+                  ]
+                },
+                {
+                  "source": "dates",
+                  "snippet_sha256": "3689839ef40ba14b1b160c55210e45422ca7bfa87cf23782dd1eeebdc9852d04",
+                  "quote": "Abstract Submission Deadline | Jan 14 '27 (Anywhere on Earth)",
+                  "highlights": [
+                    "Jan 14 '27"
+                  ]
+                }
+              ],
+              "note": "ICML 2027 主会 CFP 明确规定摘要截止为 1 月 14 日 23:59 AoE；官方日期表也列出同一天。",
+              "display": {
+                "date_label": "2027 年 1 月 14 日 23:59 AoE",
+                "detail_label": "北京时间 1 月 15 日 19:59"
+              }
+            }
+          }
+        },
+        "after_sha256": "0dcb93d5ffe7244d0b0422ebdda5e4ced0d2a901f7ce95d6ca6f92a6e9574806",
+        "guard_sha256": "d839a84beca7482959ac3b7df43b366c545944bdc1692199204041f78955fa34",
+        "sha256": "0dc688f61f38fe66255771fdbde8353e5ca004dfae85deb1dd7cd69b1dfadfe6"
+      }
+    },
+    {
+      "target": "current/icml.paper",
+      "action": "accept",
+      "reviewed_at": "2026-11-30T04:00:40Z",
+      "reason": "本轮在本地对话中批准。ICML 2027 主会 CFP 明确规定全文截止为 1 月 22 日 23:59 AoE；官方日期表也列出同一天。",
+      "previous_value": null,
+      "proposal": {
+        "value": "2027-01-22T23:59:00-12:00",
+        "status": "supported",
+        "evidence": [
+          {
+            "source": "call-for-papers",
+            "snippet_sha256": "01d376b3d8f719b9c67902f099e450ac7ea1bb8c74fe0cd431079f5bf760f7e7",
+            "quote": "Full paper submission deadline: January 22, 2027 11:59 PM AOE",
+            "highlights": [
+              "January 22, 2027 11:59 PM AOE"
+            ]
+          },
+          {
+            "source": "dates",
+            "snippet_sha256": "3689839ef40ba14b1b160c55210e45422ca7bfa87cf23782dd1eeebdc9852d04",
+            "quote": "Full Paper Submission Deadline | Jan 22 '27 (Anywhere on Earth)",
+            "highlights": [
+              "Jan 22 '27"
+            ]
+          }
+        ],
+        "note": "ICML 2027 主会 CFP 明确规定全文截止为 1 月 22 日 23:59 AoE；官方日期表也列出同一天。",
+        "display": {
+          "date_label": "2027 年 1 月 22 日 23:59 AoE",
+          "detail_label": "北京时间 1 月 23 日 19:59"
+        }
+      },
+      "proposal_sha256": "ce3cb6c0571ad58c737197b662bef7b323de4d7779a8bb6dfde09d081206fc29",
+      "undo": {
+        "before": {
+          "record": {
+            "id": "icml.paper",
+            "title": "全文提交截止",
+            "compact_title": "ICML 全文",
+            "at": null,
+            "date_label": "官方尚未公布",
+            "detail_label": "公布后替换历史预测",
+            "symbol": "paperplane.fill",
+            "historical_key": "paper_deadline",
+            "target_year": 2027
+          },
+          "claim": {
+            "value": null,
+            "status": "newly_announced",
+            "evidence": [
+              {
+                "source": "call-for-papers",
+                "snippet_sha256": "01d376b3d8f719b9c67902f099e450ac7ea1bb8c74fe0cd431079f5bf760f7e7",
+                "quote": "Full paper submission deadline: January 22, 2027 11:59 PM AOE",
+                "highlights": [
+                  "January 22, 2027 11:59 PM AOE"
+                ]
+              },
+              {
+                "source": "dates",
+                "snippet_sha256": "3689839ef40ba14b1b160c55210e45422ca7bfa87cf23782dd1eeebdc9852d04",
+                "quote": "Full Paper Submission Deadline | Jan 22 '27 (Anywhere on Earth)",
+                "highlights": [
+                  "Jan 22 '27"
+                ]
+              }
+            ],
+            "note": "ICML 2027 主会 CFP 明确规定全文截止为 1 月 22 日 23:59 AoE；官方日期表也列出同一天。",
+            "candidate": {
+              "value": "2027-01-22T23:59:00-12:00",
+              "status": "supported",
+              "evidence": [
+                {
+                  "source": "call-for-papers",
+                  "snippet_sha256": "01d376b3d8f719b9c67902f099e450ac7ea1bb8c74fe0cd431079f5bf760f7e7",
+                  "quote": "Full paper submission deadline: January 22, 2027 11:59 PM AOE",
+                  "highlights": [
+                    "January 22, 2027 11:59 PM AOE"
+                  ]
+                },
+                {
+                  "source": "dates",
+                  "snippet_sha256": "3689839ef40ba14b1b160c55210e45422ca7bfa87cf23782dd1eeebdc9852d04",
+                  "quote": "Full Paper Submission Deadline | Jan 22 '27 (Anywhere on Earth)",
+                  "highlights": [
+                    "Jan 22 '27"
+                  ]
+                }
+              ],
+              "note": "ICML 2027 主会 CFP 明确规定全文截止为 1 月 22 日 23:59 AoE；官方日期表也列出同一天。",
+              "display": {
+                "date_label": "2027 年 1 月 22 日 23:59 AoE",
+                "detail_label": "北京时间 1 月 23 日 19:59"
+              }
+            }
+          }
+        },
+        "after_sha256": "553fd67938df3c425aa80d153cfdba353d6e86623cb84da84bfaaf1b1f0deb3b",
+        "guard_sha256": "d839a84beca7482959ac3b7df43b366c545944bdc1692199204041f78955fa34",
+        "sha256": "8bac9d3329ab721a3197045891fb3aa549f46eb849b30d7dee7afe40f9fdb5a2"
+      }
+    },
+    {
+      "target": "current/icml.rebuttal",
+      "action": "accept",
+      "reviewed_at": "2026-11-30T04:00:40Z",
+      "reason": "本轮在本地对话中批准。审稿人指南暂列 4 月 13 日结束作者可参与的讨论，截止按 23:59 AoE。尚未找到单列的首次 rebuttal 截止，按讨论结束记，不使用后续审稿人与领域主席的内部讨论日期。",
+      "previous_value": null,
+      "proposal": {
+        "value": "2027-04-13T23:59:00-12:00",
+        "status": "supported",
+        "evidence": [
+          {
+            "source": "reviewer-instructions",
+            "snippet_sha256": "493fc8c5988df1cb2610938ffc8ab85b6ceb503b154adf856f469d8acdc8b8a5",
+            "quote": "Reviewer-Author discussion period : April 7 - April 13, 2027",
+            "highlights": [
+              "April 13, 2027"
+            ]
+          },
+          {
+            "source": "reviewer-instructions",
+            "snippet_sha256": "493fc8c5988df1cb2610938ffc8ab85b6ceb503b154adf856f469d8acdc8b8a5",
+            "quote": "Here is a tentative timeline of the reviewing process. All deadlines are 11:59 PM AoE (Anywhere on Earth, UTC−12):",
+            "highlights": [
+              "tentative timeline",
+              "11:59 PM AoE"
+            ]
+          },
+          {
+            "source": "author-response-guide",
+            "snippet_sha256": "d5d1cf50a03162f7cf87dbf42244b4122e31998565e9ab8e85c779e092267e91",
+            "quote": "During the subsequent discussion period, reviewers and authors will be able to engage in one additional round of communication, to follow up on any remaining questions or concerns.",
+            "highlights": [
+              "subsequent discussion period"
+            ]
+          }
+        ],
+        "note": "审稿人指南暂列 4 月 13 日结束作者可参与的讨论，截止按 23:59 AoE。尚未找到单列的首次 rebuttal 截止，按讨论结束记，不使用后续审稿人与领域主席的内部讨论日期。",
+        "display": {
+          "date_label": "暂定 2027 年 4 月 13 日 23:59 AoE",
+          "detail_label": "作者讨论结束 · 北京时间 4 月 14 日 19:59"
+        }
+      },
+      "proposal_sha256": "598d79b22e4f75666f1fceb0161258e39aff7f1a269ca046c8fcbf353f8bc642",
+      "undo": {
+        "before": {
+          "record": {
+            "id": "icml.rebuttal",
+            "title": "作者回复／讨论截止",
+            "compact_title": "ICML 回复",
+            "at": null,
+            "date_label": "官方尚未公布",
+            "detail_label": "公布后替换历史预测",
+            "symbol": "bubble.left.and.bubble.right.fill",
+            "historical_key": "rebuttal_deadline",
+            "target_year": 2027
+          },
+          "claim": {
+            "value": null,
+            "status": "newly_announced",
+            "evidence": [
+              {
+                "source": "reviewer-instructions",
+                "snippet_sha256": "493fc8c5988df1cb2610938ffc8ab85b6ceb503b154adf856f469d8acdc8b8a5",
+                "quote": "Reviewer-Author discussion period : April 7 - April 13, 2027",
+                "highlights": [
+                  "April 13, 2027"
+                ]
+              },
+              {
+                "source": "reviewer-instructions",
+                "snippet_sha256": "493fc8c5988df1cb2610938ffc8ab85b6ceb503b154adf856f469d8acdc8b8a5",
+                "quote": "Here is a tentative timeline of the reviewing process. All deadlines are 11:59 PM AoE (Anywhere on Earth, UTC−12):",
+                "highlights": [
+                  "tentative timeline",
+                  "11:59 PM AoE"
+                ]
+              },
+              {
+                "source": "author-response-guide",
+                "snippet_sha256": "d5d1cf50a03162f7cf87dbf42244b4122e31998565e9ab8e85c779e092267e91",
+                "quote": "During the subsequent discussion period, reviewers and authors will be able to engage in one additional round of communication, to follow up on any remaining questions or concerns.",
+                "highlights": [
+                  "subsequent discussion period"
+                ]
+              }
+            ],
+            "note": "审稿人指南暂列 4 月 13 日结束作者可参与的讨论，截止按 23:59 AoE。尚未找到单列的首次 rebuttal 截止，按讨论结束记，不使用后续审稿人与领域主席的内部讨论日期。",
+            "candidate": {
+              "value": "2027-04-13T23:59:00-12:00",
+              "status": "supported",
+              "evidence": [
+                {
+                  "source": "reviewer-instructions",
+                  "snippet_sha256": "493fc8c5988df1cb2610938ffc8ab85b6ceb503b154adf856f469d8acdc8b8a5",
+                  "quote": "Reviewer-Author discussion period : April 7 - April 13, 2027",
+                  "highlights": [
+                    "April 13, 2027"
+                  ]
+                },
+                {
+                  "source": "reviewer-instructions",
+                  "snippet_sha256": "493fc8c5988df1cb2610938ffc8ab85b6ceb503b154adf856f469d8acdc8b8a5",
+                  "quote": "Here is a tentative timeline of the reviewing process. All deadlines are 11:59 PM AoE (Anywhere on Earth, UTC−12):",
+                  "highlights": [
+                    "tentative timeline",
+                    "11:59 PM AoE"
+                  ]
+                },
+                {
+                  "source": "author-response-guide",
+                  "snippet_sha256": "d5d1cf50a03162f7cf87dbf42244b4122e31998565e9ab8e85c779e092267e91",
+                  "quote": "During the subsequent discussion period, reviewers and authors will be able to engage in one additional round of communication, to follow up on any remaining questions or concerns.",
+                  "highlights": [
+                    "subsequent discussion period"
+                  ]
+                }
+              ],
+              "note": "审稿人指南暂列 4 月 13 日结束作者可参与的讨论，截止按 23:59 AoE。尚未找到单列的首次 rebuttal 截止，按讨论结束记，不使用后续审稿人与领域主席的内部讨论日期。",
+              "display": {
+                "date_label": "暂定 2027 年 4 月 13 日 23:59 AoE",
+                "detail_label": "作者讨论结束 · 北京时间 4 月 14 日 19:59"
+              }
+            }
+          }
+        },
+        "after_sha256": "3ee70c8009fca694b6eb8a49f196f8f1bf1c76268e1f8198d73bcc4fe6015905",
+        "guard_sha256": "e2fb4e9250924b12ca971a5d0de995798c06e928eb19600b2dbfce261357405a",
+        "sha256": "3f90b53da50908c2d83caa5f2c5494b74fddedd97e829e1032f4940770166e6d"
+      }
+    },
+    {
+      "target": "current/icml.decision",
+      "action": "accept",
+      "reviewed_at": "2026-11-30T04:00:40Z",
+      "reason": "本轮在本地对话中批准。进入常规评审的主会论文将于 5 月 3 日收到最终通知。主会 CFP 与日期表一致，均未注明通知时刻。",
+      "previous_value": null,
+      "proposal": {
+        "value": "2027-05-03",
+        "status": "date_only",
+        "evidence": [
+          {
+            "source": "call-for-papers",
+            "snippet_sha256": "fab5d2417ccdc5383dcfd9d7426bcf22cf775c379edf445a12fed474b631d06c",
+            "quote": "All other papers go through the usual review process, and final decisions will be announced on May 3, 2027.",
+            "highlights": [
+              "May 3, 2027"
+            ]
+          },
+          {
+            "source": "dates",
+            "snippet_sha256": "3689839ef40ba14b1b160c55210e45422ca7bfa87cf23782dd1eeebdc9852d04",
+            "quote": "Author Notification (Final Decisions) | May 03 '27",
+            "highlights": [
+              "May 03 '27"
+            ]
+          }
+        ],
+        "note": "进入常规评审的主会论文将于 5 月 3 日收到最终通知。主会 CFP 与日期表一致，均未注明通知时刻。"
+      },
+      "proposal_sha256": "85cd17e1633ed22facb89f02ca780e10f517fd407682e7bb8283abbed0477e36",
+      "undo": {
+        "before": {
+          "record": {
+            "id": "icml.decision",
+            "title": "最终结果公布",
+            "compact_title": "ICML 终审",
+            "at": null,
+            "date_label": "官方尚未公布",
+            "detail_label": "公布后替换历史预测",
+            "symbol": "checkmark.seal.fill",
+            "historical_key": "final_decision",
+            "target_year": 2027
+          },
+          "claim": {
+            "value": null,
+            "status": "newly_announced",
+            "evidence": [
+              {
+                "source": "call-for-papers",
+                "snippet_sha256": "fab5d2417ccdc5383dcfd9d7426bcf22cf775c379edf445a12fed474b631d06c",
+                "quote": "All other papers go through the usual review process, and final decisions will be announced on May 3, 2027.",
+                "highlights": [
+                  "May 3, 2027"
+                ]
+              },
+              {
+                "source": "dates",
+                "snippet_sha256": "3689839ef40ba14b1b160c55210e45422ca7bfa87cf23782dd1eeebdc9852d04",
+                "quote": "Author Notification (Final Decisions) | May 03 '27",
+                "highlights": [
+                  "May 03 '27"
+                ]
+              }
+            ],
+            "note": "进入常规评审的主会论文将于 5 月 3 日收到最终通知。主会 CFP 与日期表一致，均未注明通知时刻。",
+            "candidate": {
+              "value": "2027-05-03",
+              "status": "date_only",
+              "evidence": [
+                {
+                  "source": "call-for-papers",
+                  "snippet_sha256": "fab5d2417ccdc5383dcfd9d7426bcf22cf775c379edf445a12fed474b631d06c",
+                  "quote": "All other papers go through the usual review process, and final decisions will be announced on May 3, 2027.",
+                  "highlights": [
+                    "May 3, 2027"
+                  ]
+                },
+                {
+                  "source": "dates",
+                  "snippet_sha256": "3689839ef40ba14b1b160c55210e45422ca7bfa87cf23782dd1eeebdc9852d04",
+                  "quote": "Author Notification (Final Decisions) | May 03 '27",
+                  "highlights": [
+                    "May 03 '27"
+                  ]
+                }
+              ],
+              "note": "进入常规评审的主会论文将于 5 月 3 日收到最终通知。主会 CFP 与日期表一致，均未注明通知时刻。"
+            }
+          }
+        },
+        "after_sha256": "8ac92363df125949b6558f77c84e2ef3630b2ff08e307bed9cfed00c8c7582a3",
+        "guard_sha256": "d839a84beca7482959ac3b7df43b366c545944bdc1692199204041f78955fa34",
+        "sha256": "4fd3ecc77043e36ab4af172bf6c61e68d8ea0bcfd4f36002a0e7c73b673654d9"
+      }
+    },
+    {
+      "target": "current/icml.phase1",
+      "action": "accept",
+      "reviewed_at": "2026-11-30T04:00:40Z",
+      "reason": "本轮在本地对话中批准。主会采用两阶段评审。只有第一阶段被拒的作者会在 2 月 23 日或之前收到理由；不是所有作者收到正式评审的日期。官网未给出通知时刻。",
+      "previous_value": null,
+      "proposal": {
+        "value": "2027-02-23",
+        "status": "date_only",
+        "evidence": [
+          {
+            "source": "call-for-papers",
+            "snippet_sha256": "fab5d2417ccdc5383dcfd9d7426bcf22cf775c379edf445a12fed474b631d06c",
+            "quote": "Authors of papers that receive a first-stage rejection will be notified by February 23, 2027 with a short justification.",
+            "highlights": [
+              "February 23, 2027"
+            ]
+          },
+          {
+            "source": "dates",
+            "snippet_sha256": "3689839ef40ba14b1b160c55210e45422ca7bfa87cf23782dd1eeebdc9852d04",
+            "quote": "First-Stage Rejection Notification | Feb 23 '27",
+            "highlights": [
+              "Feb 23 '27"
+            ]
+          }
+        ],
+        "note": "主会采用两阶段评审。只有第一阶段被拒的作者会在 2 月 23 日或之前收到理由；不是所有作者收到正式评审的日期。官网未给出通知时刻。"
+      },
+      "proposal_sha256": "eb86b9b74871384e5f1b1c46c792d38ef66ab6d4cf75f6500971b958b5a14bb1",
+      "undo": {
+        "before": {
+          "record": {
+            "id": "icml.phase1",
+            "at": null,
+            "title": "第一阶段拒稿通知",
+            "compact_title": "ICML 初筛",
+            "symbol": "doc.text.magnifyingglass"
+          },
+          "claim": {
+            "value": null,
+            "new_event": {
+              "title": "第一阶段拒稿通知",
+              "compact_title": "ICML 初筛",
+              "symbol": "doc.text.magnifyingglass"
+            },
+            "status": "newly_announced",
+            "evidence": [
+              {
+                "source": "call-for-papers",
+                "snippet_sha256": "fab5d2417ccdc5383dcfd9d7426bcf22cf775c379edf445a12fed474b631d06c",
+                "quote": "Authors of papers that receive a first-stage rejection will be notified by February 23, 2027 with a short justification.",
+                "highlights": [
+                  "February 23, 2027"
+                ]
+              },
+              {
+                "source": "dates",
+                "snippet_sha256": "3689839ef40ba14b1b160c55210e45422ca7bfa87cf23782dd1eeebdc9852d04",
+                "quote": "First-Stage Rejection Notification | Feb 23 '27",
+                "highlights": [
+                  "Feb 23 '27"
+                ]
+              }
+            ],
+            "note": "主会采用两阶段评审。只有第一阶段被拒的作者会在 2 月 23 日或之前收到理由；不是所有作者收到正式评审的日期。官网未给出通知时刻。",
+            "candidate": {
+              "value": "2027-02-23",
+              "status": "date_only",
+              "evidence": [
+                {
+                  "source": "call-for-papers",
+                  "snippet_sha256": "fab5d2417ccdc5383dcfd9d7426bcf22cf775c379edf445a12fed474b631d06c",
+                  "quote": "Authors of papers that receive a first-stage rejection will be notified by February 23, 2027 with a short justification.",
+                  "highlights": [
+                    "February 23, 2027"
+                  ]
+                },
+                {
+                  "source": "dates",
+                  "snippet_sha256": "3689839ef40ba14b1b160c55210e45422ca7bfa87cf23782dd1eeebdc9852d04",
+                  "quote": "First-Stage Rejection Notification | Feb 23 '27",
+                  "highlights": [
+                    "Feb 23 '27"
+                  ]
+                }
+              ],
+              "note": "主会采用两阶段评审。只有第一阶段被拒的作者会在 2 月 23 日或之前收到理由；不是所有作者收到正式评审的日期。官网未给出通知时刻。"
+            }
+          }
+        },
+        "after_sha256": "34822f641fc9f047c900df7794ac0d719c3c29f41e0334e51b3e6a15297bf738",
+        "guard_sha256": "d839a84beca7482959ac3b7df43b366c545944bdc1692199204041f78955fa34",
+        "sha256": "4dc2b2e43c1de158631300c3f6e4ce8888dc2f10e35aec13f94065e861cfd1be"
+      }
+    },
+    {
+      "target": "current/icml.discussion",
+      "action": "accept",
+      "reviewed_at": "2026-11-30T04:00:40Z",
+      "reason": "本轮在本地对话中批准。审稿人指南暂列作者与审稿人的讨论从 4 月 7 日开始，未注明开始时刻。作者指南将首次回复与后续讨论区分，不能据此确定评审首次向作者公开的时间。",
+      "previous_value": null,
+      "proposal": {
+        "value": "2027-04-07",
+        "status": "date_only",
+        "evidence": [
+          {
+            "source": "reviewer-instructions",
+            "snippet_sha256": "493fc8c5988df1cb2610938ffc8ab85b6ceb503b154adf856f469d8acdc8b8a5",
+            "quote": "Reviewer-Author discussion period : April 7 - April 13, 2027",
+            "highlights": [
+              "April 7"
+            ]
+          },
+          {
+            "source": "reviewer-instructions",
+            "snippet_sha256": "493fc8c5988df1cb2610938ffc8ab85b6ceb503b154adf856f469d8acdc8b8a5",
+            "quote": "Here is a tentative timeline of the reviewing process. All deadlines are 11:59 PM AoE (Anywhere on Earth, UTC−12):",
+            "highlights": [
+              "tentative timeline",
+              "11:59 PM AoE"
+            ]
+          },
+          {
+            "source": "author-response-guide",
+            "snippet_sha256": "d5d1cf50a03162f7cf87dbf42244b4122e31998565e9ab8e85c779e092267e91",
+            "quote": "During the subsequent discussion period, reviewers and authors will be able to engage in one additional round of communication, to follow up on any remaining questions or concerns.",
+            "highlights": [
+              "subsequent discussion period"
+            ]
+          }
+        ],
+        "note": "审稿人指南暂列作者与审稿人的讨论从 4 月 7 日开始，未注明开始时刻。作者指南将首次回复与后续讨论区分，不能据此确定评审首次向作者公开的时间。"
+      },
+      "proposal_sha256": "006002add2767696e5db9274e760d53b196ce3ddc665b05f7bf157d3e3225b5e",
+      "undo": {
+        "before": {
+          "record": {
+            "id": "icml.discussion",
+            "at": null,
+            "title": "作者与审稿人讨论开始（暂定）",
+            "compact_title": "ICML 讨论",
+            "symbol": "bubble.left.and.bubble.right"
+          },
+          "claim": {
+            "value": null,
+            "new_event": {
+              "title": "作者与审稿人讨论开始（暂定）",
+              "compact_title": "ICML 讨论",
+              "symbol": "bubble.left.and.bubble.right"
+            },
+            "status": "newly_announced",
+            "evidence": [
+              {
+                "source": "reviewer-instructions",
+                "snippet_sha256": "493fc8c5988df1cb2610938ffc8ab85b6ceb503b154adf856f469d8acdc8b8a5",
+                "quote": "Reviewer-Author discussion period : April 7 - April 13, 2027",
+                "highlights": [
+                  "April 7"
+                ]
+              },
+              {
+                "source": "reviewer-instructions",
+                "snippet_sha256": "493fc8c5988df1cb2610938ffc8ab85b6ceb503b154adf856f469d8acdc8b8a5",
+                "quote": "Here is a tentative timeline of the reviewing process. All deadlines are 11:59 PM AoE (Anywhere on Earth, UTC−12):",
+                "highlights": [
+                  "tentative timeline",
+                  "11:59 PM AoE"
+                ]
+              },
+              {
+                "source": "author-response-guide",
+                "snippet_sha256": "d5d1cf50a03162f7cf87dbf42244b4122e31998565e9ab8e85c779e092267e91",
+                "quote": "During the subsequent discussion period, reviewers and authors will be able to engage in one additional round of communication, to follow up on any remaining questions or concerns.",
+                "highlights": [
+                  "subsequent discussion period"
+                ]
+              }
+            ],
+            "note": "审稿人指南暂列作者与审稿人的讨论从 4 月 7 日开始，未注明开始时刻。作者指南将首次回复与后续讨论区分，不能据此确定评审首次向作者公开的时间。",
+            "candidate": {
+              "value": "2027-04-07",
+              "status": "date_only",
+              "evidence": [
+                {
+                  "source": "reviewer-instructions",
+                  "snippet_sha256": "493fc8c5988df1cb2610938ffc8ab85b6ceb503b154adf856f469d8acdc8b8a5",
+                  "quote": "Reviewer-Author discussion period : April 7 - April 13, 2027",
+                  "highlights": [
+                    "April 7"
+                  ]
+                },
+                {
+                  "source": "reviewer-instructions",
+                  "snippet_sha256": "493fc8c5988df1cb2610938ffc8ab85b6ceb503b154adf856f469d8acdc8b8a5",
+                  "quote": "Here is a tentative timeline of the reviewing process. All deadlines are 11:59 PM AoE (Anywhere on Earth, UTC−12):",
+                  "highlights": [
+                    "tentative timeline",
+                    "11:59 PM AoE"
+                  ]
+                },
+                {
+                  "source": "author-response-guide",
+                  "snippet_sha256": "d5d1cf50a03162f7cf87dbf42244b4122e31998565e9ab8e85c779e092267e91",
+                  "quote": "During the subsequent discussion period, reviewers and authors will be able to engage in one additional round of communication, to follow up on any remaining questions or concerns.",
+                  "highlights": [
+                    "subsequent discussion period"
+                  ]
+                }
+              ],
+              "note": "审稿人指南暂列作者与审稿人的讨论从 4 月 7 日开始，未注明开始时刻。作者指南将首次回复与后续讨论区分，不能据此确定评审首次向作者公开的时间。"
+            }
+          }
+        },
+        "after_sha256": "d46af048d8d8b79d69da2623edf825508aba9a175a85bad24a3ac8a2fa32d9b9",
+        "guard_sha256": "e2fb4e9250924b12ca971a5d0de995798c06e928eb19600b2dbfce261357405a",
+        "sha256": "12bc6221099bcd73007f18a1eeb903078400fb5871cc09e5a7f0aad30d58d42d"
       }
     }
   ]

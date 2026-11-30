@@ -5,10 +5,10 @@
   "edition": 2027,
   "name": "EMNLP 2027",
   "short_name": "EMNLP",
-  "subtitle": "Empirical Methods in NLP · Mexico/Central America (tentative)",
+  "subtitle": "Empirical Methods in NLP · Cancún, Mexico",
   "symbol": "text.quote",
   "official_url": "https://www.aclweb.org/portal/content/joint-call-workshops-proposals-2027",
-  "time_zone": "America/Mexico_City",
+  "time_zone": "America/Cancun",
   "default_event_id": "emnlp.paper",
   "events": [
     {
@@ -71,8 +71,8 @@
       "title": "会议开幕",
       "compact_title": "EMNLP 开会",
       "at": null,
-      "date_label": "暂定 2027 年 11 月上旬",
-      "detail_label": "墨西哥或中美洲 · 具体地点待公布",
+      "date_label": "2027 年 11 月上旬（具体日期待公布）",
+      "detail_label": "墨西哥 · 坎昆",
       "symbol": "building.columns.fill",
       "historical_key": "conference_start",
       "target_year": 2027

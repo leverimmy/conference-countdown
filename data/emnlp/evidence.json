@@ -228,6 +228,48 @@
       ],
       "links": [],
       "sha256": "73510cc71b3ae77c0e53319a6e7d6bde2fa4eaeab42c77a14b115dc945ada7e0"
+    },
+    "acl-sponsorship": {
+      "extractor": "date-context-v1",
+      "config_sha256": "6e56790deb4ce0e987807d87d32fb0f2f81ee954b45d7b99d4eedadca71a78ad",
+      "url": "https://2027.aclweb.org/assets/docs/Sponsorship_brochure_for_ACL_2027_Conferences_-_2026-11-11.pdf",
+      "final_url": "https://2027.aclweb.org/assets/docs/Sponsorship_brochure_for_ACL_2027_Conferences_-_2026-11-11.pdf",
+      "status": 200,
+      "retrieved_at": "2026-11-30T03:43:52Z",
+      "snippets": [
+        {
+          "section": "PDF",
+          "text": "Conference Schedule 2027\nEACL – Athens, Greece: March 9-14\nNAACL – San Francisco, USA: June 1- 5\nACL – Kyoto, Japan: August 17-22\nEMNLP – Cancun, Mexico: early November\nAs of Nov 11, 2026\n2027 ACL CONFERENCES",
+          "sha256": "4ee9c1666be39c3e5643c16f340fa7f2f4102dffb3b059c9d4733351c50ab6d0"
+        },
+        {
+          "section": "PDF",
+          "text": "■\nEACL: Athens, Greece (March 9-14)\nNAACL: San Francisco, USA (June 1-5)\nACL: Kyoto, Japan (August 17-22)\nEMNLP: Cancun, Mexico (early November)",
+          "sha256": "c5bb4a36902c1aeb11683e8c6a33da5578e7d80eb885bd494b0268e41eb2c4d7"
+        },
+        {
+          "section": "PDF",
+          "text": "EACL 2027 will be held in Athens,\nGreece from March 9 - 14, 2027.\nDetails at https://2027.eacl.org",
+          "sha256": "4d4e340edd5f0d865bcc5225ca62d7900fddcd0c11e911d08a64f8a513711b40"
+        },
+        {
+          "section": "PDF",
+          "text": "NAACL will be held in San Francisco\nfrom June 1- 5, 2027. Details at\nhttps://2027.naacl.org/.",
+          "sha256": "2a5704b1e354e853d1cb0cfc1d97194028a15435549977bbe0d24e1e74e75303"
+        },
+        {
+          "section": "PDF",
+          "text": "ACL will be held in Kyoto, Japan from\nAugust 17-22, 2027. Details at\nhttps://2027.aclweb.org/.",
+          "sha256": "51d46b1acddaf0fab23fe5f21ff3efcd4d297a93facf1a548944ffad28f79bcb"
+        },
+        {
+          "section": "PDF",
+          "text": "EMNLP will be held in Cancun, Mexico in early\nNovember 2027. Exact dates to be announced.\nSPONSORSHIP BENEFITS",
+          "sha256": "f9625dffa5cc16c0b9d4fd87c157519ced001ae15b4b029a49d57cc9b4ed86c0"
+        }
+      ],
+      "links": [],
+      "sha256": "ec9c99a79ffeab7936928c7f4776aec8c507d479b0cc30cc3f3f970cae447685"
     }
   },
   "claims": {
@@ -236,6 +278,15 @@
       "status": "predicted",
       "evidence": [
         {
+          "source": "acl-sponsorship",
+          "snippet_sha256": "f9625dffa5cc16c0b9d4fd87c157519ced001ae15b4b029a49d57cc9b4ed86c0",
+          "quote": "EMNLP will be held in Cancun, Mexico in early\nNovember 2027. Exact dates to be announced.",
+          "highlights": [
+            "Cancun, Mexico",
+            "early\nNovember 2027"
+          ]
+        },
+        {
           "source": "acl-announcement",
           "snippet_sha256": "2467edb21ecf5853f1672dd00d242164d38ce02d8babc811860783cdcaa9ef23",
           "quote": "EMNLP 2027 (The 2027 Conference on Empirical Methods in Natural Language Processing), which will be held as a hybrid conference, tentatively scheduled for early November 2027 and physically held in Mexico or Central America.",
@@ -244,13 +295,22 @@
           ]
         }
       ],
-      "note": "2026-10-02 核对：ACL 联合 Workshop 征集公告仅暂定 EMNLP 2027 在 11 月上旬举行，具体会期为 TBA；未找到主会投稿、作者回复、Commitment 或录用通知的确切日期。不将 Workshop 征集日期作为主会日期。"
+      "note": "ACL 赞助手册第 6 页确认坎昆及 11 月上旬，尚未找到当届主会 CFP 明确这一日期。Workshop 征集及其他会议的 ARR 周期不作为依据。"
     },
     "current/emnlp.review": {
       "value": null,
       "status": "predicted",
       "evidence": [
         {
+          "source": "acl-sponsorship",
+          "snippet_sha256": "f9625dffa5cc16c0b9d4fd87c157519ced001ae15b4b029a49d57cc9b4ed86c0",
+          "quote": "EMNLP will be held in Cancun, Mexico in early\nNovember 2027. Exact dates to be announced.",
+          "highlights": [
+            "Cancun, Mexico",
+            "early\nNovember 2027"
+          ]
+        },
+        {
           "source": "acl-announcement",
           "snippet_sha256": "2467edb21ecf5853f1672dd00d242164d38ce02d8babc811860783cdcaa9ef23",
           "quote": "EMNLP 2027 (The 2027 Conference on Empirical Methods in Natural Language Processing), which will be held as a hybrid conference, tentatively scheduled for early November 2027 and physically held in Mexico or Central America.",
@@ -259,13 +319,22 @@
           ]
         }
       ],
-      "note": "2026-10-02 核对：ACL 联合 Workshop 征集公告仅暂定 EMNLP 2027 在 11 月上旬举行，具体会期为 TBA；未找到主会投稿、作者回复、Commitment 或录用通知的确切日期。不将 Workshop 征集日期作为主会日期。"
+      "note": "ACL 赞助手册第 6 页确认坎昆及 11 月上旬，尚未找到当届主会 CFP 明确这一日期。Workshop 征集及其他会议的 ARR 周期不作为依据。"
     },
     "current/emnlp.rebuttal": {
       "value": null,
       "status": "predicted",
       "evidence": [
         {
+          "source": "acl-sponsorship",
+          "snippet_sha256": "f9625dffa5cc16c0b9d4fd87c157519ced001ae15b4b029a49d57cc9b4ed86c0",
+          "quote": "EMNLP will be held in Cancun, Mexico in early\nNovember 2027. Exact dates to be announced.",
+          "highlights": [
+            "Cancun, Mexico",
+            "early\nNovember 2027"
+          ]
+        },
+        {
           "source": "acl-announcement",
           "snippet_sha256": "2467edb21ecf5853f1672dd00d242164d38ce02d8babc811860783cdcaa9ef23",
           "quote": "EMNLP 2027 (The 2027 Conference on Empirical Methods in Natural Language Processing), which will be held as a hybrid conference, tentatively scheduled for early November 2027 and physically held in Mexico or Central America.",
@@ -274,13 +343,22 @@
           ]
         }
       ],
-      "note": "2026-10-02 核对：ACL 联合 Workshop 征集公告仅暂定 EMNLP 2027 在 11 月上旬举行，具体会期为 TBA；未找到主会投稿、作者回复、Commitment 或录用通知的确切日期。不将 Workshop 征集日期作为主会日期。"
+      "note": "ACL 赞助手册第 6 页确认坎昆及 11 月上旬，尚未找到当届主会 CFP 明确这一日期。Workshop 征集及其他会议的 ARR 周期不作为依据。"
     },
     "current/emnlp.commitment": {
       "value": null,
       "status": "predicted",
       "evidence": [
         {
+          "source": "acl-sponsorship",
+          "snippet_sha256": "f9625dffa5cc16c0b9d4fd87c157519ced001ae15b4b029a49d57cc9b4ed86c0",
+          "quote": "EMNLP will be held in Cancun, Mexico in early\nNovember 2027. Exact dates to be announced.",
+          "highlights": [
+            "Cancun, Mexico",
+            "early\nNovember 2027"
+          ]
+        },
+        {
           "source": "acl-announcement",
           "snippet_sha256": "2467edb21ecf5853f1672dd00d242164d38ce02d8babc811860783cdcaa9ef23",
           "quote": "EMNLP 2027 (The 2027 Conference on Empirical Methods in Natural Language Processing), which will be held as a hybrid conference, tentatively scheduled for early November 2027 and physically held in Mexico or Central America.",
@@ -289,27 +367,21 @@
           ]
         }
       ],
-      "note": "2026-10-02 核对：ACL 联合 Workshop 征集公告仅暂定 EMNLP 2027 在 11 月上旬举行，具体会期为 TBA；未找到主会投稿、作者回复、Commitment 或录用通知的确切日期。不将 Workshop 征集日期作为主会日期。"
+      "note": "ACL 赞助手册第 6 页确认坎昆及 11 月上旬，尚未找到当届主会 CFP 明确这一日期。Workshop 征集及其他会议的 ARR 周期不作为依据。"
     },
     "current/emnlp.decision": {
       "value": null,
       "status": "predicted",
       "evidence": [
         {
-          "source": "acl-announcement",
-          "snippet_sha256": "2467edb21ecf5853f1672dd00d242164d38ce02d8babc811860783cdcaa9ef23",
-          "quote": "EMNLP 2027 (The 2027 Conference on Empirical Methods in Natural Language Processing), which will be held as a hybrid conference, tentatively scheduled for early November 2027 and physically held in Mexico or Central America.",
+          "source": "acl-sponsorship",
+          "snippet_sha256": "f9625dffa5cc16c0b9d4fd87c157519ced001ae15b4b029a49d57cc9b4ed86c0",
+          "quote": "EMNLP will be held in Cancun, Mexico in early\nNovember 2027. Exact dates to be announced.",
           "highlights": [
-            "early November 2027"
+            "Cancun, Mexico",
+            "early\nNovember 2027"
           ]
-        }
-      ],
-      "note": "2026-10-02 核对：ACL 联合 Workshop 征集公告仅暂定 EMNLP 2027 在 11 月上旬举行，具体会期为 TBA；未找到主会投稿、作者回复、Commitment 或录用通知的确切日期。不将 Workshop 征集日期作为主会日期。"
-    },
-    "current/emnlp.conference": {
-      "value": null,
-      "status": "predicted",
-      "evidence": [
+        },
         {
           "source": "acl-announcement",
           "snippet_sha256": "2467edb21ecf5853f1672dd00d242164d38ce02d8babc811860783cdcaa9ef23",
@@ -319,7 +391,31 @@
           ]
         }
       ],
-      "note": "2026-10-02 核对：ACL 联合 Workshop 征集公告仅暂定 EMNLP 2027 在 11 月上旬举行，具体会期为 TBA；未找到主会投稿、作者回复、Commitment 或录用通知的确切日期。不将 Workshop 征集日期作为主会日期。"
+      "note": "ACL 赞助手册第 6 页确认坎昆及 11 月上旬，尚未找到当届主会 CFP 明确这一日期。Workshop 征集及其他会议的 ARR 周期不作为依据。"
+    },
+    "current/emnlp.conference": {
+      "value": null,
+      "status": "predicted",
+      "evidence": [
+        {
+          "source": "acl-sponsorship",
+          "snippet_sha256": "f9625dffa5cc16c0b9d4fd87c157519ced001ae15b4b029a49d57cc9b4ed86c0",
+          "quote": "EMNLP will be held in Cancun, Mexico in early\nNovember 2027. Exact dates to be announced.",
+          "highlights": [
+            "Cancun, Mexico",
+            "early\nNovember 2027"
+          ]
+        },
+        {
+          "source": "acl-announcement",
+          "snippet_sha256": "2467edb21ecf5853f1672dd00d242164d38ce02d8babc811860783cdcaa9ef23",
+          "quote": "EMNLP 2027 (The 2027 Conference on Empirical Methods in Natural Language Processing), which will be held as a hybrid conference, tentatively scheduled for early November 2027 and physically held in Mexico or Central America.",
+          "highlights": [
+            "early November 2027"
+          ]
+        }
+      ],
+      "note": "ACL 2027 系列会议赞助手册第 6 页确认墨西哥坎昆、2027 年 11 月上旬，具体日期尚未公布；不将月份范围换算成开幕日。"
     },
     "history/2022/abstract_deadline": {
       "value": "2022-06-17",

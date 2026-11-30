@@ -305,7 +305,7 @@
       "url": "https://neurips.cc/Conferences/2026/Dates",
       "final_url": "https://neurips.cc/Conferences/2026/Dates",
       "status": 200,
-      "retrieved_at": "2026-11-04T01:20:08Z",
+      "retrieved_at": "2026-11-30T03:42:02Z",
       "snippets": [
         {
           "section": "NeurIPS 2026 Meeting Dates",
@@ -329,47 +329,47 @@
         },
         {
           "section": "Dates and Deadlines",
-          "text": "Reviewer + AC Discussion Period Ends | Aug 10 '26 (Anywhere on Earth)\nPaper Author Notifications | Sep 24 '26 (Anywhere on Earth)\nPaper Presentation Site Preference Form Deadline | Sep 30 '26 (Anywhere on Earth)\nPaper Location Assignment Notifications | Oct 06 '26 05:00 PM UTC\nPoster Topics Deadline | Nov 15 '26 (Anywhere on Earth)\nLast chance to move session without impacting poster groupings | Nov 15 '26 (Anywhere on Earth)\nAffinity Events\nAffinity Event Submission Deadline | Jun 28 '26 (Anywhere on Earth)",
-          "sha256": "d823d972ca9ff93320a7e25a8c5c4ce9eb0a9d909e33f17a60b918afe31e9091"
+          "text": "Reviewer + AC Discussion Period Ends | Aug 10 '26 (Anywhere on Earth)\nPaper Author Notifications | Sep 24 '26 (Anywhere on Earth)\nPaper Presentation Site Preference Form Deadline | Sep 30 '26 (Anywhere on Earth)\nPaper Location Assignment Notifications | Oct 06 '26 05:00 PM UTC\nPaper Camera Ready Deadline | Nov 06 '26 (Anywhere on Earth)\nPoster Topics Deadline | Nov 15 '26 (Anywhere on Earth)\nLast chance to move session without impacting poster groupings | Nov 15 '26 (Anywhere on Earth)\nAffinity Events",
+          "sha256": "975cce3130eb76aba32a643654e944cdc0ce026d101e042efaccb063e276e804"
         },
         {
           "section": "Dates and Deadlines",
-          "text": "Attendee\nRegistration Open | Sep 03 '26 01:00 PM UTC\nEarly Registration Deadline | Oct 30 '26 (Anywhere on Earth)\nLast Chance for Registration Refund | Nov 04 '26 (Anywhere on Earth)\nChild Care Registration Deadline (Sydney & Atlanta) | Nov 07 '26 01:00 AM UTC\nCompetitions\nCompetition Submission Deadline | May 15 '26 (Anywhere on Earth)\nCompetition Acceptance Notification | Jun 15 '26 (Anywhere on Earth)",
-          "sha256": "87da8bbee95fafc9e31f7d5d1526e5ebac0c77839e505f6c5375df8480a17258"
+          "text": "Affinity Event Submission Deadline | Jun 28 '26 (Anywhere on Earth)\nAttendee\nRegistration Open | Sep 03 '26 01:00 PM UTC\nEarly Registration Deadline | Oct 30 '26 (Anywhere on Earth)\nLast Chance for Registration Refund | Nov 04 '26 (Anywhere on Earth)\nChild Care Registration Deadline (Sydney & Atlanta) | Nov 07 '26 01:00 AM UTC\nCompetitions\nCompetition Submission Deadline | May 15 '26 (Anywhere on Earth)",
+          "sha256": "d22e7f1f512bc4ee4285798cebd975ee777a3f805961dc03ea9db0ace552851b"
         },
         {
           "section": "Dates and Deadlines",
-          "text": "Datasets and Benchmarks\nPoster Topics Deadline | Nov 15 '26 (Anywhere on Earth)\nLast chance to move session without impacting poster groupings | Nov 15 '26 (Anywhere on Earth)\nEvaluations and Datasets\nPaper Abstract Submission Deadline | May 04 '26 (Anywhere on Earth)\nFull Paper Submission Deadline | May 06 '26 (Anywhere on Earth)\nReviews Released to Authors | Jul 22 '26 (Anywhere on Earth)\nAuthor + Reviewer + AC Discussion Period Starts | Jul 27 '26 (Anywhere on Earth)",
-          "sha256": "b996c749fe23bf30ad639b42eada3a5bb4ba15874756a6da22116e625cc0468c"
+          "text": "Competition Acceptance Notification | Jun 15 '26 (Anywhere on Earth)\nDatasets and Benchmarks\nPaper Camera Ready Deadline | Nov 06 '26 (Anywhere on Earth)\nPoster Topics Deadline | Nov 15 '26 (Anywhere on Earth)\nLast chance to move session without impacting poster groupings | Nov 15 '26 (Anywhere on Earth)\nEvaluations and Datasets\nPaper Abstract Submission Deadline | May 04 '26 (Anywhere on Earth)\nFull Paper Submission Deadline | May 06 '26 (Anywhere on Earth)",
+          "sha256": "2a50a0ae8dcce259334e84a4671442a34993949988006d2948ba3732d7bf7b83"
         },
         {
           "section": "Dates and Deadlines",
-          "text": "Author + Reviewer + AC Discussion Period Ends | Aug 03 '26 (Anywhere on Earth)\nReviewer + AC Discussion Period Starts | Aug 03 '26 (Anywhere on Earth)\nReviewer + AC Discussion Period Ends | Aug 10 '26 (Anywhere on Earth)\nPaper Author Notifications | Sep 24 '26 (Anywhere on Earth)\nSocials\nSocial Application Deadline | Sep 05 '26 (Anywhere on Earth)\nSocial Acceptance Notification | Oct 10 '26 (Anywhere on Earth)\nSponsor/Expo",
-          "sha256": "59b8ef8e24d2f3c8931aafba90d40f74742571fa4fc1e691b3dd4c15c00d8b47"
+          "text": "Reviews Released to Authors | Jul 22 '26 (Anywhere on Earth)\nAuthor + Reviewer + AC Discussion Period Starts | Jul 27 '26 (Anywhere on Earth)\nAuthor + Reviewer + AC Discussion Period Ends | Aug 03 '26 (Anywhere on Earth)\nReviewer + AC Discussion Period Starts | Aug 03 '26 (Anywhere on Earth)\nReviewer + AC Discussion Period Ends | Aug 10 '26 (Anywhere on Earth)\nPaper Author Notifications | Sep 24 '26 (Anywhere on Earth)\nSocials\nSocial Application Deadline | Sep 05 '26 (Anywhere on Earth)",
+          "sha256": "d412481f4b37f53915e6aa86e64d3eca56f7d75e89a6caea6010ff968d2e3e69"
         },
         {
           "section": "Dates and Deadlines",
-          "text": "Expo Calls Open | Aug 10 '26 01:00 PM UTC\nCareer Site Opens | Sep 01 '26 (Anywhere on Earth)\nCall for Educational Resources Deadline | Sep 04 '26 (Anywhere on Earth)\nExpo Calls Deadline | Oct 09 '26 05:59 PM AEDT\nExpo Calls Notification | Oct 14 '26 (Anywhere on Earth)\nSponsor Insurance Certificate Deadline | Nov 01 '26 (Anywhere on Earth)\nSponsorApplicationClose | Nov 03 '26 (Anywhere on Earth)\nSponsor Payment Deadline | Nov 07 '26 (Anywhere on Earth)",
-          "sha256": "e9c75072b78568e89476c4a0a16c563b443c58274fb02d4b940a248edb98852b"
+          "text": "Social Acceptance Notification | Oct 10 '26 (Anywhere on Earth)\nSponsor/Expo\nExpo Calls Open | Aug 10 '26 01:00 PM UTC\nCareer Site Opens | Sep 01 '26 (Anywhere on Earth)\nCall for Educational Resources Deadline | Sep 04 '26 (Anywhere on Earth)\nExpo Calls Deadline | Oct 09 '26 05:59 PM AEDT\nExpo Calls Notification | Oct 14 '26 (Anywhere on Earth)\nSponsor Insurance Certificate Deadline | Nov 01 '26 (Anywhere on Earth)",
+          "sha256": "92227f676e5e0c8f1410307e41569d28271152901d130d2fd054494c658698b0"
         },
         {
           "section": "Dates and Deadlines",
-          "text": "Career Site Accepting Applications Until | Dec 08 '26 (Anywhere on Earth)\nCareer Site Closes | Jan 12 '27 (Anywhere on Earth)\nTutorials\nTutorial Submission Deadline | Jul 04 '26 (Anywhere on Earth)\nTutorial Decision Notification | Aug 07 '26 (Anywhere on Earth)\nWorkshops\nWorkshop Application Open | Apr 20 '26 (Anywhere on Earth)\nWorkshop Application Deadline | Jun 06 '26 (Anywhere on Earth)",
-          "sha256": "4bb4feafc5c311d2eb8e4f22ae68874a9f6284179554a03e99323408dc943623"
+          "text": "Sponsor Payment Deadline | Nov 07 '26 (Anywhere on Earth)\nSponsorApplicationClose | Nov 16 '26 (Anywhere on Earth)\nCareer Site Accepting Applications Until | Dec 08 '26 (Anywhere on Earth)\nCareer Site Closes | Jan 12 '27 (Anywhere on Earth)\nTutorials\nTutorial Submission Deadline | Jul 04 '26 (Anywhere on Earth)\nTutorial Decision Notification | Aug 07 '26 (Anywhere on Earth)\nWorkshops",
+          "sha256": "3bc219bef5c15476dfdb9a38c7b452075d6679ca62a5a31dadd297bdc916a424"
         },
         {
           "section": "Dates and Deadlines",
-          "text": "Workshop Acceptance Notifications | Jul 11 '26 (Anywhere on Earth)\nSuggested Submission Date for Workshop Contributions | Aug 29 '26 (Anywhere on Earth)\nWorkshop Mandatory Accept/Reject Notification Date | Sep 29 '26 (Anywhere on Earth)\nEducation Resources\nCall for Educational Resources Deadline | Sep 04 '26 (Anywhere on Earth)\nCall for Educational Resources Notification | Sep 28 '26 (Anywhere on Earth)\nPosition Papers\nPaper Abstract Submission Deadline | May 04 '26 (Anywhere on Earth)",
-          "sha256": "2264472600c3e695630fc5e715aa6aa405d2760bc4b49578d1274dedd632041d"
+          "text": "Workshop Application Open | Apr 20 '26 (Anywhere on Earth)\nWorkshop Application Deadline | Jun 06 '26 (Anywhere on Earth)\nWorkshop Acceptance Notifications | Jul 11 '26 (Anywhere on Earth)\nSuggested Submission Date for Workshop Contributions | Aug 29 '26 (Anywhere on Earth)\nWorkshop Mandatory Accept/Reject Notification Date | Sep 29 '26 (Anywhere on Earth)\nEducation Resources\nCall for Educational Resources Deadline | Sep 04 '26 (Anywhere on Earth)\nCall for Educational Resources Notification | Sep 28 '26 (Anywhere on Earth)",
+          "sha256": "aa2c5e3778c116fc58ffea11f149028a90e9ce438d7459d6136ec82062d15742"
         },
         {
           "section": "Dates and Deadlines",
-          "text": "Full Paper Submission Deadline | May 06 '26 (Anywhere on Earth)\nAuthor + Reviewer + AC Discussion Period Starts | Jul 27 '26 (Anywhere on Earth)\nPaper Author Notifications | Sep 24 '26 (Anywhere on Earth)\nPoster Topics Deadline | Nov 15 '26 (Anywhere on Earth)\nLast chance to move session without impacting poster groupings | Nov 15 '26 (Anywhere on Earth)\nSuccessful Page Load",
-          "sha256": "7af868b2992ee63c5da7a497a1ad74c366e040e45d97c2b14519acb920f005c5"
+          "text": "Position Papers\nPaper Abstract Submission Deadline | May 04 '26 (Anywhere on Earth)\nFull Paper Submission Deadline | May 06 '26 (Anywhere on Earth)\nAuthor + Reviewer + AC Discussion Period Starts | Jul 27 '26 (Anywhere on Earth)\nPaper Author Notifications | Sep 24 '26 (Anywhere on Earth)\nPoster Topics Deadline | Nov 15 '26 (Anywhere on Earth)\nLast chance to move session without impacting poster groupings | Nov 15 '26 (Anywhere on Earth)\nSuccessful Page Load",
+          "sha256": "7b34bfde93adde46f25965dc4d7452fa9c37d56f94bce4643df8dd6cd9ab93ba"
         }
       ],
       "links": [],
-      "sha256": "e7ce8363cee120759aa57c112ff629b9eb598d8b9c55bd0f3e39dac755802364"
+      "sha256": "118a9097687af944ec58b4dd921a237df445d4380121d1d1c6f3342dc3bad807"
     },
     "openreview": {
       "extractor": "date-context-v1",
@@ -824,7 +824,7 @@
       "evidence": [
         {
           "source": "history-2026",
-          "snippet_sha256": "d823d972ca9ff93320a7e25a8c5c4ce9eb0a9d909e33f17a60b918afe31e9091",
+          "snippet_sha256": "975cce3130eb76aba32a643654e944cdc0ce026d101e042efaccb063e276e804",
           "quote": "Paper Author Notifications | Sep 24 '26 (Anywhere on Earth)",
           "highlights": [
             "Sep 24 '26"
