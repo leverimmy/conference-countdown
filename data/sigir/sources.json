@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "sigir",
+  "sources": [
+    {
+      "id": "conference-site",
+      "url": "https://sigir2027.org/",
+      "kind": "html",
+      "edition": 2027,
+      "discover_links": true
+    },
+    {
+      "id": "important-dates",
+      "url": "https://sigir2027.org/pages/submit-tracks.html",
+      "kind": "html",
+      "edition": 2027,
+      "start_text": "Important Dates",
+      "end_text": "Short Papers Track"
+    },
+    {
+      "id": "full-papers",
+      "url": "https://sigir2027.org/pages/submit-full.html",
+      "kind": "html",
+      "edition": 2027,
+      "discover_links": false
+    },
+    {
+      "id": "openreview",
+      "url": "https://api2.openreview.net/groups?id=ACM.org/SIGIR/2027/Conference",
+      "kind": "json",
+      "edition": 2027
+    },
+    {
+      "id": "openreview-abstract",
+      "url": "https://api2.openreview.net/invitations?id=ACM.org/SIGIR/2027/Conference/-/Submission",
+      "kind": "json",
+      "edition": 2027
+    },
+    {
+      "id": "openreview-full",
+      "url": "https://api2.openreview.net/invitations?id=ACM.org/SIGIR/2027/Conference/-/Full_Submission",
+      "kind": "json",
+      "edition": 2027,
+      "allow_missing": true
+    },
+    {
+      "id": "history-2022",
+      "url": "https://sigir.org/sigir2022/call-for-papers/",
+      "kind": "html",
+      "edition": 2022
+    },
+    {
+      "id": "history-2023",
+      "url": "https://sigir.org/sigir2023/submit/call-for-full-papers/",
+      "kind": "html",
+      "edition": 2023
+    },
+    {
+      "id": "history-2024",
+      "url": "https://sigir-2024.github.io/call_for_papers.html",
+      "kind": "html",
+      "edition": 2024,
+      "section_pattern": "^(Call for Full Papers|Important Dates for Full Papers)$"
+    },
+    {
+      "id": "history-2025",
+      "url": "https://sigir2025.dei.unipd.it/call-full-papers.html",
+      "kind": "html",
+      "edition": 2025,
+      "section_pattern": "^(In Brief|Important Dates for Full Papers)$"
+    },
+    {
+      "id": "history-2026",
+      "url": "https://sigir2026.org/en-AU/pages/submissions/full-papers-track",
+      "kind": "html",
+      "edition": 2026,
+      "next_page_slug": "/submissions/full-papers-track",
+      "section_pattern": "^(Full Papers Track|Important Dates \\(AoE\\))$"
+    }
+  ]
+}

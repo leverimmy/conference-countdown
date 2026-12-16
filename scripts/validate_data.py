@@ -226,6 +226,10 @@ def validate_sources(sources: dict, sources_path: Path) -> set[str]:
         require(isinstance(reference.get("edition"), int), f"{location}: missing edition")
         for flag in ("discover_links", "allow_empty", "allow_missing", "candidate"):
             require(isinstance(reference.get(flag, False), bool), f"{location}: {flag} must be boolean")
+        if "next_page_slug" in reference:
+            slug = reference["next_page_slug"]
+            require(reference["kind"] == "html" and isinstance(slug, str) and slug.startswith("/"),
+                    f"{location}: next_page_slug needs an HTML source and a page path")
         if "section_pattern" in reference:
             require(isinstance(reference["section_pattern"], str), f"{location}: invalid section_pattern")
             try:

@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "last_verified": "2026-12-16",
+  "id": "sigir",
+  "edition": 2027,
+  "name": "SIGIR 2027",
+  "short_name": "SIGIR",
+  "subtitle": "ACM SIGIR · San Jose, California",
+  "symbol": "magnifyingglass",
+  "official_url": "https://sigir2027.org/",
+  "time_zone": "America/Los_Angeles",
+  "default_event_id": "sigir.paper",
+  "events": [
+    {
+      "id": "sigir.abstract",
+      "title": "摘要提交截止",
+      "compact_title": "SIGIR 摘要",
+      "at": "2027-01-14T23:59:00-12:00",
+      "date_label": "2027 年 1 月 14 日 23:59 AoE",
+      "detail_label": "北京时间 1 月 15 日 19:59",
+      "symbol": "doc.text"
+    },
+    {
+      "id": "sigir.paper",
+      "title": "全文提交截止",
+      "compact_title": "SIGIR 全文",
+      "at": "2027-01-21T23:59:00-12:00",
+      "date_label": "2027 年 1 月 21 日 23:59 AoE",
+      "detail_label": "北京时间 1 月 22 日 19:59",
+      "symbol": "paperplane.fill"
+    },
+    {
+      "id": "sigir.review",
+      "title": "评审意见公布",
+      "compact_title": "SIGIR 评审",
+      "at": null,
+      "date_label": "官方尚未公布",
+      "detail_label": "主会尚未单列评审意见公开日期",
+      "symbol": "doc.text.fill",
+      "historical_key": "review_release",
+      "target_year": 2027
+    },
+    {
+      "id": "sigir.rebuttal",
+      "title": "作者回复截止",
+      "compact_title": "SIGIR 回复",
+      "at": null,
+      "date_label": "官方尚未公布",
+      "detail_label": "主会尚未公布独立的作者回复窗口",
+      "symbol": "bubble.left.and.bubble.right.fill",
+      "historical_key": "rebuttal_deadline",
+      "target_year": 2027
+    },
+    {
+      "id": "sigir.decision",
+      "title": "最终结果公布",
+      "compact_title": "SIGIR 终审",
+      "at": "2027-04-05T23:59:59-12:00",
+      "date_label": "2027 年 4 月 5 日 23:59:59 AoE",
+      "detail_label": "北京时间 2027 年 4 月 6 日 19:59:59",
+      "symbol": "checkmark.seal.fill"
+    },
+    {
+      "id": "sigir.conference",
+      "title": "会议开幕",
+      "compact_title": "SIGIR 开会",
+      "at": "2027-07-19T23:59:59-12:00",
+      "date_label": "2027 年 7 月 19 日 23:59:59 AoE",
+      "detail_label": "北京时间 2027 年 7 月 20 日 19:59:59",
+      "symbol": "building.columns.fill"
+    }
+  ]
+}

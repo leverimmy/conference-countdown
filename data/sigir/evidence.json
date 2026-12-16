@@ -1,0 +1,1156 @@
+{
+  "schema_version": 1,
+  "id": "sigir",
+  "sources": {
+    "conference-site": {
+      "extractor": "date-context-v1",
+      "config_sha256": "54931e52559406a8bc9b27fa01785b9e3f2d64d50a8a16a3fa032fb6979bca84",
+      "url": "https://sigir2027.org/",
+      "final_url": "https://sigir2027.org/",
+      "status": 200,
+      "retrieved_at": "2026-12-16T10:54:23Z",
+      "snippets": [
+        {
+          "section": "SIGIR 2027 50th International ACM SIGIR Conference on Research and Development in Information Retrieval",
+          "text": "SIGIR 2027 50th International ACM SIGIR Conference on Research and Development in Information Retrieval\nJuly 19-24, 2027 Signia by Hilton San Jose San Jose, California, USA\nSIGIR convenes the world's leading researchers and practitioners in information retrieval for a milestone edition in Silicon Valley, bringing together search, ranking, recommendation, and retrieval-augmented AI at the center of the field's next chapter.",
+          "sha256": "dbfbb7ad7e678ad15ded95a15af87e45fe0b6fa93d12d7a4f63e77ba721ed536"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://sigir2027.org/pages/submit-tracks.html",
+          "title": "Submit Submission tracks and calls for papers, tutorials, workshops, and more"
+        }
+      ],
+      "sha256": "bf60b69e115a82308905b39594e6e1d51713bf568bcc7c3d63eb601e40906099"
+    },
+    "important-dates": {
+      "extractor": "date-context-v1",
+      "config_sha256": "bd7727aea6ead692e00763828f06ae68f7a78c92288c81799af1e3a0abe65ff1",
+      "url": "https://sigir2027.org/pages/submit-tracks.html",
+      "final_url": "https://sigir2027.org/pages/submit-tracks.html",
+      "status": 200,
+      "retrieved_at": "2026-12-16T10:54:55Z",
+      "snippets": [
+        {
+          "section": "Important Dates",
+          "text": "Important Dates\nTime zone: Anywhere on Earth (AoE). All deadlines are 11:59 pm AoE unless otherwise stated in the track call.\nFull Papers Track\nFull paper abstract submission\n14 January 2027\nFull paper submission\n21 January 2027\nFull paper notification",
+          "sha256": "eefa14d58d6be9eb06ca9ba5f710158c13e6882e3e852adb633b9eb8fbdcaea6"
+        },
+        {
+          "section": "Full Papers Track",
+          "text": "5 April 2027\nCamera-ready submission\n30 April 2027\nAuthor registration\n30 April 2027\nFull paper submission is not possible without a previously submitted abstract.",
+          "sha256": "6835c24214057c0d5477563800f868ebbbfc83d01a204706ed199c1cd788804f"
+        }
+      ],
+      "links": [],
+      "sha256": "70ed6d681d237b69ec12104ea3d1a2cb421d592c5ffeb172e57c2b5aab0ccea6"
+    },
+    "full-papers": {
+      "extractor": "date-context-v1",
+      "config_sha256": "e53352ace875218c5fedf4e5ed61eb22e40c5d8d1719e427e68599383ed8f174",
+      "url": "https://sigir2027.org/pages/submit-full.html",
+      "final_url": "https://sigir2027.org/pages/submit-full.html",
+      "status": 200,
+      "retrieved_at": "2026-12-16T10:54:46Z",
+      "snippets": [
+        {
+          "section": "Important Dates (AoE)",
+          "text": "Milestone | Date\nFull paper abstract submission: | January 14, 2027\nFull paper submission: | January 21, 2027\nFull paper notification: | April 5, 2027\nCamera-ready submission: | April 30, 2027\nAuthor registration: | April 30, 2027\nFull paper submission is not possible without a previously submitted abstract.",
+          "sha256": "7fc8ad7270bb8d0367b193acd547fbaff74517c552a8b9aa86fa829881e0cfa5"
+        }
+      ],
+      "links": [],
+      "sha256": "f6564d2ae628f9c1a8b01850d50823673ab9a6663862458a03fafb53e546fc56"
+    },
+    "openreview": {
+      "extractor": "date-context-v1",
+      "config_sha256": "bd5bc0121c45f14adf4e3b7b12013b32753e8581ef9af44421b60f608d4a83dc",
+      "url": "https://api2.openreview.net/groups?id=ACM.org/SIGIR/2027/Conference",
+      "final_url": "https://api2.openreview.net/groups?id=ACM.org/SIGIR/2027/Conference",
+      "status": 200,
+      "retrieved_at": "2026-12-16T10:54:23Z",
+      "snippets": [
+        {
+          "section": "/groups/0/cdate",
+          "text": "{\"path\": \"/groups/0/cdate\", \"value\": 1788461307167}\nUTC: 2026-09-03T18:48:27.167000+00:00",
+          "sha256": "500ab73f4c2bd5bd08c6fc5c25cbbfb5ee7b0eaeaa3ff1f1e6fa4ce2a988f15f"
+        },
+        {
+          "section": "/groups/0/content/start_date",
+          "text": "{\"path\": \"/groups/0/content/start_date\", \"value\": 1816016400000}\nUTC: 2027-07-19T17:00:00+00:00",
+          "sha256": "df70403d6afd99e169ae36ede85893a4271e8ab06f77e19409159e12f40a5b5e"
+        },
+        {
+          "section": "/groups/0/mdate",
+          "text": "{\"path\": \"/groups/0/mdate\", \"value\": 1794368998938}\nUTC: 2026-11-11T03:49:58.938000+00:00",
+          "sha256": "7dfc5fbb5289c024f9d99a9fcf88fdd5d39e294618ec141f8c886b5eeff328af"
+        },
+        {
+          "section": "/groups/0/tcdate",
+          "text": "{\"path\": \"/groups/0/tcdate\", \"value\": 1788461307167}\nUTC: 2026-09-03T18:48:27.167000+00:00",
+          "sha256": "190e976b957618fcf8e5d78cc56a86c43e5acdcca65881eb853c325588594966"
+        },
+        {
+          "section": "/groups/0/tmdate",
+          "text": "{\"path\": \"/groups/0/tmdate\", \"value\": 1794368998938}\nUTC: 2026-11-11T03:49:58.938000+00:00",
+          "sha256": "4a957c4ed5c9f13b1d129dd166e8e1c10743448bfae626111188c4e8fa006b1c"
+        }
+      ],
+      "links": [],
+      "sha256": "d6ee2845cd6eb82dc7a7c2df360e7ef601ea7bcd541b3852f5a41f88ecb5567b"
+    },
+    "openreview-abstract": {
+      "extractor": "date-context-v1",
+      "config_sha256": "72ecd54e46a4f3f70aca48f07b46416b0374833101f18b10cc9beaa2f4aff93a",
+      "url": "https://api2.openreview.net/invitations?id=ACM.org/SIGIR/2027/Conference/-/Submission",
+      "final_url": "https://api2.openreview.net/invitations?id=ACM.org/SIGIR/2027/Conference/-/Submission",
+      "status": 200,
+      "retrieved_at": "2026-12-16T10:54:23Z",
+      "snippets": [
+        {
+          "section": "/invitations/0/cdate",
+          "text": "{\"path\": \"/invitations/0/cdate\", \"value\": 1797332400000}\nUTC: 2026-12-15T11:00:00+00:00",
+          "sha256": "8cc81ac14d971e2f9e0dd3d6ab072988425d0d3b43a90060f0b27dfa2555cf5d"
+        },
+        {
+          "section": "/invitations/0/duedate",
+          "text": "{\"path\": \"/invitations/0/duedate\", \"value\": 1800014400000}\nUTC: 2027-01-15T12:00:00+00:00",
+          "sha256": "909dd60caca20fc962b298502f4fd4db215357a81914e8b697f0f7854f00e76a"
+        },
+        {
+          "section": "/invitations/0/expdate",
+          "text": "{\"path\": \"/invitations/0/expdate\", \"value\": 1800016200000}\nUTC: 2027-01-15T12:30:00+00:00",
+          "sha256": "1c083cf4ac7424d65028a9f4ee0acc24c6e082e75bf04c0ab859c7f1c68e4fe5"
+        },
+        {
+          "section": "/invitations/0/mdate",
+          "text": "{\"path\": \"/invitations/0/mdate\", \"value\": 1797311503117}\nUTC: 2026-12-15T05:11:43.117000+00:00",
+          "sha256": "f1203351f8e2279308f8a157824996cbc5fcbc9cf6c801a9d6636b7d4ee94977"
+        },
+        {
+          "section": "/invitations/0/tcdate",
+          "text": "{\"path\": \"/invitations/0/tcdate\", \"value\": 1788461335930}\nUTC: 2026-09-03T18:48:55.930000+00:00",
+          "sha256": "ba0c003562366355a975db73d22f79c3f423f07401e1d14f7e0d98266630042a"
+        },
+        {
+          "section": "/invitations/0/tmdate",
+          "text": "{\"path\": \"/invitations/0/tmdate\", \"value\": 1797311503117}\nUTC: 2026-12-15T05:11:43.117000+00:00",
+          "sha256": "227c5c70f29dc621a099ccbf3cc28b4ddd9e512ea24372daa38dbac59803748c"
+        }
+      ],
+      "links": [],
+      "sha256": "ec122bd200fd038ee933a17b5b8c0618b201e56572db2f8068a1960fe420251a"
+    },
+    "openreview-full": {
+      "extractor": "date-context-v1",
+      "config_sha256": "e7f91906c20dd66adf11fced6f529d19c5c4acbdc2225279c2a821045e8ccf81",
+      "url": "https://api2.openreview.net/invitations?id=ACM.org/SIGIR/2027/Conference/-/Full_Submission",
+      "final_url": "https://api2.openreview.net/invitations?id=ACM.org/SIGIR/2027/Conference/-/Full_Submission",
+      "status": 404,
+      "retrieved_at": "2026-12-16T10:54:23Z",
+      "snippets": [],
+      "links": [],
+      "sha256": "cbd9711f47a8a4e7a4faa2134fb8579ea6041fa416ebf63f8cba39db06d04159"
+    },
+    "history-2022": {
+      "extractor": "date-context-v1",
+      "config_sha256": "0b7b514a7dfd8df6c5d9b247556aaf686104f033293a9661999d6f9d2a721b44",
+      "url": "https://sigir.org/sigir2022/call-for-papers/",
+      "final_url": "https://sigir.org/sigir2022/call-for-papers/",
+      "status": 200,
+      "retrieved_at": "2026-12-16T10:54:24Z",
+      "snippets": [
+        {
+          "section": "Call for Full Papers",
+          "text": "Call for Full Papers\nThe annual SIGIR conference is the major international forum for the presentation of new research results, and the demonstration of new systems and techniques, in the broad field of information retrieval (IR). The 45th ACM SIGIR conference, will be run as a hybrid conference – in person in Madrid, Spain, with support for remote participation, from July 11th to 15th, 2022. We welcome contributions related to any aspect of information retrieval and access, including theories, foundations, algorithms, evaluation, analysis, and applications. The conference and program chairs invite those working in areas related to IR to submit high-impact original papers for review. Please note a CFP for other paper tracks, as well as workshops, tutorials, doctoral consortium, industry day, and other SIGIR 2022 venues will be released separately.",
+          "sha256": "3eac1877e6b5adc23e59358b0999a7cfbe9fa540fc98f185cdaa5a970b9a82d5"
+        },
+        {
+          "section": "Important Dates",
+          "text": "Important Dates\nTime zone: Anywhere on Earth(AoE)\nFull paper abstracts due: January 21, 2022\nFull papers due: January 28, 2022\nFull paper notifications: March 31, 2022\nPublication date: accepted papers will be published open access on the ACM Digital Library up to two weeks prior to the conference opening date (exact date TBA)\nFull paper authors are required to submit an abstract by midnight January 21, 2022 AoE. Paper submission (deadline: midnight January 28, 2022 AoE) is not possible without a submitted abstract. Immediately after the abstract deadline, PC Chairs will desk reject submissions that lack informative titles and abstracts (“placeholder abstracts”).\nAUTHORS TAKE NOTE: The official publication date is the date the proceedings are made available in the ACM Digital Library. This date may be up to two weeks prior to the first day of your conference. The official publication date affects the deadline for any patent filings related to published work.",
+          "sha256": "b2748c18914776a9fe48e2f30931cd187a92b5fdc6ae3ac583730268e2830d95"
+        }
+      ],
+      "links": [],
+      "sha256": "23697f448a090d4b2d826e826031eb68223ed2af53e3383af41963438bde6704"
+    },
+    "history-2023": {
+      "extractor": "date-context-v1",
+      "config_sha256": "caf85f9cc052b65ad374b16e929cf236e16c47bee34a0095a9eaee6b0cd1d634",
+      "url": "https://sigir.org/sigir2023/submit/call-for-full-papers/",
+      "final_url": "https://sigir.org/sigir2023/submit/call-for-full-papers/",
+      "status": 200,
+      "retrieved_at": "2026-12-16T10:54:25Z",
+      "snippets": [
+        {
+          "section": "Call for Full Papers",
+          "text": "Call for Full Papers\nThe annual SIGIR conference is the major international forum for the presentation of new research results, and the demonstration of new systems and techniques, in the broad field of information retrieval (IR). The 46th ACM SIGIR conference, will be run as a hybrid conference – in person in Taiwan, with support for remote participation, from July 23rd to 27th, 2023. We welcome contributions related to any aspect of information retrieval and access, including theories, foundations, algorithms, evaluation, analysis, and applications. The conference and program chairs invite those working in areas related to IR to submit high-impact original papers for review. Please note a CFP for other paper tracks, as well as workshops, tutorials, doctoral consortium, industry day, and other SIGIR 2023 venues will be released separately.",
+          "sha256": "1010e85c509e2e717e6298da2531f04457b26c8a635a5e2e972dc2c388e6ffee"
+        },
+        {
+          "section": "Important Dates",
+          "text": "Important Dates\nTime zone: Anywhere on Earth(AoE) Full paper abstracts due: January 24, 2023 Full papers due: January 31, 2023 Full paper notifications: April 4, 2023 Camera ready papers: April 26, 2023\nPublication date: accepted papers will be published open access for one month on the ACM Digital Library up to two weeks prior to the conference opening date (exact date TBA)\nFull paper authors are required to submit an abstract by midnight January 24, 2023 AoE. Paper submission (deadline: midnight January 31, 2023 AoE) is not possible without a submitted abstract. We recommend authors waiting for notification from the other conferences to submit an abstract, even if they do not ultimately submit a paper. Immediately after the abstract deadline, PC Chairs will desk reject submissions that lack informative titles and abstracts (“placeholder abstracts”).\nAUTHORS TAKE NOTE: The official publication date is the date the proceedings are made available in the ACM Digital Library. This date may be up to two weeks prior to the first day of the conference. The official publication date affects the deadline for any patent filings related to published work.",
+          "sha256": "463bf0256ca2a170aa2201e079793f49570f53d1287b5cdc3a482c71d9077fab"
+        }
+      ],
+      "links": [],
+      "sha256": "a8fcc41aed78d7fe61ceac8addc3e88016a18757d6ffb8e10c3a5aec8deb374f"
+    },
+    "history-2024": {
+      "extractor": "date-context-v1",
+      "config_sha256": "8be4429858291b4552fb1591db5fcac7576795b4cfac1ac8ece5ff7af39f086d",
+      "url": "https://sigir-2024.github.io/call_for_papers.html",
+      "final_url": "https://sigir-2024.github.io/call_for_papers.html",
+      "status": 200,
+      "retrieved_at": "2026-12-16T10:54:24Z",
+      "snippets": [
+        {
+          "section": "Call For Full Papers",
+          "text": "Call For Full Papers\nThe annual SIGIR conference is the major international forum for the presentation of new research results, and the demonstration of new systems and techniques, in the broad field of information retrieval (IR). The 47th ACM SIGIR conference, will be run as an in-person conference from July 14th to 18th, 2024 in Washington D.C., USA. For the full paper call, we welcome high-impact original papers with contributions related to any aspect of information retrieval and access, including theories, foundations, algorithms, evaluation, analysis, and applications. Please note CFPs for other paper tracks, as well as workshops, tutorials, doctoral consortium, industry day, and other SIGIR 2024 venues will be released separately.",
+          "sha256": "6eab58aef4e3f790f7bdd1386406aa5b02a32d1be2a202d64f0e534a8c2cd886"
+        },
+        {
+          "section": "Important Dates for Full Papers",
+          "text": "Important Dates for Full Papers\nTime zone: Anywhere on Earth (AoE)\nFull paper abstracts due: January 18, 2024\nFull papers due: January 25, 2024\nFull paper notifications: March 25, 2024\nFull paper authors are required to submit an abstract by midnight January 18, 2024 AoE. Paper submission (deadline: midnight January 25, 2024 AoE) is not possible without a submitted abstract. We recommend authors waiting for notification from other conferences to submit an abstract, even if they do not ultimately submit a paper. Immediately after the abstract deadline, PC Chairs will desk reject submissions that lack informative titles and abstracts (“placeholder abstracts”).",
+          "sha256": "d66e22bf3d8be5fb34c04531ac28c845a037ce94de269afbc9a7b85f2063cff2"
+        }
+      ],
+      "links": [],
+      "sha256": "20723bc443f7a4e8d6824d7c8893a07b1a99444bf2061390d4eed504232c4b85"
+    },
+    "history-2025": {
+      "extractor": "date-context-v1",
+      "config_sha256": "01f0aa28c5a88931f76c690e2c571f1a1b004ae4fb9854d766db68d9599af81c",
+      "url": "https://sigir2025.dei.unipd.it/call-full-papers.html",
+      "final_url": "https://sigir2025.dei.unipd.it/call-full-papers.html",
+      "status": 200,
+      "retrieved_at": "2026-12-16T10:54:25Z",
+      "snippets": [
+        {
+          "section": "In Brief",
+          "text": "In Brief\nThe annual SIGIR conference is the major international forum for the presentation of new research results, and the demonstration of new systems and techniques, in the broad field of information retrieval (IR). The 48th ACM SIGIR conference, will be run as an in-person conference from July 13th to 18th, 2025 in Padua, Italy. For the full paper call, we welcome high-impact original papers with contributions related to any aspect of information retrieval and access, including theories, foundations, algorithms, evaluation, analysis, and applications. Please note CFPs for other paper tracks, as well as workshops, tutorials, doctoral consortium, industry day, and other SIGIR 2025 venues will be released separately.",
+          "sha256": "71f128a47f4a8644fc705308bef49599d26ba7fd66673aa7624eff245deb3a5b"
+        },
+        {
+          "section": "Important Dates for Full Papers",
+          "text": "Important Dates for Full Papers\nDeadlines time zone: Anywhere on Earth (AoE)\nFull paper abstracts due: January 16, 2025\nFull papers due: January 23, 2025\nFull paper notifications: April 4, 2025\nFull paper authors are required to submit an abstract by midnight January 16, 2025 AoE. Paper submission (deadline: midnight January 23, 2025 AoE) is not possible without a submitted abstract. We recommend authors waiting for notification from other conferences should submit an abstract, even if they do not ultimately submit a paper. Immediately after the abstract deadline, PC Chairs will desk reject submissions that lack informative titles and abstracts (\"placeholder abstracts\").",
+          "sha256": "5f845aa4faf01f382b22fb6f2e260cb81091522e44d35162596fe7488418ece7"
+        }
+      ],
+      "links": [],
+      "sha256": "714b26a4954261d40e94f2c26d4ae3560021bfabfa78659bcb336ca1bedb1dfb"
+    },
+    "history-2026": {
+      "extractor": "date-context-v1",
+      "config_sha256": "2c797ee6ecc358e5ac24fa33fc1f9008267f57fd843bbb2aca4187e3e10b4b24",
+      "url": "https://sigir2026.org/en-AU/pages/submissions/full-papers-track",
+      "final_url": "https://sigir2026.org/en-AU/pages/submissions/full-papers-track",
+      "status": 200,
+      "retrieved_at": "2026-12-16T10:54:26Z",
+      "snippets": [
+        {
+          "section": "Full Papers Track",
+          "text": "The annual SIGIR conference is the major international forum for the presentation of new research results, and the demonstration of new systems and techniques, in the broad field of information retrieval (IR). The 49th ACM SIGIR conference will be run as an in-person conference from July 20 to 24, 2026 in Melbourne | Naarm, Australia.\nFor the full paper call, we welcome high-impact original papers with contributions related to any aspect of information retrieval and access, including theories, foundations, algorithms, evaluation, analysis, and applications. Please note that the CFPs for other paper tracks, as well as workshops, tutorials, doctoral consortium, industry day, and other SIGIR 2026 venues will be released separately.",
+          "sha256": "02475f2878d42cc90dfdcee24a34023cf31f3a34a2a824d1980884cafa4832f9"
+        },
+        {
+          "section": "Important Dates (AoE)",
+          "text": "- Full paper abstract submission: January 15, 2026.\n- Full paper submission: January 22, 2026.\n- Full paper notification: April 2, 2026.\n- Camera-ready submission: April 29, 2026.\n- Author registration: April 29, 2026.\nFull paper submission is not possible without a previously submitted abstract.",
+          "sha256": "1869424ec0388e0f31640829e37994c12b8c8385f0ebed14f986d89195b322fa"
+        }
+      ],
+      "links": [],
+      "sha256": "9e681e1766058812bfaf9beafdc48d70bc04624a9e90335bef160ca28e838c24"
+    }
+  },
+  "claims": {
+    "current/sigir.abstract": {
+      "value": "2027-01-14T23:59:00-12:00",
+      "status": "supported",
+      "evidence": [
+        {
+          "source": "full-papers",
+          "snippet_sha256": "7fc8ad7270bb8d0367b193acd547fbaff74517c552a8b9aa86fa829881e0cfa5",
+          "quote": "Full paper abstract submission: | January 14, 2027",
+          "highlights": [
+            "January 14, 2027"
+          ]
+        },
+        {
+          "source": "important-dates",
+          "snippet_sha256": "eefa14d58d6be9eb06ca9ba5f710158c13e6882e3e852adb633b9eb8fbdcaea6",
+          "quote": "Time zone: Anywhere on Earth (AoE). All deadlines are 11:59 pm AoE unless otherwise stated in the track call.",
+          "highlights": [
+            "11:59 pm AoE"
+          ]
+        },
+        {
+          "source": "openreview-abstract",
+          "snippet_sha256": "909dd60caca20fc962b298502f4fd4db215357a81914e8b697f0f7854f00e76a",
+          "quote": "{\"path\": \"/invitations/0/duedate\", \"value\": 1800014400000}\nUTC: 2027-01-15T12:00:00+00:00",
+          "highlights": [
+            "2027-01-15T12:00:00+00:00"
+          ]
+        }
+      ],
+      "note": "用户在本地对话中确认「全部通过」。主会长文须先登记摘要。官网规定 1 月 14 日 23:59 AoE（北京时间 1 月 15 日 19:59）截止；OpenReview 的 duedate 是北京时间 20:00。按官网较早的时间提醒，不计系统宽限期。"
+    },
+    "current/sigir.paper": {
+      "value": "2027-01-21T23:59:00-12:00",
+      "status": "supported",
+      "evidence": [
+        {
+          "source": "full-papers",
+          "snippet_sha256": "7fc8ad7270bb8d0367b193acd547fbaff74517c552a8b9aa86fa829881e0cfa5",
+          "quote": "Full paper submission: | January 21, 2027",
+          "highlights": [
+            "January 21, 2027"
+          ]
+        },
+        {
+          "source": "important-dates",
+          "snippet_sha256": "eefa14d58d6be9eb06ca9ba5f710158c13e6882e3e852adb633b9eb8fbdcaea6",
+          "quote": "Time zone: Anywhere on Earth (AoE). All deadlines are 11:59 pm AoE unless otherwise stated in the track call.",
+          "highlights": [
+            "11:59 pm AoE"
+          ]
+        }
+      ],
+      "note": "用户在本地对话中确认「全部通过」。主会 Full Papers Track 全文截止为 1 月 21 日 23:59 AoE。投稿前须已提交摘要。"
+    },
+    "current/sigir.review": {
+      "value": null,
+      "status": "predicted",
+      "evidence": [
+        {
+          "source": "full-papers",
+          "snippet_sha256": "7fc8ad7270bb8d0367b193acd547fbaff74517c552a8b9aa86fa829881e0cfa5"
+        }
+      ],
+      "note": "主会 CFP 未单列向作者公开评审意见的日期。往年未找到可比的作者回复起点，不用录用通知日代替。"
+    },
+    "current/sigir.rebuttal": {
+      "value": null,
+      "status": "predicted",
+      "evidence": [
+        {
+          "source": "full-papers",
+          "snippet_sha256": "7fc8ad7270bb8d0367b193acd547fbaff74517c552a8b9aa86fa829881e0cfa5"
+        }
+      ],
+      "note": "主会 CFP 未公布单独的作者回复窗口。没有可核实的同阶段历史样本，不推算截止日。"
+    },
+    "current/sigir.decision": {
+      "value": "2027-04-05T23:59:59-12:00",
+      "status": "date_only",
+      "evidence": [
+        {
+          "source": "full-papers",
+          "snippet_sha256": "7fc8ad7270bb8d0367b193acd547fbaff74517c552a8b9aa86fa829881e0cfa5",
+          "quote": "Full paper notification: | April 5, 2027",
+          "highlights": [
+            "April 5, 2027"
+          ]
+        }
+      ],
+      "note": "用户在本地对话中确认「全部通过」。主会长文录用通知为 4 月 5 日。官网未列出实际发信时刻。 时刻按默认 23:59:59 AoE（UTC−12）计时。"
+    },
+    "current/sigir.conference": {
+      "value": "2027-07-19T23:59:59-12:00",
+      "status": "date_only",
+      "evidence": [
+        {
+          "source": "conference-site",
+          "snippet_sha256": "dbfbb7ad7e678ad15ded95a15af87e45fe0b6fa93d12d7a4f63e77ba721ed536",
+          "quote": "July 19-24, 2027 Signia by Hilton San Jose San Jose, California, USA",
+          "highlights": [
+            "July 19-24, 2027"
+          ]
+        },
+        {
+          "source": "openreview",
+          "snippet_sha256": "df70403d6afd99e169ae36ede85893a4271e8ab06f77e19409159e12f40a5b5e",
+          "quote": "{\"path\": \"/groups/0/content/start_date\", \"value\": 1816016400000}\nUTC: 2027-07-19T17:00:00+00:00",
+          "highlights": [
+            "2027-07-19T17:00:00+00:00"
+          ]
+        }
+      ],
+      "note": "用户在本地对话中确认「全部通过」。当届官网列出的圣何塞完整会期为 7 月 19–24 日，OpenReview 也将当地 7 月 19 日记为起始日。按官网首页取首日，不将系统起始时间当作开幕式时刻。 时刻按默认 23:59:59 AoE（UTC−12）计时。"
+    },
+    "history/2022/abstract_deadline": {
+      "value": "2022-01-21",
+      "status": "supported",
+      "evidence": [
+        {
+          "source": "history-2022",
+          "snippet_sha256": "b2748c18914776a9fe48e2f30931cd187a92b5fdc6ae3ac583730268e2830d95",
+          "quote": "Full paper abstracts due: January 21, 2022",
+          "highlights": [
+            "January 21, 2022"
+          ]
+        }
+      ],
+      "note": "主会长文摘要截止，按当届 CFP 的 AoE 日期记录。"
+    },
+    "history/2022/paper_deadline": {
+      "value": "2022-01-28",
+      "status": "supported",
+      "evidence": [
+        {
+          "source": "history-2022",
+          "snippet_sha256": "b2748c18914776a9fe48e2f30931cd187a92b5fdc6ae3ac583730268e2830d95",
+          "quote": "Full papers due: January 28, 2022",
+          "highlights": [
+            "January 28, 2022"
+          ]
+        }
+      ],
+      "note": "主会长文全文截止，按当届 CFP 的 AoE 日期记录。"
+    },
+    "history/2022/final_decision": {
+      "value": "2022-03-31",
+      "status": "supported",
+      "evidence": [
+        {
+          "source": "history-2022",
+          "snippet_sha256": "b2748c18914776a9fe48e2f30931cd187a92b5fdc6ae3ac583730268e2830d95",
+          "quote": "Full paper notifications: March 31, 2022",
+          "highlights": [
+            "March 31, 2022"
+          ]
+        }
+      ],
+      "note": "主会长文录用通知日。"
+    },
+    "history/2022/conference_start": {
+      "value": "2022-07-11",
+      "status": "supported",
+      "evidence": [
+        {
+          "source": "history-2022",
+          "snippet_sha256": "3eac1877e6b5adc23e59358b0999a7cfbe9fa540fc98f185cdaa5a970b9a82d5",
+          "quote": "The 45th ACM SIGIR conference, will be run as a hybrid conference – in person in Madrid, Spain, with support for remote participation, from July 11th to 15th, 2022.",
+          "highlights": [
+            "July 11th"
+          ]
+        }
+      ],
+      "note": "当届官网所列完整会期首日。"
+    },
+    "history/2022/conference_end": {
+      "value": "2022-07-15",
+      "status": "supported",
+      "evidence": [
+        {
+          "source": "history-2022",
+          "snippet_sha256": "3eac1877e6b5adc23e59358b0999a7cfbe9fa540fc98f185cdaa5a970b9a82d5",
+          "quote": "The 45th ACM SIGIR conference, will be run as a hybrid conference – in person in Madrid, Spain, with support for remote participation, from July 11th to 15th, 2022.",
+          "highlights": [
+            "15th, 2022"
+          ]
+        }
+      ],
+      "note": "当届官网所列完整会期末日。"
+    },
+    "history/2023/abstract_deadline": {
+      "value": "2023-01-24",
+      "status": "supported",
+      "evidence": [
+        {
+          "source": "history-2023",
+          "snippet_sha256": "463bf0256ca2a170aa2201e079793f49570f53d1287b5cdc3a482c71d9077fab",
+          "quote": "Full paper abstracts due: January 24, 2023",
+          "highlights": [
+            "January 24, 2023"
+          ]
+        }
+      ],
+      "note": "主会长文摘要截止，按当届 CFP 的 AoE 日期记录。"
+    },
+    "history/2023/paper_deadline": {
+      "value": "2023-01-31",
+      "status": "supported",
+      "evidence": [
+        {
+          "source": "history-2023",
+          "snippet_sha256": "463bf0256ca2a170aa2201e079793f49570f53d1287b5cdc3a482c71d9077fab",
+          "quote": "Full papers due: January 31, 2023",
+          "highlights": [
+            "January 31, 2023"
+          ]
+        }
+      ],
+      "note": "主会长文全文截止，按当届 CFP 的 AoE 日期记录。"
+    },
+    "history/2023/final_decision": {
+      "value": "2023-04-04",
+      "status": "supported",
+      "evidence": [
+        {
+          "source": "history-2023",
+          "snippet_sha256": "463bf0256ca2a170aa2201e079793f49570f53d1287b5cdc3a482c71d9077fab",
+          "quote": "Full paper notifications: April 4, 2023",
+          "highlights": [
+            "April 4, 2023"
+          ]
+        }
+      ],
+      "note": "主会长文录用通知日。"
+    },
+    "history/2023/conference_start": {
+      "value": "2023-07-23",
+      "status": "supported",
+      "evidence": [
+        {
+          "source": "history-2023",
+          "snippet_sha256": "1010e85c509e2e717e6298da2531f04457b26c8a635a5e2e972dc2c388e6ffee",
+          "quote": "The 46th ACM SIGIR conference, will be run as a hybrid conference – in person in Taiwan, with support for remote participation, from July 23rd to 27th, 2023.",
+          "highlights": [
+            "July 23rd"
+          ]
+        }
+      ],
+      "note": "当届官网所列完整会期首日。"
+    },
+    "history/2023/conference_end": {
+      "value": "2023-07-27",
+      "status": "supported",
+      "evidence": [
+        {
+          "source": "history-2023",
+          "snippet_sha256": "1010e85c509e2e717e6298da2531f04457b26c8a635a5e2e972dc2c388e6ffee",
+          "quote": "The 46th ACM SIGIR conference, will be run as a hybrid conference – in person in Taiwan, with support for remote participation, from July 23rd to 27th, 2023.",
+          "highlights": [
+            "27th, 2023"
+          ]
+        }
+      ],
+      "note": "当届官网所列完整会期末日。"
+    },
+    "history/2024/abstract_deadline": {
+      "value": "2024-01-18",
+      "status": "supported",
+      "evidence": [
+        {
+          "source": "history-2024",
+          "snippet_sha256": "d66e22bf3d8be5fb34c04531ac28c845a037ce94de269afbc9a7b85f2063cff2",
+          "quote": "Full paper abstracts due: January 18, 2024",
+          "highlights": [
+            "January 18, 2024"
+          ]
+        }
+      ],
+      "note": "主会长文摘要截止，按当届 CFP 的 AoE 日期记录。"
+    },
+    "history/2024/paper_deadline": {
+      "value": "2024-01-25",
+      "status": "supported",
+      "evidence": [
+        {
+          "source": "history-2024",
+          "snippet_sha256": "d66e22bf3d8be5fb34c04531ac28c845a037ce94de269afbc9a7b85f2063cff2",
+          "quote": "Full papers due: January 25, 2024",
+          "highlights": [
+            "January 25, 2024"
+          ]
+        }
+      ],
+      "note": "主会长文全文截止，按当届 CFP 的 AoE 日期记录。"
+    },
+    "history/2024/final_decision": {
+      "value": "2024-03-25",
+      "status": "supported",
+      "evidence": [
+        {
+          "source": "history-2024",
+          "snippet_sha256": "d66e22bf3d8be5fb34c04531ac28c845a037ce94de269afbc9a7b85f2063cff2",
+          "quote": "Full paper notifications: March 25, 2024",
+          "highlights": [
+            "March 25, 2024"
+          ]
+        }
+      ],
+      "note": "主会长文录用通知日。"
+    },
+    "history/2024/conference_start": {
+      "value": "2024-07-14",
+      "status": "supported",
+      "evidence": [
+        {
+          "source": "history-2024",
+          "snippet_sha256": "6eab58aef4e3f790f7bdd1386406aa5b02a32d1be2a202d64f0e534a8c2cd886",
+          "quote": "The 47th ACM SIGIR conference, will be run as an in-person conference from July 14th to 18th, 2024 in Washington D.C., USA.",
+          "highlights": [
+            "July 14th"
+          ]
+        }
+      ],
+      "note": "当届官网所列完整会期首日。"
+    },
+    "history/2024/conference_end": {
+      "value": "2024-07-18",
+      "status": "supported",
+      "evidence": [
+        {
+          "source": "history-2024",
+          "snippet_sha256": "6eab58aef4e3f790f7bdd1386406aa5b02a32d1be2a202d64f0e534a8c2cd886",
+          "quote": "The 47th ACM SIGIR conference, will be run as an in-person conference from July 14th to 18th, 2024 in Washington D.C., USA.",
+          "highlights": [
+            "18th, 2024"
+          ]
+        }
+      ],
+      "note": "当届官网所列完整会期末日。"
+    },
+    "history/2025/abstract_deadline": {
+      "value": "2025-01-16",
+      "status": "supported",
+      "evidence": [
+        {
+          "source": "history-2025",
+          "snippet_sha256": "5f845aa4faf01f382b22fb6f2e260cb81091522e44d35162596fe7488418ece7",
+          "quote": "Full paper abstracts due: January 16, 2025",
+          "highlights": [
+            "January 16, 2025"
+          ]
+        }
+      ],
+      "note": "主会长文摘要截止，按当届 CFP 的 AoE 日期记录。"
+    },
+    "history/2025/paper_deadline": {
+      "value": "2025-01-23",
+      "status": "supported",
+      "evidence": [
+        {
+          "source": "history-2025",
+          "snippet_sha256": "5f845aa4faf01f382b22fb6f2e260cb81091522e44d35162596fe7488418ece7",
+          "quote": "Full papers due: January 23, 2025",
+          "highlights": [
+            "January 23, 2025"
+          ]
+        }
+      ],
+      "note": "主会长文全文截止，按当届 CFP 的 AoE 日期记录。"
+    },
+    "history/2025/final_decision": {
+      "value": "2025-04-04",
+      "status": "supported",
+      "evidence": [
+        {
+          "source": "history-2025",
+          "snippet_sha256": "5f845aa4faf01f382b22fb6f2e260cb81091522e44d35162596fe7488418ece7",
+          "quote": "Full paper notifications: April 4, 2025",
+          "highlights": [
+            "April 4, 2025"
+          ]
+        }
+      ],
+      "note": "主会长文录用通知日。"
+    },
+    "history/2025/conference_start": {
+      "value": "2025-07-13",
+      "status": "supported",
+      "evidence": [
+        {
+          "source": "history-2025",
+          "snippet_sha256": "71f128a47f4a8644fc705308bef49599d26ba7fd66673aa7624eff245deb3a5b",
+          "quote": "The 48th ACM SIGIR conference, will be run as an in-person conference from July 13th to 18th, 2025 in Padua, Italy.",
+          "highlights": [
+            "July 13th"
+          ]
+        }
+      ],
+      "note": "当届官网所列完整会期首日。"
+    },
+    "history/2025/conference_end": {
+      "value": "2025-07-18",
+      "status": "supported",
+      "evidence": [
+        {
+          "source": "history-2025",
+          "snippet_sha256": "71f128a47f4a8644fc705308bef49599d26ba7fd66673aa7624eff245deb3a5b",
+          "quote": "The 48th ACM SIGIR conference, will be run as an in-person conference from July 13th to 18th, 2025 in Padua, Italy.",
+          "highlights": [
+            "18th, 2025"
+          ]
+        }
+      ],
+      "note": "当届官网所列完整会期末日。"
+    },
+    "history/2026/abstract_deadline": {
+      "value": "2026-01-15",
+      "status": "supported",
+      "evidence": [
+        {
+          "source": "history-2026",
+          "snippet_sha256": "1869424ec0388e0f31640829e37994c12b8c8385f0ebed14f986d89195b322fa",
+          "quote": "Full paper abstract submission: January 15, 2026",
+          "highlights": [
+            "January 15, 2026"
+          ]
+        }
+      ],
+      "note": "主会长文摘要截止，按当届 CFP 的 AoE 日期记录。"
+    },
+    "history/2026/paper_deadline": {
+      "value": "2026-01-22",
+      "status": "supported",
+      "evidence": [
+        {
+          "source": "history-2026",
+          "snippet_sha256": "1869424ec0388e0f31640829e37994c12b8c8385f0ebed14f986d89195b322fa",
+          "quote": "Full paper submission: January 22, 2026",
+          "highlights": [
+            "January 22, 2026"
+          ]
+        }
+      ],
+      "note": "主会长文全文截止，按当届 CFP 的 AoE 日期记录。"
+    },
+    "history/2026/final_decision": {
+      "value": "2026-04-02",
+      "status": "supported",
+      "evidence": [
+        {
+          "source": "history-2026",
+          "snippet_sha256": "1869424ec0388e0f31640829e37994c12b8c8385f0ebed14f986d89195b322fa",
+          "quote": "Full paper notification: April 2, 2026",
+          "highlights": [
+            "April 2, 2026"
+          ]
+        }
+      ],
+      "note": "主会长文录用通知日。"
+    },
+    "history/2026/conference_start": {
+      "value": "2026-07-20",
+      "status": "supported",
+      "evidence": [
+        {
+          "source": "history-2026",
+          "snippet_sha256": "02475f2878d42cc90dfdcee24a34023cf31f3a34a2a824d1980884cafa4832f9",
+          "quote": "The 49th ACM SIGIR conference will be run as an in-person conference from July 20 to 24, 2026 in Melbourne | Naarm, Australia.",
+          "highlights": [
+            "July 20"
+          ]
+        }
+      ],
+      "note": "当届官网所列完整会期首日。"
+    },
+    "history/2026/conference_end": {
+      "value": "2026-07-24",
+      "status": "supported",
+      "evidence": [
+        {
+          "source": "history-2026",
+          "snippet_sha256": "02475f2878d42cc90dfdcee24a34023cf31f3a34a2a824d1980884cafa4832f9",
+          "quote": "The 49th ACM SIGIR conference will be run as an in-person conference from July 20 to 24, 2026 in Melbourne | Naarm, Australia.",
+          "highlights": [
+            "24, 2026"
+          ]
+        }
+      ],
+      "note": "当届官网所列完整会期末日。"
+    }
+  },
+  "decisions": [
+    {
+      "target": "current/sigir.abstract",
+      "action": "accept",
+      "reviewed_at": "2026-12-16T11:38:37Z",
+      "reason": "用户在本地对话中确认「全部通过」。主会长文须先登记摘要。官网规定 1 月 14 日 23:59 AoE（北京时间 1 月 15 日 19:59）截止；OpenReview 的 duedate 是北京时间 20:00。按官网较早的时间提醒，不计系统宽限期。",
+      "previous_value": null,
+      "proposal": {
+        "value": "2027-01-14T23:59:00-12:00",
+        "status": "supported",
+        "evidence": [
+          {
+            "source": "full-papers",
+            "snippet_sha256": "7fc8ad7270bb8d0367b193acd547fbaff74517c552a8b9aa86fa829881e0cfa5",
+            "quote": "Full paper abstract submission: | January 14, 2027",
+            "highlights": [
+              "January 14, 2027"
+            ]
+          },
+          {
+            "source": "important-dates",
+            "snippet_sha256": "eefa14d58d6be9eb06ca9ba5f710158c13e6882e3e852adb633b9eb8fbdcaea6",
+            "quote": "Time zone: Anywhere on Earth (AoE). All deadlines are 11:59 pm AoE unless otherwise stated in the track call.",
+            "highlights": [
+              "11:59 pm AoE"
+            ]
+          },
+          {
+            "source": "openreview-abstract",
+            "snippet_sha256": "909dd60caca20fc962b298502f4fd4db215357a81914e8b697f0f7854f00e76a",
+            "quote": "{\"path\": \"/invitations/0/duedate\", \"value\": 1800014400000}\nUTC: 2027-01-15T12:00:00+00:00",
+            "highlights": [
+              "2027-01-15T12:00:00+00:00"
+            ]
+          }
+        ],
+        "note": "主会长文须先登记摘要。官网规定 1 月 14 日 23:59 AoE（北京时间 1 月 15 日 19:59）截止；OpenReview 的 duedate 是北京时间 20:00。按官网较早的时间提醒，不计系统宽限期。",
+        "display": {
+          "date_label": "2027 年 1 月 14 日 23:59 AoE",
+          "detail_label": "北京时间 1 月 15 日 19:59"
+        }
+      },
+      "proposal_sha256": "02ed970eee7b23b5443509527d7770abaef39eb7141a29c363dfd325c0666f77",
+      "undo": {
+        "before": {
+          "record": {
+            "id": "sigir.abstract",
+            "title": "摘要提交截止",
+            "compact_title": "SIGIR 摘要",
+            "at": null,
+            "date_label": "尚未采用官方日期",
+            "detail_label": "主会长文须先登记摘要",
+            "symbol": "doc.text",
+            "historical_key": "abstract_deadline",
+            "target_year": 2027
+          },
+          "claim": {
+            "value": null,
+            "status": "newly_announced",
+            "evidence": [
+              {
+                "source": "full-papers",
+                "snippet_sha256": "7fc8ad7270bb8d0367b193acd547fbaff74517c552a8b9aa86fa829881e0cfa5",
+                "quote": "Full paper abstract submission: | January 14, 2027",
+                "highlights": [
+                  "January 14, 2027"
+                ]
+              },
+              {
+                "source": "important-dates",
+                "snippet_sha256": "eefa14d58d6be9eb06ca9ba5f710158c13e6882e3e852adb633b9eb8fbdcaea6",
+                "quote": "Time zone: Anywhere on Earth (AoE). All deadlines are 11:59 pm AoE unless otherwise stated in the track call.",
+                "highlights": [
+                  "11:59 pm AoE"
+                ]
+              },
+              {
+                "source": "openreview-abstract",
+                "snippet_sha256": "909dd60caca20fc962b298502f4fd4db215357a81914e8b697f0f7854f00e76a",
+                "quote": "{\"path\": \"/invitations/0/duedate\", \"value\": 1800014400000}\nUTC: 2027-01-15T12:00:00+00:00",
+                "highlights": [
+                  "2027-01-15T12:00:00+00:00"
+                ]
+              }
+            ],
+            "note": "主会长文须先登记摘要。官网规定 1 月 14 日 23:59 AoE（北京时间 1 月 15 日 19:59）截止；OpenReview 的 duedate 是北京时间 20:00。按官网较早的时间提醒，不计系统宽限期。",
+            "candidate": {
+              "value": "2027-01-14T23:59:00-12:00",
+              "status": "supported",
+              "evidence": [
+                {
+                  "source": "full-papers",
+                  "snippet_sha256": "7fc8ad7270bb8d0367b193acd547fbaff74517c552a8b9aa86fa829881e0cfa5",
+                  "quote": "Full paper abstract submission: | January 14, 2027",
+                  "highlights": [
+                    "January 14, 2027"
+                  ]
+                },
+                {
+                  "source": "important-dates",
+                  "snippet_sha256": "eefa14d58d6be9eb06ca9ba5f710158c13e6882e3e852adb633b9eb8fbdcaea6",
+                  "quote": "Time zone: Anywhere on Earth (AoE). All deadlines are 11:59 pm AoE unless otherwise stated in the track call.",
+                  "highlights": [
+                    "11:59 pm AoE"
+                  ]
+                },
+                {
+                  "source": "openreview-abstract",
+                  "snippet_sha256": "909dd60caca20fc962b298502f4fd4db215357a81914e8b697f0f7854f00e76a",
+                  "quote": "{\"path\": \"/invitations/0/duedate\", \"value\": 1800014400000}\nUTC: 2027-01-15T12:00:00+00:00",
+                  "highlights": [
+                    "2027-01-15T12:00:00+00:00"
+                  ]
+                }
+              ],
+              "note": "主会长文须先登记摘要。官网规定 1 月 14 日 23:59 AoE（北京时间 1 月 15 日 19:59）截止；OpenReview 的 duedate 是北京时间 20:00。按官网较早的时间提醒，不计系统宽限期。",
+              "display": {
+                "date_label": "2027 年 1 月 14 日 23:59 AoE",
+                "detail_label": "北京时间 1 月 15 日 19:59"
+              }
+            }
+          }
+        },
+        "after_sha256": "ccc36e77691c1ea94060ed7b41de6cb1571242276290e2c7b70708c54df3b31c",
+        "guard_sha256": "4423e5bc83bf35f98bf5e66402dce25d5cea4d06ae4f5f36ae18fe9ceed3d811",
+        "sha256": "2175afb0456114e72ec814210529ad5ee2c50339d77c8a5b91365378a2baef78"
+      }
+    },
+    {
+      "target": "current/sigir.paper",
+      "action": "accept",
+      "reviewed_at": "2026-12-16T11:38:37Z",
+      "reason": "用户在本地对话中确认「全部通过」。主会 Full Papers Track 全文截止为 1 月 21 日 23:59 AoE。投稿前须已提交摘要。",
+      "previous_value": null,
+      "proposal": {
+        "value": "2027-01-21T23:59:00-12:00",
+        "status": "supported",
+        "evidence": [
+          {
+            "source": "full-papers",
+            "snippet_sha256": "7fc8ad7270bb8d0367b193acd547fbaff74517c552a8b9aa86fa829881e0cfa5",
+            "quote": "Full paper submission: | January 21, 2027",
+            "highlights": [
+              "January 21, 2027"
+            ]
+          },
+          {
+            "source": "important-dates",
+            "snippet_sha256": "eefa14d58d6be9eb06ca9ba5f710158c13e6882e3e852adb633b9eb8fbdcaea6",
+            "quote": "Time zone: Anywhere on Earth (AoE). All deadlines are 11:59 pm AoE unless otherwise stated in the track call.",
+            "highlights": [
+              "11:59 pm AoE"
+            ]
+          }
+        ],
+        "note": "主会 Full Papers Track 全文截止为 1 月 21 日 23:59 AoE。投稿前须已提交摘要。",
+        "display": {
+          "date_label": "2027 年 1 月 21 日 23:59 AoE",
+          "detail_label": "北京时间 1 月 22 日 19:59"
+        }
+      },
+      "proposal_sha256": "5bfd2a953cc952c5d010002d27cf2a6d6767c3d27cad2fc34d80dcce346fa2a6",
+      "undo": {
+        "before": {
+          "record": {
+            "id": "sigir.paper",
+            "title": "全文提交截止",
+            "compact_title": "SIGIR 全文",
+            "at": null,
+            "date_label": "尚未采用官方日期",
+            "detail_label": "主会长文 · Full Papers Track",
+            "symbol": "paperplane.fill",
+            "historical_key": "paper_deadline",
+            "target_year": 2027
+          },
+          "claim": {
+            "value": null,
+            "status": "newly_announced",
+            "evidence": [
+              {
+                "source": "full-papers",
+                "snippet_sha256": "7fc8ad7270bb8d0367b193acd547fbaff74517c552a8b9aa86fa829881e0cfa5",
+                "quote": "Full paper submission: | January 21, 2027",
+                "highlights": [
+                  "January 21, 2027"
+                ]
+              },
+              {
+                "source": "important-dates",
+                "snippet_sha256": "eefa14d58d6be9eb06ca9ba5f710158c13e6882e3e852adb633b9eb8fbdcaea6",
+                "quote": "Time zone: Anywhere on Earth (AoE). All deadlines are 11:59 pm AoE unless otherwise stated in the track call.",
+                "highlights": [
+                  "11:59 pm AoE"
+                ]
+              }
+            ],
+            "note": "主会 Full Papers Track 全文截止为 1 月 21 日 23:59 AoE。投稿前须已提交摘要。",
+            "candidate": {
+              "value": "2027-01-21T23:59:00-12:00",
+              "status": "supported",
+              "evidence": [
+                {
+                  "source": "full-papers",
+                  "snippet_sha256": "7fc8ad7270bb8d0367b193acd547fbaff74517c552a8b9aa86fa829881e0cfa5",
+                  "quote": "Full paper submission: | January 21, 2027",
+                  "highlights": [
+                    "January 21, 2027"
+                  ]
+                },
+                {
+                  "source": "important-dates",
+                  "snippet_sha256": "eefa14d58d6be9eb06ca9ba5f710158c13e6882e3e852adb633b9eb8fbdcaea6",
+                  "quote": "Time zone: Anywhere on Earth (AoE). All deadlines are 11:59 pm AoE unless otherwise stated in the track call.",
+                  "highlights": [
+                    "11:59 pm AoE"
+                  ]
+                }
+              ],
+              "note": "主会 Full Papers Track 全文截止为 1 月 21 日 23:59 AoE。投稿前须已提交摘要。",
+              "display": {
+                "date_label": "2027 年 1 月 21 日 23:59 AoE",
+                "detail_label": "北京时间 1 月 22 日 19:59"
+              }
+            }
+          }
+        },
+        "after_sha256": "d7b840149b3f57849a380152a09892e5b7dc3e4f081142308390e1127be844f1",
+        "guard_sha256": "cd15bd66cd64b558748c1d2fc979ab7d14d28063137ac9ca67c17ba91f7e2e90",
+        "sha256": "450e1e4a990e581c5b4f81c081eda91ff6de698f419f8188a468caf1311b285e"
+      }
+    },
+    {
+      "target": "current/sigir.decision",
+      "action": "accept",
+      "reviewed_at": "2026-12-16T11:38:37Z",
+      "reason": "用户在本地对话中确认「全部通过」。主会长文录用通知为 4 月 5 日。官网未列出实际发信时刻。",
+      "previous_value": null,
+      "proposal": {
+        "value": "2027-04-05",
+        "status": "date_only",
+        "evidence": [
+          {
+            "source": "full-papers",
+            "snippet_sha256": "7fc8ad7270bb8d0367b193acd547fbaff74517c552a8b9aa86fa829881e0cfa5",
+            "quote": "Full paper notification: | April 5, 2027",
+            "highlights": [
+              "April 5, 2027"
+            ]
+          }
+        ],
+        "note": "主会长文录用通知为 4 月 5 日。官网未列出实际发信时刻。"
+      },
+      "proposal_sha256": "2ffe74fbab4deb582ee4ee34917fbca96f090676d2d3b3444a7a48663b806b7b",
+      "undo": {
+        "before": {
+          "record": {
+            "id": "sigir.decision",
+            "title": "最终结果公布",
+            "compact_title": "SIGIR 终审",
+            "at": null,
+            "date_label": "尚未采用官方日期",
+            "detail_label": "主会长文录用通知",
+            "symbol": "checkmark.seal.fill",
+            "historical_key": "final_decision",
+            "target_year": 2027
+          },
+          "claim": {
+            "value": null,
+            "status": "newly_announced",
+            "evidence": [
+              {
+                "source": "full-papers",
+                "snippet_sha256": "7fc8ad7270bb8d0367b193acd547fbaff74517c552a8b9aa86fa829881e0cfa5",
+                "quote": "Full paper notification: | April 5, 2027",
+                "highlights": [
+                  "April 5, 2027"
+                ]
+              }
+            ],
+            "note": "主会长文录用通知为 4 月 5 日。官网未列出实际发信时刻。",
+            "candidate": {
+              "value": "2027-04-05",
+              "status": "date_only",
+              "evidence": [
+                {
+                  "source": "full-papers",
+                  "snippet_sha256": "7fc8ad7270bb8d0367b193acd547fbaff74517c552a8b9aa86fa829881e0cfa5",
+                  "quote": "Full paper notification: | April 5, 2027",
+                  "highlights": [
+                    "April 5, 2027"
+                  ]
+                }
+              ],
+              "note": "主会长文录用通知为 4 月 5 日。官网未列出实际发信时刻。"
+            }
+          }
+        },
+        "after_sha256": "33f1fbe60a760505e5741819205f7c41a2093b11997589142ce4ff2bc547e84e",
+        "guard_sha256": "788e6fc3049237b0a480d9009b84b0ff91a3a1490fa010ea477d79dd8570a998",
+        "sha256": "570806bfdb99cf39222bbb4b57ce54b5c40fb2ff7ad1e760d88cec9e67e24256"
+      }
+    },
+    {
+      "target": "current/sigir.conference",
+      "action": "accept",
+      "reviewed_at": "2026-12-16T11:38:37Z",
+      "reason": "用户在本地对话中确认「全部通过」。当届官网列出的圣何塞完整会期为 7 月 19–24 日，OpenReview 也将当地 7 月 19 日记为起始日。按官网首页取首日，不将系统起始时间当作开幕式时刻。",
+      "previous_value": null,
+      "proposal": {
+        "value": "2027-07-19",
+        "status": "date_only",
+        "evidence": [
+          {
+            "source": "conference-site",
+            "snippet_sha256": "dbfbb7ad7e678ad15ded95a15af87e45fe0b6fa93d12d7a4f63e77ba721ed536",
+            "quote": "July 19-24, 2027 Signia by Hilton San Jose San Jose, California, USA",
+            "highlights": [
+              "July 19-24, 2027"
+            ]
+          },
+          {
+            "source": "openreview",
+            "snippet_sha256": "df70403d6afd99e169ae36ede85893a4271e8ab06f77e19409159e12f40a5b5e",
+            "quote": "{\"path\": \"/groups/0/content/start_date\", \"value\": 1816016400000}\nUTC: 2027-07-19T17:00:00+00:00",
+            "highlights": [
+              "2027-07-19T17:00:00+00:00"
+            ]
+          }
+        ],
+        "note": "当届官网列出的圣何塞完整会期为 7 月 19–24 日，OpenReview 也将当地 7 月 19 日记为起始日。按官网首页取首日，不将系统起始时间当作开幕式时刻。"
+      },
+      "proposal_sha256": "fb4d13f11d426c0558830e6787db39437a40dff464cebc6b0282dbb4aa4d377a",
+      "undo": {
+        "before": {
+          "record": {
+            "id": "sigir.conference",
+            "title": "会议开幕",
+            "compact_title": "SIGIR 开会",
+            "at": null,
+            "date_label": "尚未采用官方日期",
+            "detail_label": "美国 · 圣何塞",
+            "symbol": "building.columns.fill",
+            "historical_key": "conference_start",
+            "target_year": 2027
+          },
+          "claim": {
+            "value": null,
+            "status": "newly_announced",
+            "evidence": [
+              {
+                "source": "conference-site",
+                "snippet_sha256": "dbfbb7ad7e678ad15ded95a15af87e45fe0b6fa93d12d7a4f63e77ba721ed536",
+                "quote": "July 19-24, 2027 Signia by Hilton San Jose San Jose, California, USA",
+                "highlights": [
+                  "July 19-24, 2027"
+                ]
+              },
+              {
+                "source": "openreview",
+                "snippet_sha256": "df70403d6afd99e169ae36ede85893a4271e8ab06f77e19409159e12f40a5b5e",
+                "quote": "{\"path\": \"/groups/0/content/start_date\", \"value\": 1816016400000}\nUTC: 2027-07-19T17:00:00+00:00",
+                "highlights": [
+                  "2027-07-19T17:00:00+00:00"
+                ]
+              }
+            ],
+            "note": "当届官网列出的圣何塞完整会期为 7 月 19–24 日，OpenReview 也将当地 7 月 19 日记为起始日。按官网首页取首日，不将系统起始时间当作开幕式时刻。",
+            "candidate": {
+              "value": "2027-07-19",
+              "status": "date_only",
+              "evidence": [
+                {
+                  "source": "conference-site",
+                  "snippet_sha256": "dbfbb7ad7e678ad15ded95a15af87e45fe0b6fa93d12d7a4f63e77ba721ed536",
+                  "quote": "July 19-24, 2027 Signia by Hilton San Jose San Jose, California, USA",
+                  "highlights": [
+                    "July 19-24, 2027"
+                  ]
+                },
+                {
+                  "source": "openreview",
+                  "snippet_sha256": "df70403d6afd99e169ae36ede85893a4271e8ab06f77e19409159e12f40a5b5e",
+                  "quote": "{\"path\": \"/groups/0/content/start_date\", \"value\": 1816016400000}\nUTC: 2027-07-19T17:00:00+00:00",
+                  "highlights": [
+                    "2027-07-19T17:00:00+00:00"
+                  ]
+                }
+              ],
+              "note": "当届官网列出的圣何塞完整会期为 7 月 19–24 日，OpenReview 也将当地 7 月 19 日记为起始日。按官网首页取首日，不将系统起始时间当作开幕式时刻。"
+            }
+          }
+        },
+        "after_sha256": "e77b3ec44a213a6750bfd89894f66433331e6f4564a45e2aa9676602746501f8",
+        "guard_sha256": "101337fb18335b452f0d0a244118066ba2bda61f65cfcea56b0b717140e29ce3",
+        "sha256": "2328aa260d069684b4519c2b9487235681fbd11fff972046619ae015e675c1e5"
+      }
+    }
+  ]
+}

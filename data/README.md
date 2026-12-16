@@ -43,6 +43,7 @@ data/
 | `edition` | 该来源用于哪一届 |
 | `discover_links` | 是否记录页面指向 CFP、日期页或 OpenReview 的候选链接 |
 | `section_pattern` | 可选，筛选 HTML 章节标题的正则表达式 |
+| `next_page_slug` | 可选，从 Next.js 页面内嵌的 JSON 中按路径选择含 `page_name_component` 的正文，例如 SIGIR 2026 的 `/submissions/full-papers-track`；不运行网页脚本 |
 | `start_text` / `end_text` | 可选，精确定位正文块的起止文字；保存这一区间全部文字，找不到边界时失败 |
 | `allow_missing` | 仅用于尚未开放的未来页面，将 404/410 作为“尚不可访问”的基线 |
 | `allow_empty` | 允许已开放但尚未提供日期的 JSON 来源为空 |

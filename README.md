@@ -2,7 +2,7 @@
 
 一个原生 macOS 菜单栏 App，用于跟踪学术会议的投稿、评审、作者回复、最终结果和会期倒计时。
 
-支持 WWW、ACL、ICLR、ACM MM、ICASSP、ICME、NeurIPS、ICML、CHI、EMNLP、KDD 和 AAAI。
+支持 WWW、ACL、ICLR、ACM MM、ICASSP、ICME、NeurIPS、ICML、CHI、EMNLP、KDD、AAAI 和 SIGIR。
 
 ## 功能
 

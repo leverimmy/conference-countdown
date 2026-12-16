@@ -99,6 +99,9 @@ class PageText(HTMLParser):
             if tag not in VOID_TAGS:
                 self.ignored.append(tag)
             return
+        # Site-wide cookie/consent classes on the root are not banners.
+        if tag in {"html", "body"}:
+            return
         marker = " ".join(attributes.get(key) or "" for key in ("id", "class"))
         if tag in IGNORED or re.search(r"countdown|count-down|time-remaining|cookie|consent", marker, re.I):
             self.flush()
@@ -146,6 +149,24 @@ class PageText(HTMLParser):
             self.anchor_text.append(data)
         if not self.ignored:
             self.parts.append(data)
+
+
+def next_page_blocks(html: str, slug: str) -> list[dict[str, str]]:
+    """Read the selected CMS page from Next.js JSON chunks without executing JavaScript."""
+    chunks = re.findall(r'self\.__next_f\.push\((\[1,.*?\])\)</script>', html, re.S)
+    stream = "".join(json.loads(chunk)[1] for chunk in chunks)
+    decoder = json.JSONDecoder()
+    for match in re.finditer(r'\{"page_name":', stream):
+        page, _ = decoder.raw_decode(stream, match.start())
+        if page.get("slug") != slug:
+            continue
+        return [
+            {"section": block.get("block_heading") or page["page_name"], "text": normalize_text(line)}
+            for block in page["page_name_component"]
+            for line in (block.get("text_block") or "").splitlines()
+            if line.strip() and not re.fullmatch(r"\$[0-9a-f]+", line)
+        ]
+    raise ValueError(f"embedded page not found: {slug}")
 
 
 def contextual_snippets(blocks: list[dict[str, str]], section_pattern: str | None = None) -> list[dict]:
@@ -252,10 +273,11 @@ def observe(source: dict) -> dict:
         snippets = contextual_snippets([{"section": "PDF", "text": line} for line in lines if line])
     else:
         page = PageText()
-        page.feed(payload.decode("utf-8", errors="replace"))
+        html = payload.decode("utf-8", errors="replace")
+        page.feed(html)
         page.close()
         page.flush()
-        blocks = page.blocks
+        blocks = next_page_blocks(html, source["next_page_slug"]) if source.get("next_page_slug") else page.blocks
         if source.get("start_text"):
             start = next((index for index, block in enumerate(blocks) if block["text"] == source["start_text"]), None)
             if start is None:
@@ -276,7 +298,7 @@ def observe(source: dict) -> dict:
                         and SOURCE_LINK.search(link["title"] + " " + url)):
                     discovered[url] = {"url": url, "title": link["title"]}
             links = [discovered[url] for url in sorted(discovered)]
-        if not page.blocks:
+        if not blocks:
             raise ValueError("no readable HTML body; the page may require JavaScript or block requests")
     if status == 200 and not snippets and not source.get("allow_empty", False):
         raise ValueError("no contextual date evidence extracted; inspect the page/extraction rule")

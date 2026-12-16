@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "last_verified": "2026-12-16",
+  "id": "sigir",
+  "records": [
+    {
+      "year": 2022,
+      "abstract_deadline": "2022-01-21",
+      "paper_deadline": "2022-01-28",
+      "final_decision": "2022-03-31",
+      "conference_start": "2022-07-11",
+      "conference_end": "2022-07-15",
+      "source": "https://sigir.org/sigir2022/call-for-papers/"
+    },
+    {
+      "year": 2023,
+      "abstract_deadline": "2023-01-24",
+      "paper_deadline": "2023-01-31",
+      "final_decision": "2023-04-04",
+      "conference_start": "2023-07-23",
+      "conference_end": "2023-07-27",
+      "source": "https://sigir.org/sigir2023/submit/call-for-full-papers/"
+    },
+    {
+      "year": 2024,
+      "abstract_deadline": "2024-01-18",
+      "paper_deadline": "2024-01-25",
+      "final_decision": "2024-03-25",
+      "conference_start": "2024-07-14",
+      "conference_end": "2024-07-18",
+      "source": "https://sigir-2024.github.io/call_for_papers.html"
+    },
+    {
+      "year": 2025,
+      "abstract_deadline": "2025-01-16",
+      "paper_deadline": "2025-01-23",
+      "final_decision": "2025-04-04",
+      "conference_start": "2025-07-13",
+      "conference_end": "2025-07-18",
+      "source": "https://sigir2025.dei.unipd.it/call-full-papers.html"
+    },
+    {
+      "year": 2026,
+      "abstract_deadline": "2026-01-15",
+      "paper_deadline": "2026-01-22",
+      "final_decision": "2026-04-02",
+      "conference_start": "2026-07-20",
+      "conference_end": "2026-07-24",
+      "source": "https://sigir2026.org/en-AU/pages/submissions/full-papers-track"
+    }
+  ]
+}
