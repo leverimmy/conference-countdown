@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_verified": "2026-10-16",
+  "last_verified": "2026-12-19",
   "id": "www",
   "edition": 2027,
   "name": "WWW 2027",
@@ -42,9 +42,9 @@
       "id": "www.rebuttal",
       "title": "作者回复截止",
       "compact_title": "WWW 回复",
-      "at": "2026-12-20T23:59:59-12:00",
-      "date_label": "2026 年 12 月 20 日 23:59:59 AoE",
-      "detail_label": "北京时间 2026 年 12 月 21 日 19:59:59",
+      "at": "2026-12-20T23:59:00-12:00",
+      "date_label": "2026 年 12 月 20 日 23:59:00 AoE",
+      "detail_label": "北京时间 2026 年 12 月 21 日 19:59:00",
       "symbol": "bubble.left.and.bubble.right.fill"
     },
     {

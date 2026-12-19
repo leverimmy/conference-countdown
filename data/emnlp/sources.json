@@ -17,6 +17,20 @@
       "discover_links": false
     },
     {
+      "id": "conference-site",
+      "url": "https://2027.emnlp.org/",
+      "kind": "html",
+      "edition": 2027,
+      "discover_links": true
+    },
+    {
+      "id": "main-papers",
+      "url": "https://2027.emnlp.org/calls/main_conference_papers/",
+      "kind": "html",
+      "edition": 2027,
+      "discover_links": false
+    },
+    {
       "id": "history-2022",
       "url": "https://2022.emnlp.org/calls/main_conference_papers/",
       "kind": "html",

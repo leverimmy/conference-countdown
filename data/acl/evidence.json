@@ -25,7 +25,7 @@
       "url": "https://2027.aclweb.org/",
       "final_url": "https://2027.aclweb.org/",
       "status": 200,
-      "retrieved_at": "2026-11-04T01:19:58Z",
+      "retrieved_at": "2026-12-19T04:13:08Z",
       "snippets": [
         {
           "section": "The 65th Annual Meeting of the Association for Computational Linguistics",
@@ -39,18 +39,18 @@
         },
         {
           "section": "News",
-          "text": "News\nSeptember 29, 2026 | The first call for main conference papers is published.\nJuly 3, 2026 | The official ACL 2027 website is launched.",
-          "sha256": "d0b032e77f985ed9a8c6518d3a634261ffe940d4afea6e8a230181651c763d8e"
+          "text": "News\nDecember 10, 2026 | The second call for main conference papers is published.\nDecember 4, 2026 | The list of co-located workshops and conferences is out.\nSeptember 29, 2026 | The first call for main conference papers is published.\nJuly 3, 2026 | The official ACL 2027 website is launched.",
+          "sha256": "a82325c418197fada73a933047b894175f87910ba0019d0ca99a42acd0102a47"
         },
         {
           "section": "Important Dates",
-          "text": "Important Dates\nARR submission deadline | January 4, 2027\nCommitment deadline | TBA\nNotification of acceptance | TBA\nCamera-ready deadline | TBA\nTutorials | August 17, 2027\nWorkshops | August 18–19, 2027\nMain Conference | August 20–22, 2027",
-          "sha256": "183b9394a8e5093c8f0dac84e70eb76881b35d12f23b21c084be6c973adc764e"
+          "text": "Important Dates\nARR submission deadline | January 4, 2027\nReviewer registration deadline | January 6, 2027\nAuthor response period | February 14-18, 2027\nARR reviews & meta-reviews available | March 9, 2027\nCommitment deadline | March 15, 2027\nNotification of acceptance | May 7, 2027\nWithdrawal deadline | May 21, 2027",
+          "sha256": "17a01ae49b844083d9e351eddc3d7641116bab1d59cc8660f9441f0fb3dc6077"
         },
         {
           "section": "Important Dates",
-          "text": "All deadlines are 11.59 pm UTC -12h (anywhere on earth).",
-          "sha256": "9fd5b6455eeb901ba57fc19e20ad5a7a173183dbc52046ef229bd2c39e251135"
+          "text": "Camera-ready deadline | May 21, 2027\nTutorials | August 17, 2027\nCo-located workshops and conferences | August 18–19, 2027\nMain Conference | August 20–22, 2027\nAll deadlines are 11.59 pm UTC -12h (anywhere on earth).",
+          "sha256": "680ce9af133d30d8b7503ff6fad67f42dd8e762aed30a459a9d550396c4d07cf"
         }
       ],
       "links": [
@@ -59,7 +59,7 @@
           "title": "call for main conference papers"
         }
       ],
-      "sha256": "7dec3b2aaaa8435eba7a2b27941511e9e0772a6d2d1feb1f5695baca163b5ad1"
+      "sha256": "cd316a25b402b49bc73cbf58253769213a89a7a4a4f1c60a7b0ae208411a3088"
     },
     "history-2022": {
       "extractor": "date-context-v1",
@@ -257,21 +257,21 @@
       "url": "https://aclrollingreview.org/dates",
       "final_url": "https://aclrollingreview.org/dates",
       "status": 200,
-      "retrieved_at": "2026-11-04T01:19:58Z",
+      "retrieved_at": "2026-12-19T04:13:09Z",
       "snippets": [
         {
           "section": "Reviewing Schedule",
-          "text": "Cycle | Submission | Reviewer registration | Reviews due | Author Response | Meta-reviews release date | Cycle End\nMarch 2026 | March 16 | March 18 | April 20 | April 28-May 4 | May 21 | May 24\nMay 2026 | May 25 | May 27 | July 2 | July 8-July 14 | July 30 | August 2\nAugust 2026 | August 3 | August 5 | September 7 | September 14-September 24* | October 8 | October 11\nOctober 2026 | October 12 | October 14 | November 16 | November 24-November 30 | December 17 | December 20\nNote that in addition to submission and author response dates, the following action points are now listed, as non-compliance may result in desk rejection or sanctions:",
-          "sha256": "5b721da42665d32086762326363a67bca81a14c138b453fa6b1daa7c08c668ce"
+          "text": "Cycle | Submission | Reviewer registration | Reviews due | Author Response | Meta-reviews release date | Cycle End\nMarch 2026 | March 16 | March 18 | April 20 | April 28-May 4 | May 21 | May 24\nMay 2026 | May 25 | May 27 | July 2 | July 8-July 14 | July 30 | August 2\nAugust 2026 | August 3 | August 5 | September 7 | September 14-September 24* | October 8 | October 11\nOctober 2026 | October 12 | October 14 | November 16 | November 24-November 30 | December 17 | December 20\nJanuary 2027 | January 4 | January 6 | February 6 | February 14-February 18 | March 9 | March 12\nNote that in addition to submission and author response dates, the following action points are now listed, as non-compliance may result in desk rejection or sanctions:",
+          "sha256": "14fc06932744a3a3fa836f658253dcd59a65ca3e7a1485ea0974eaba618b7e6b"
         },
         {
           "section": "Submission to Participating Venues",
-          "text": "Venue | Final ARR Submission Date | Commitment Date\nEMNLP 2026 | May 25, 2026 | August 2, 2026\nAACL 2026 | May 25, 2026 | August 2, 2026\nEACL 2027 | August 3, 2026 | October 11, 2026\nNAACL 2027 | October 12, 2026 | December 23, 2026\nCOLING 2027 | October 12, 2026 | December 23, 2026\nACL 2027 | January, 2027",
-          "sha256": "19cb75fcbdb38a9f6718775bfbffefb2d01070a16e867c1ec799c0b8211a9635"
+          "text": "Venue | Final ARR Submission Date | Commitment Date\nEMNLP 2026 | May 25, 2026 | August 2, 2026\nAACL 2026 | May 25, 2026 | August 2, 2026\nEACL 2027 | August 3, 2026 | October 11, 2026\nNAACL 2027 | October 12, 2026 | December 23, 2026\nCOLING 2027 | October 12, 2026 | December 23, 2026\nACL 2027 | January 4, 2027 | March 15, 2027",
+          "sha256": "126a6e37bd1a51e523148fe93fcd0a8cbb91192c0ebf98a79c7c237bdd9cfc68"
         }
       ],
       "links": [],
-      "sha256": "eb3c0c8862517e2df453d07beb487f0177e6a60a413de2f46e00130c0ec3dabf"
+      "sha256": "cd32867a33e51b6d15920493142cbf0adc37aace95d1ff51f4c524c5c886547a"
     },
     "main-papers": {
       "extractor": "date-context-v1",
@@ -279,16 +279,21 @@
       "url": "https://2027.aclweb.org/calls/main/",
       "final_url": "https://2027.aclweb.org/calls/main/",
       "status": 200,
-      "retrieved_at": "2026-11-04T01:19:58Z",
+      "retrieved_at": "2026-12-19T04:13:09Z",
       "snippets": [
         {
           "section": "Important Dates",
-          "text": "Event | Date\nARR submission deadline (long & short papers) | Jan 4, 2027\nNotification of acceptance (long & short papers) | TBD\nMain Conference | August 20-22, 2027\nWorkshops | August 18-19, 2027\nTutorials | August 17, 2027\nNote: All deadlines are 11:59PM UTC-12:00 (“anywhere on Earth”).",
-          "sha256": "b5f53545da527c8c4fcc8e0296a977d34cc81c80845128c9431f03af5c7f040f"
+          "text": "Event | Date\nARR submission deadline (long & short papers) | Jan 4, 2027\nReviewer registration deadline for ALL authors | Jan 6, 2027\nAuthor response period | Feb 14-18, 2027\nARR reviews & meta-reviews available to authors of January cycle | Mar 9, 2027\nCommitment deadline for ACL 2027 | Mar 15, 2027\nNotification of acceptance (long & short papers) | May 7, 2027\nWithdrawal deadline | May 21, 2027",
+          "sha256": "9c09dd6f8b08f27c3b43abfabac7e7c0339093140d7e0e171b4372778aa10aba"
+        },
+        {
+          "section": "Important Dates",
+          "text": "Camera-ready deadline | May 21, 2027\nTutorials | Aug 17, 2027\nCo-located workshops and conferences | Aug 18-19, 2027\nMain Conference | Aug 20-22, 2027\nNote: All deadlines are 11:59PM UTC-12:00 (“anywhere on Earth”).",
+          "sha256": "f90daab003c14cecfc7eeb28d5873e3699d47acac7d7c7835813ae68787c2652"
         }
       ],
       "links": [],
-      "sha256": "a984eb4ecdec600f1c338acc914e587540903cf7f82137405e78b78928baaa4b"
+      "sha256": "d144a69bad2c4f91e284d66a51786f5f3197cf62fccbde680c39144f29cbdbac"
     },
     "first-call": {
       "extractor": "date-context-v1",
@@ -306,115 +311,181 @@
       ],
       "links": [],
       "sha256": "292ae9dc61e0569c946abbf3abb304a08c76e72348f6402208eee3ac74ef7358"
+    },
+    "arr-openreview": {
+      "extractor": "date-context-v1",
+      "config_sha256": "5f4e9eb90a4fa2de08dfd46615938adfb12467196f97bfad50cd24d2ea92672d",
+      "url": "https://api2.openreview.net/groups?id=aclweb.org/ACL/ARR/2027/January",
+      "final_url": "https://api2.openreview.net/groups?id=aclweb.org/ACL/ARR/2027/January",
+      "status": 200,
+      "retrieved_at": "2026-12-19T04:16:50Z",
+      "snippets": [
+        {
+          "section": "/groups/0/cdate",
+          "text": "{\"path\": \"/groups/0/cdate\", \"value\": 1797274069106}\nUTC: 2026-12-14T18:47:49.106000+00:00",
+          "sha256": "df753073de10f92f759a6abd32693db7b0a286e6f5b555cc2dd66ed2372600b5"
+        },
+        {
+          "section": "/groups/0/content/date",
+          "text": "{\"path\": \"/groups/0/content/date\", \"value\": \"Submission Start: Dec 23 2026 11:59AM UTC-0, Submission Deadline: Jan 05 2027 11:59AM UTC-0\"}",
+          "sha256": "c88db55ac182182cd7f235f748e6820929d078ee111544d09fc0554154d18738"
+        },
+        {
+          "section": "/groups/0/content/start_date",
+          "text": "{\"path\": \"/groups/0/content/start_date\", \"value\": \"Dec 23 2026\"}",
+          "sha256": "326b159598dc589f57c5334aac84b09fca8e06b2dbec232bb9c4a8aa4999295f"
+        },
+        {
+          "section": "/groups/0/mdate",
+          "text": "{\"path\": \"/groups/0/mdate\", \"value\": 1797335657576}\nUTC: 2026-12-15T11:54:17.576000+00:00",
+          "sha256": "5c4fe286bc78f09cb9b0484220582ff9ce67c825ba0ce0da8d0b6465b4fd9ab9"
+        },
+        {
+          "section": "/groups/0/tcdate",
+          "text": "{\"path\": \"/groups/0/tcdate\", \"value\": 1797274069106}\nUTC: 2026-12-14T18:47:49.106000+00:00",
+          "sha256": "802aee73b7e81629286ffcd5990447e1cd3ca232638a49c3756e852e88b79645"
+        },
+        {
+          "section": "/groups/0/tmdate",
+          "text": "{\"path\": \"/groups/0/tmdate\", \"value\": 1797335657576}\nUTC: 2026-12-15T11:54:17.576000+00:00",
+          "sha256": "51a83895c55c1ea9bff0f2a52628b178aabeefb5a16d457a97e5a1a20cd451ce"
+        }
+      ],
+      "links": [],
+      "sha256": "a5cea44116adbe9ea3bc03a8ad2dc554cf309d46ff2341e91133dc8e27ef24d4"
     }
   },
   "claims": {
     "current/acl.arr": {
-      "value": "2027-01-04T23:59:59-12:00",
-      "status": "date_only",
+      "value": "2027-01-04T23:59:00-12:00",
+      "status": "supported",
       "evidence": [
         {
           "source": "main-papers",
-          "snippet_sha256": "b5f53545da527c8c4fcc8e0296a977d34cc81c80845128c9431f03af5c7f040f",
+          "snippet_sha256": "9c09dd6f8b08f27c3b43abfabac7e7c0339093140d7e0e171b4372778aa10aba",
           "quote": "ARR submission deadline (long & short papers) | Jan 4, 2027",
           "highlights": [
             "Jan 4, 2027"
           ]
         },
         {
-          "source": "conference-site",
-          "snippet_sha256": "183b9394a8e5093c8f0dac84e70eb76881b35d12f23b21c084be6c973adc764e",
-          "quote": "ARR submission deadline | January 4, 2027",
+          "source": "main-papers",
+          "snippet_sha256": "f90daab003c14cecfc7eeb28d5873e3699d47acac7d7c7835813ae68787c2652",
+          "quote": "Note: All deadlines are 11:59PM UTC-12:00 (“anywhere on Earth”).",
           "highlights": [
-            "January 4, 2027"
-          ]
-        },
-        {
-          "source": "first-call",
-          "snippet_sha256": "004a3db6a7b7b3cb8ae2e517285f65bd0df15b7d98648a7b8feebc86b843af28",
-          "quote": "* ARR submission deadline: 4 January 2027",
-          "highlights": [
-            "4 January 2027"
+            "11:59PM UTC-12:00"
           ]
         }
       ],
-      "note": "2026-10-08 核对：官网主会 CFP、Important Dates 及 10 月 6 日 ACL Member Portal 发布的首轮主会 CFP 均明确 ARR 投稿截止为 2027-01-04，与现有记录一致；ARR Dates and Venues 仍只列 January, 2027，与该日不冲突。 时刻按默认 23:59:59 AoE（UTC−12）计时。"
+      "note": "用户在本地对话中确认「审核均批准」。ACL 主会 CFP 明确截止时刻为 23:59 AoE，较原默认时间早 59 秒。ARR 一月轮次的投稿截止是北京时间 1 月 5 日 19:59。"
     },
     "current/acl.review": {
-      "value": null,
-      "status": "predicted",
+      "value": "2027-02-14T23:59:59-12:00",
+      "status": "date_only",
       "evidence": [
         {
           "source": "main-papers",
-          "snippet_sha256": "b5f53545da527c8c4fcc8e0296a977d34cc81c80845128c9431f03af5c7f040f"
+          "snippet_sha256": "9c09dd6f8b08f27c3b43abfabac7e7c0339093140d7e0e171b4372778aa10aba",
+          "quote": "Author response period | Feb 14-18, 2027",
+          "highlights": [
+            "Feb 14"
+          ]
         },
         {
           "source": "arr-dates",
-          "snippet_sha256": "5b721da42665d32086762326363a67bca81a14c138b453fa6b1daa7c08c668ce"
+          "snippet_sha256": "14fc06932744a3a3fa836f658253dcd59a65ca3e7a1485ea0974eaba618b7e6b",
+          "quote": "January 2027 | January 4 | January 6 | February 6 | February 14-February 18 | March 9 | March 12",
+          "highlights": [
+            "February 14"
+          ]
         }
       ],
-      "note": "2026-10-08 核对：官网及 ACL Member Portal 的主会 CFP 明确 ARR 投稿截止为 2027-01-04，但未列出该轮作者回复窗口；ARR Reviewing Schedule 仍只列至 2026 年 10 月轮次。保留预测，不套用其他轮次或 Workshop 的日程。"
+      "note": "用户在本地对话中确认「审核均批准」。一月轮次作者回复窗口从 2 月 14 日开始，按此记为初审意见公布。2 月 6 日为审稿人内部截止，3 月 9 日才公布汇总评审。未公布窗口开始时刻。 时刻按默认 23:59:59 AoE（UTC−12）计时。"
     },
     "current/acl.rebuttal": {
-      "value": null,
-      "status": "predicted",
+      "value": "2027-02-18T23:59:00-12:00",
+      "status": "supported",
       "evidence": [
         {
           "source": "main-papers",
-          "snippet_sha256": "b5f53545da527c8c4fcc8e0296a977d34cc81c80845128c9431f03af5c7f040f"
+          "snippet_sha256": "9c09dd6f8b08f27c3b43abfabac7e7c0339093140d7e0e171b4372778aa10aba",
+          "quote": "Author response period | Feb 14-18, 2027",
+          "highlights": [
+            "18, 2027"
+          ]
         },
         {
           "source": "arr-dates",
-          "snippet_sha256": "5b721da42665d32086762326363a67bca81a14c138b453fa6b1daa7c08c668ce"
+          "snippet_sha256": "14fc06932744a3a3fa836f658253dcd59a65ca3e7a1485ea0974eaba618b7e6b",
+          "quote": "January 2027 | January 4 | January 6 | February 6 | February 14-February 18 | March 9 | March 12",
+          "highlights": [
+            "February 18"
+          ]
+        },
+        {
+          "source": "main-papers",
+          "snippet_sha256": "f90daab003c14cecfc7eeb28d5873e3699d47acac7d7c7835813ae68787c2652",
+          "quote": "Note: All deadlines are 11:59PM UTC-12:00 (“anywhere on Earth”).",
+          "highlights": [
+            "11:59PM UTC-12:00"
+          ]
         }
       ],
-      "note": "2026-10-08 核对：官网及 ACL Member Portal 的主会 CFP 明确 ARR 投稿截止为 2027-01-04，但未列出该轮作者回复窗口；ARR Reviewing Schedule 仍只列至 2026 年 10 月轮次。保留预测，不套用其他轮次或 Workshop 的日程。"
+      "note": "用户在本地对话中确认「审核均批准」。一月轮次作者回复截止为 2 月 18 日 23:59 AoE，即北京时间 2 月 19 日 19:59。"
     },
     "current/acl.commitment": {
-      "value": null,
-      "status": "predicted",
+      "value": "2027-03-15T23:59:00-12:00",
+      "status": "supported",
       "evidence": [
         {
-          "source": "conference-site",
-          "snippet_sha256": "183b9394a8e5093c8f0dac84e70eb76881b35d12f23b21c084be6c973adc764e",
-          "quote": "Commitment deadline | TBA",
+          "source": "main-papers",
+          "snippet_sha256": "9c09dd6f8b08f27c3b43abfabac7e7c0339093140d7e0e171b4372778aa10aba",
+          "quote": "Commitment deadline for ACL 2027 | Mar 15, 2027",
           "highlights": [
-            "TBA"
+            "Mar 15, 2027"
           ]
         },
         {
-          "source": "first-call",
-          "snippet_sha256": "004a3db6a7b7b3cb8ae2e517285f65bd0df15b7d98648a7b8feebc86b843af28",
-          "quote": "* ACL commitment deadline: TBD",
+          "source": "arr-dates",
+          "snippet_sha256": "126a6e37bd1a51e523148fe93fcd0a8cbb91192c0ebf98a79c7c237bdd9cfc68",
+          "quote": "ACL 2027 | January 4, 2027 | March 15, 2027",
           "highlights": [
-            "TBD"
+            "March 15, 2027"
+          ]
+        },
+        {
+          "source": "main-papers",
+          "snippet_sha256": "f90daab003c14cecfc7eeb28d5873e3699d47acac7d7c7835813ae68787c2652",
+          "quote": "Note: All deadlines are 11:59PM UTC-12:00 (“anywhere on Earth”).",
+          "highlights": [
+            "11:59PM UTC-12:00"
           ]
         }
       ],
-      "note": "2026-10-02 核对：官网该事件仍为 TBA，保留预测；不将已公布的 ARR 投稿截止或 Workshop 日程套用于此事件。"
+      "note": "用户在本地对话中确认「审核均批准」。ACL 主会与 ARR 会场表均确认 Commitment 截止为 3 月 15 日，按主会 CFP 的 23:59 AoE 提醒。"
     },
     "current/acl.decision": {
-      "value": null,
-      "status": "predicted",
+      "value": "2027-05-07T23:59:59-12:00",
+      "status": "date_only",
       "evidence": [
         {
-          "source": "conference-site",
-          "snippet_sha256": "183b9394a8e5093c8f0dac84e70eb76881b35d12f23b21c084be6c973adc764e",
-          "quote": "Notification of acceptance | TBA",
+          "source": "main-papers",
+          "snippet_sha256": "9c09dd6f8b08f27c3b43abfabac7e7c0339093140d7e0e171b4372778aa10aba",
+          "quote": "Notification of acceptance (long & short papers) | May 7, 2027",
           "highlights": [
-            "TBA"
+            "May 7, 2027"
           ]
         },
         {
-          "source": "first-call",
-          "snippet_sha256": "004a3db6a7b7b3cb8ae2e517285f65bd0df15b7d98648a7b8feebc86b843af28",
-          "quote": "* Notification of acceptance: TBD",
+          "source": "conference-site",
+          "snippet_sha256": "17a01ae49b844083d9e351eddc3d7641116bab1d59cc8660f9441f0fb3dc6077",
+          "quote": "Notification of acceptance | May 7, 2027",
           "highlights": [
-            "TBD"
+            "May 7, 2027"
           ]
         }
       ],
-      "note": "2026-10-02 核对：官网该事件仍为 TBA，保留预测；不将已公布的 ARR 投稿截止或 Workshop 日程套用于此事件。"
+      "note": "用户在本地对话中确认「审核均批准」。ACL 主会长短文录用通知为 5 月 7 日。官网的统一截止时刻不代表实际发信时刻。 时刻按默认 23:59:59 AoE（UTC−12）计时。"
     },
     "current/acl.conference": {
       "value": "2027-08-17T00:00:00+09:00",
@@ -766,6 +837,52 @@
         }
       ],
       "note": "对应该届会期边界，包含页面列出的教程、研讨会或 Expo，并非单独一场报告的时间。"
+    },
+    "current/acl.registration": {
+      "value": "2027-01-06T23:59:00-12:00",
+      "status": "supported",
+      "note": "用户在本地对话中确认「审核均批准」。主会 CFP 将所有作者的审稿注册截止列为 1 月 6 日。与 ARR 投稿截止、审稿人提交评审的日期不同。",
+      "evidence": [
+        {
+          "source": "main-papers",
+          "snippet_sha256": "9c09dd6f8b08f27c3b43abfabac7e7c0339093140d7e0e171b4372778aa10aba",
+          "quote": "Reviewer registration deadline for ALL authors | Jan 6, 2027",
+          "highlights": [
+            "Jan 6, 2027"
+          ]
+        },
+        {
+          "source": "main-papers",
+          "snippet_sha256": "f90daab003c14cecfc7eeb28d5873e3699d47acac7d7c7835813ae68787c2652",
+          "quote": "Note: All deadlines are 11:59PM UTC-12:00 (“anywhere on Earth”).",
+          "highlights": [
+            "11:59PM UTC-12:00"
+          ]
+        }
+      ]
+    },
+    "current/acl.meta": {
+      "value": "2027-03-09T23:59:59-12:00",
+      "status": "date_only",
+      "note": "用户在本地对话中确认「审核均批准」。一月轮次作者可查看 ARR 汇总评审的日期，不是首次回复起点，也不是 ACL 录用通知。未列具体时刻。 时刻按默认 23:59:59 AoE（UTC−12）计时。",
+      "evidence": [
+        {
+          "source": "main-papers",
+          "snippet_sha256": "9c09dd6f8b08f27c3b43abfabac7e7c0339093140d7e0e171b4372778aa10aba",
+          "quote": "ARR reviews & meta-reviews available to authors of January cycle | Mar 9, 2027",
+          "highlights": [
+            "Mar 9, 2027"
+          ]
+        },
+        {
+          "source": "arr-dates",
+          "snippet_sha256": "14fc06932744a3a3fa836f658253dcd59a65ca3e7a1485ea0974eaba618b7e6b",
+          "quote": "January 2027 | January 4 | January 6 | February 6 | February 14-February 18 | March 9 | March 12",
+          "highlights": [
+            "March 9"
+          ]
+        }
+      ]
     }
   },
   "decisions": [
@@ -862,6 +979,800 @@
         "after_sha256": "483a2f71ba93767a094ea7c9116a51cd981de3486d6ba2393eb32154d3bbfdf9",
         "guard_sha256": "5ea5340bf407b529ba5abf9096987a7b4057327d6a993ebb3a3eee77549b3768",
         "sha256": "15443afb3c482970131c6375b1b5b31a58a7b6173101deb751877d9798bb62ba"
+      }
+    },
+    {
+      "target": "source/arr-openreview",
+      "action": "accept",
+      "reviewed_at": "2026-12-19T04:29:17Z",
+      "reason": "用户在本地对话中确认「审核均批准」。本轮新增的官方来源。",
+      "proposal": {
+        "id": "arr-openreview",
+        "url": "https://api2.openreview.net/groups?id=aclweb.org/ACL/ARR/2027/January",
+        "kind": "json",
+        "edition": 2027,
+        "discover_links": false,
+        "candidate": true
+      },
+      "proposal_sha256": "2bcf4e2bed7c046e0a77dc36a65fc7b0176483842c43c5c783ed295baf7c3b9e",
+      "undo": {
+        "before": {
+          "config": {
+            "id": "arr-openreview",
+            "url": "https://api2.openreview.net/groups?id=aclweb.org/ACL/ARR/2027/January",
+            "kind": "json",
+            "edition": 2027,
+            "discover_links": false,
+            "candidate": true
+          },
+          "index": 5,
+          "snapshot": {
+            "extractor": "date-context-v1",
+            "config_sha256": "5f4e9eb90a4fa2de08dfd46615938adfb12467196f97bfad50cd24d2ea92672d",
+            "url": "https://api2.openreview.net/groups?id=aclweb.org/ACL/ARR/2027/January",
+            "final_url": "https://api2.openreview.net/groups?id=aclweb.org/ACL/ARR/2027/January",
+            "status": 200,
+            "retrieved_at": "2026-12-19T04:16:50Z",
+            "snippets": [
+              {
+                "section": "/groups/0/cdate",
+                "text": "{\"path\": \"/groups/0/cdate\", \"value\": 1797274069106}\nUTC: 2026-12-14T18:47:49.106000+00:00",
+                "sha256": "df753073de10f92f759a6abd32693db7b0a286e6f5b555cc2dd66ed2372600b5"
+              },
+              {
+                "section": "/groups/0/content/date",
+                "text": "{\"path\": \"/groups/0/content/date\", \"value\": \"Submission Start: Dec 23 2026 11:59AM UTC-0, Submission Deadline: Jan 05 2027 11:59AM UTC-0\"}",
+                "sha256": "c88db55ac182182cd7f235f748e6820929d078ee111544d09fc0554154d18738"
+              },
+              {
+                "section": "/groups/0/content/start_date",
+                "text": "{\"path\": \"/groups/0/content/start_date\", \"value\": \"Dec 23 2026\"}",
+                "sha256": "326b159598dc589f57c5334aac84b09fca8e06b2dbec232bb9c4a8aa4999295f"
+              },
+              {
+                "section": "/groups/0/mdate",
+                "text": "{\"path\": \"/groups/0/mdate\", \"value\": 1797335657576}\nUTC: 2026-12-15T11:54:17.576000+00:00",
+                "sha256": "5c4fe286bc78f09cb9b0484220582ff9ce67c825ba0ce0da8d0b6465b4fd9ab9"
+              },
+              {
+                "section": "/groups/0/tcdate",
+                "text": "{\"path\": \"/groups/0/tcdate\", \"value\": 1797274069106}\nUTC: 2026-12-14T18:47:49.106000+00:00",
+                "sha256": "802aee73b7e81629286ffcd5990447e1cd3ca232638a49c3756e852e88b79645"
+              },
+              {
+                "section": "/groups/0/tmdate",
+                "text": "{\"path\": \"/groups/0/tmdate\", \"value\": 1797335657576}\nUTC: 2026-12-15T11:54:17.576000+00:00",
+                "sha256": "51a83895c55c1ea9bff0f2a52628b178aabeefb5a16d457a97e5a1a20cd451ce"
+              }
+            ],
+            "links": [],
+            "sha256": "a5cea44116adbe9ea3bc03a8ad2dc554cf309d46ff2341e91133dc8e27ef24d4"
+          }
+        },
+        "after_sha256": "813c1b8cb5fa18a3cfd7f71769d0477d60ac739d60a905c7bae2fe4cbf16fd22",
+        "guard_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "sha256": "06fdeaa35e08adf6a29778c45a42cead7197a8e069e839127a79d639096d9962"
+      }
+    },
+    {
+      "target": "current/acl.arr",
+      "action": "accept",
+      "reviewed_at": "2026-12-19T04:29:17Z",
+      "reason": "用户在本地对话中确认「审核均批准」。ACL 主会 CFP 明确截止时刻为 23:59 AoE，较原默认时间早 59 秒。ARR 一月轮次的投稿截止是北京时间 1 月 5 日 19:59。",
+      "previous_value": "2027-01-04T23:59:59-12:00",
+      "proposal": {
+        "value": "2027-01-04T23:59:00-12:00",
+        "status": "supported",
+        "evidence": [
+          {
+            "source": "main-papers",
+            "snippet_sha256": "9c09dd6f8b08f27c3b43abfabac7e7c0339093140d7e0e171b4372778aa10aba",
+            "quote": "ARR submission deadline (long & short papers) | Jan 4, 2027",
+            "highlights": [
+              "Jan 4, 2027"
+            ]
+          },
+          {
+            "source": "main-papers",
+            "snippet_sha256": "f90daab003c14cecfc7eeb28d5873e3699d47acac7d7c7835813ae68787c2652",
+            "quote": "Note: All deadlines are 11:59PM UTC-12:00 (“anywhere on Earth”).",
+            "highlights": [
+              "11:59PM UTC-12:00"
+            ]
+          }
+        ],
+        "note": "ACL 主会 CFP 明确截止时刻为 23:59 AoE，较原默认时间早 59 秒。ARR 一月轮次的投稿截止是北京时间 1 月 5 日 19:59。"
+      },
+      "proposal_sha256": "0e2fa28d1574acf3afa6f0c1397dbb6a3f7383712dd98f1669dde50406c16c50",
+      "undo": {
+        "before": {
+          "record": {
+            "id": "acl.arr",
+            "title": "ARR 投稿截止",
+            "compact_title": "ACL 投稿",
+            "at": "2027-01-04T23:59:59-12:00",
+            "date_label": "2027 年 1 月 4 日 23:59:59 AoE",
+            "detail_label": "北京时间 2027 年 1 月 5 日 19:59:59",
+            "symbol": "doc.badge.clock"
+          },
+          "claim": {
+            "value": "2027-01-04T23:59:59-12:00",
+            "status": "conflict",
+            "evidence": [
+              {
+                "source": "main-papers",
+                "snippet_sha256": "9c09dd6f8b08f27c3b43abfabac7e7c0339093140d7e0e171b4372778aa10aba",
+                "quote": "ARR submission deadline (long & short papers) | Jan 4, 2027",
+                "highlights": [
+                  "Jan 4, 2027"
+                ]
+              },
+              {
+                "source": "conference-site",
+                "snippet_sha256": "17a01ae49b844083d9e351eddc3d7641116bab1d59cc8660f9441f0fb3dc6077",
+                "quote": "ARR submission deadline | January 4, 2027",
+                "highlights": [
+                  "January 4, 2027"
+                ]
+              },
+              {
+                "source": "first-call",
+                "snippet_sha256": "004a3db6a7b7b3cb8ae2e517285f65bd0df15b7d98648a7b8feebc86b843af28",
+                "quote": "* ARR submission deadline: 4 January 2027",
+                "highlights": [
+                  "4 January 2027"
+                ]
+              }
+            ],
+            "note": "ACL 主会 CFP 明确截止时刻为 23:59 AoE，较原默认时间早 59 秒。ARR 一月轮次的投稿截止是北京时间 1 月 5 日 19:59。",
+            "candidate": {
+              "value": "2027-01-04T23:59:00-12:00",
+              "status": "supported",
+              "evidence": [
+                {
+                  "source": "main-papers",
+                  "snippet_sha256": "9c09dd6f8b08f27c3b43abfabac7e7c0339093140d7e0e171b4372778aa10aba",
+                  "quote": "ARR submission deadline (long & short papers) | Jan 4, 2027",
+                  "highlights": [
+                    "Jan 4, 2027"
+                  ]
+                },
+                {
+                  "source": "main-papers",
+                  "snippet_sha256": "f90daab003c14cecfc7eeb28d5873e3699d47acac7d7c7835813ae68787c2652",
+                  "quote": "Note: All deadlines are 11:59PM UTC-12:00 (“anywhere on Earth”).",
+                  "highlights": [
+                    "11:59PM UTC-12:00"
+                  ]
+                }
+              ],
+              "note": "ACL 主会 CFP 明确截止时刻为 23:59 AoE，较原默认时间早 59 秒。ARR 一月轮次的投稿截止是北京时间 1 月 5 日 19:59。"
+            }
+          }
+        },
+        "after_sha256": "9bb2df0a53cc74d3db1985ede41efcbfeec708d8f3c9d9acd501a204e182efe6",
+        "guard_sha256": "ab85cceebeffca1f2fd940d76e9c6e31e40fb49e279dfd3ac34168a29d055cd1",
+        "sha256": "add5dff7684b2e341ee5d588123c91f1ba546be1f531844de6dc390bdf1ebd84"
+      }
+    },
+    {
+      "target": "current/acl.review",
+      "action": "accept",
+      "reviewed_at": "2026-12-19T04:29:17Z",
+      "reason": "用户在本地对话中确认「审核均批准」。一月轮次作者回复窗口从 2 月 14 日开始，按此记为初审意见公布。2 月 6 日为审稿人内部截止，3 月 9 日才公布汇总评审。未公布窗口开始时刻。",
+      "previous_value": null,
+      "proposal": {
+        "value": "2027-02-14",
+        "status": "date_only",
+        "evidence": [
+          {
+            "source": "main-papers",
+            "snippet_sha256": "9c09dd6f8b08f27c3b43abfabac7e7c0339093140d7e0e171b4372778aa10aba",
+            "quote": "Author response period | Feb 14-18, 2027",
+            "highlights": [
+              "Feb 14"
+            ]
+          },
+          {
+            "source": "arr-dates",
+            "snippet_sha256": "14fc06932744a3a3fa836f658253dcd59a65ca3e7a1485ea0974eaba618b7e6b",
+            "quote": "January 2027 | January 4 | January 6 | February 6 | February 14-February 18 | March 9 | March 12",
+            "highlights": [
+              "February 14"
+            ]
+          }
+        ],
+        "note": "一月轮次作者回复窗口从 2 月 14 日开始，按此记为初审意见公布。2 月 6 日为审稿人内部截止，3 月 9 日才公布汇总评审。未公布窗口开始时刻。"
+      },
+      "proposal_sha256": "6305566cb5d22930289b11e16eea95e8133dc9afdd8d6f40f22a12cc46a1df9f",
+      "undo": {
+        "before": {
+          "record": {
+            "id": "acl.review",
+            "title": "评审意见公布",
+            "compact_title": "ACL 评审",
+            "at": null,
+            "date_label": "官方尚未公布",
+            "detail_label": "公布后替换历史预测",
+            "symbol": "doc.text.fill",
+            "historical_key": "review_release",
+            "target_year": 2027
+          },
+          "claim": {
+            "value": null,
+            "status": "newly_announced",
+            "evidence": [
+              {
+                "source": "main-papers",
+                "snippet_sha256": "9c09dd6f8b08f27c3b43abfabac7e7c0339093140d7e0e171b4372778aa10aba",
+                "quote": "Author response period | Feb 14-18, 2027",
+                "highlights": [
+                  "Feb 14"
+                ]
+              },
+              {
+                "source": "arr-dates",
+                "snippet_sha256": "14fc06932744a3a3fa836f658253dcd59a65ca3e7a1485ea0974eaba618b7e6b",
+                "quote": "January 2027 | January 4 | January 6 | February 6 | February 14-February 18 | March 9 | March 12",
+                "highlights": [
+                  "February 14"
+                ]
+              }
+            ],
+            "note": "一月轮次作者回复窗口从 2 月 14 日开始，按此记为初审意见公布。2 月 6 日为审稿人内部截止，3 月 9 日才公布汇总评审。未公布窗口开始时刻。",
+            "candidate": {
+              "value": "2027-02-14",
+              "status": "date_only",
+              "evidence": [
+                {
+                  "source": "main-papers",
+                  "snippet_sha256": "9c09dd6f8b08f27c3b43abfabac7e7c0339093140d7e0e171b4372778aa10aba",
+                  "quote": "Author response period | Feb 14-18, 2027",
+                  "highlights": [
+                    "Feb 14"
+                  ]
+                },
+                {
+                  "source": "arr-dates",
+                  "snippet_sha256": "14fc06932744a3a3fa836f658253dcd59a65ca3e7a1485ea0974eaba618b7e6b",
+                  "quote": "January 2027 | January 4 | January 6 | February 6 | February 14-February 18 | March 9 | March 12",
+                  "highlights": [
+                    "February 14"
+                  ]
+                }
+              ],
+              "note": "一月轮次作者回复窗口从 2 月 14 日开始，按此记为初审意见公布。2 月 6 日为审稿人内部截止，3 月 9 日才公布汇总评审。未公布窗口开始时刻。"
+            }
+          }
+        },
+        "after_sha256": "90a8b73617fcec5cc7be4b2db864862fc00b594dd2689045e9c975f811e0e06b",
+        "guard_sha256": "dc18b482618a7ce798bd79e3b92b82013f78b7485f367c48cf1d0e7902de368a",
+        "sha256": "db0c0d330882e88b2f267c6bc5fe68526e8c1aa1fca89b4896e9cc724dafc2f0"
+      }
+    },
+    {
+      "target": "current/acl.rebuttal",
+      "action": "accept",
+      "reviewed_at": "2026-12-19T04:29:17Z",
+      "reason": "用户在本地对话中确认「审核均批准」。一月轮次作者回复截止为 2 月 18 日 23:59 AoE，即北京时间 2 月 19 日 19:59。",
+      "previous_value": null,
+      "proposal": {
+        "value": "2027-02-18T23:59:00-12:00",
+        "status": "supported",
+        "evidence": [
+          {
+            "source": "main-papers",
+            "snippet_sha256": "9c09dd6f8b08f27c3b43abfabac7e7c0339093140d7e0e171b4372778aa10aba",
+            "quote": "Author response period | Feb 14-18, 2027",
+            "highlights": [
+              "18, 2027"
+            ]
+          },
+          {
+            "source": "arr-dates",
+            "snippet_sha256": "14fc06932744a3a3fa836f658253dcd59a65ca3e7a1485ea0974eaba618b7e6b",
+            "quote": "January 2027 | January 4 | January 6 | February 6 | February 14-February 18 | March 9 | March 12",
+            "highlights": [
+              "February 18"
+            ]
+          },
+          {
+            "source": "main-papers",
+            "snippet_sha256": "f90daab003c14cecfc7eeb28d5873e3699d47acac7d7c7835813ae68787c2652",
+            "quote": "Note: All deadlines are 11:59PM UTC-12:00 (“anywhere on Earth”).",
+            "highlights": [
+              "11:59PM UTC-12:00"
+            ]
+          }
+        ],
+        "note": "一月轮次作者回复截止为 2 月 18 日 23:59 AoE，即北京时间 2 月 19 日 19:59。"
+      },
+      "proposal_sha256": "422a93c424db9aaad66bc9f71857036eeb5aab98046b58e3283da15b97c05835",
+      "undo": {
+        "before": {
+          "record": {
+            "id": "acl.rebuttal",
+            "title": "作者回复截止",
+            "compact_title": "ACL 回复",
+            "at": null,
+            "date_label": "官方尚未公布",
+            "detail_label": "公布后替换历史预测",
+            "symbol": "bubble.left.and.bubble.right.fill",
+            "historical_key": "rebuttal_deadline",
+            "target_year": 2027
+          },
+          "claim": {
+            "value": null,
+            "status": "newly_announced",
+            "evidence": [
+              {
+                "source": "main-papers",
+                "snippet_sha256": "9c09dd6f8b08f27c3b43abfabac7e7c0339093140d7e0e171b4372778aa10aba",
+                "quote": "Author response period | Feb 14-18, 2027",
+                "highlights": [
+                  "18, 2027"
+                ]
+              },
+              {
+                "source": "arr-dates",
+                "snippet_sha256": "14fc06932744a3a3fa836f658253dcd59a65ca3e7a1485ea0974eaba618b7e6b",
+                "quote": "January 2027 | January 4 | January 6 | February 6 | February 14-February 18 | March 9 | March 12",
+                "highlights": [
+                  "February 18"
+                ]
+              },
+              {
+                "source": "main-papers",
+                "snippet_sha256": "f90daab003c14cecfc7eeb28d5873e3699d47acac7d7c7835813ae68787c2652",
+                "quote": "Note: All deadlines are 11:59PM UTC-12:00 (“anywhere on Earth”).",
+                "highlights": [
+                  "11:59PM UTC-12:00"
+                ]
+              }
+            ],
+            "note": "一月轮次作者回复截止为 2 月 18 日 23:59 AoE，即北京时间 2 月 19 日 19:59。",
+            "candidate": {
+              "value": "2027-02-18T23:59:00-12:00",
+              "status": "supported",
+              "evidence": [
+                {
+                  "source": "main-papers",
+                  "snippet_sha256": "9c09dd6f8b08f27c3b43abfabac7e7c0339093140d7e0e171b4372778aa10aba",
+                  "quote": "Author response period | Feb 14-18, 2027",
+                  "highlights": [
+                    "18, 2027"
+                  ]
+                },
+                {
+                  "source": "arr-dates",
+                  "snippet_sha256": "14fc06932744a3a3fa836f658253dcd59a65ca3e7a1485ea0974eaba618b7e6b",
+                  "quote": "January 2027 | January 4 | January 6 | February 6 | February 14-February 18 | March 9 | March 12",
+                  "highlights": [
+                    "February 18"
+                  ]
+                },
+                {
+                  "source": "main-papers",
+                  "snippet_sha256": "f90daab003c14cecfc7eeb28d5873e3699d47acac7d7c7835813ae68787c2652",
+                  "quote": "Note: All deadlines are 11:59PM UTC-12:00 (“anywhere on Earth”).",
+                  "highlights": [
+                    "11:59PM UTC-12:00"
+                  ]
+                }
+              ],
+              "note": "一月轮次作者回复截止为 2 月 18 日 23:59 AoE，即北京时间 2 月 19 日 19:59。"
+            }
+          }
+        },
+        "after_sha256": "95a6837bf6110d9866ed7614a48a4c428cd113ec6ac0175451e18e425b03f3c2",
+        "guard_sha256": "dc18b482618a7ce798bd79e3b92b82013f78b7485f367c48cf1d0e7902de368a",
+        "sha256": "7c29bd93b35507fc6f445188e278824e234db9fdff90e517f819a3ac8f76ec21"
+      }
+    },
+    {
+      "target": "current/acl.commitment",
+      "action": "accept",
+      "reviewed_at": "2026-12-19T04:29:17Z",
+      "reason": "用户在本地对话中确认「审核均批准」。ACL 主会与 ARR 会场表均确认 Commitment 截止为 3 月 15 日，按主会 CFP 的 23:59 AoE 提醒。",
+      "previous_value": null,
+      "proposal": {
+        "value": "2027-03-15T23:59:00-12:00",
+        "status": "supported",
+        "evidence": [
+          {
+            "source": "main-papers",
+            "snippet_sha256": "9c09dd6f8b08f27c3b43abfabac7e7c0339093140d7e0e171b4372778aa10aba",
+            "quote": "Commitment deadline for ACL 2027 | Mar 15, 2027",
+            "highlights": [
+              "Mar 15, 2027"
+            ]
+          },
+          {
+            "source": "arr-dates",
+            "snippet_sha256": "126a6e37bd1a51e523148fe93fcd0a8cbb91192c0ebf98a79c7c237bdd9cfc68",
+            "quote": "ACL 2027 | January 4, 2027 | March 15, 2027",
+            "highlights": [
+              "March 15, 2027"
+            ]
+          },
+          {
+            "source": "main-papers",
+            "snippet_sha256": "f90daab003c14cecfc7eeb28d5873e3699d47acac7d7c7835813ae68787c2652",
+            "quote": "Note: All deadlines are 11:59PM UTC-12:00 (“anywhere on Earth”).",
+            "highlights": [
+              "11:59PM UTC-12:00"
+            ]
+          }
+        ],
+        "note": "ACL 主会与 ARR 会场表均确认 Commitment 截止为 3 月 15 日，按主会 CFP 的 23:59 AoE 提醒。"
+      },
+      "proposal_sha256": "9e25cfd1349b7624a5cbde77f0b477967d9c43d21fc6880ecef95448c323f4aa",
+      "undo": {
+        "before": {
+          "record": {
+            "id": "acl.commitment",
+            "title": "ACL Commitment 截止",
+            "compact_title": "ACL 承诺",
+            "at": null,
+            "date_label": "官方尚未公布",
+            "detail_label": "公布后再更新提醒",
+            "symbol": "checkmark.seal",
+            "historical_key": "commitment_deadline",
+            "target_year": 2027
+          },
+          "claim": {
+            "value": null,
+            "status": "newly_announced",
+            "evidence": [
+              {
+                "source": "main-papers",
+                "snippet_sha256": "9c09dd6f8b08f27c3b43abfabac7e7c0339093140d7e0e171b4372778aa10aba",
+                "quote": "Commitment deadline for ACL 2027 | Mar 15, 2027",
+                "highlights": [
+                  "Mar 15, 2027"
+                ]
+              },
+              {
+                "source": "arr-dates",
+                "snippet_sha256": "126a6e37bd1a51e523148fe93fcd0a8cbb91192c0ebf98a79c7c237bdd9cfc68",
+                "quote": "ACL 2027 | January 4, 2027 | March 15, 2027",
+                "highlights": [
+                  "March 15, 2027"
+                ]
+              },
+              {
+                "source": "main-papers",
+                "snippet_sha256": "f90daab003c14cecfc7eeb28d5873e3699d47acac7d7c7835813ae68787c2652",
+                "quote": "Note: All deadlines are 11:59PM UTC-12:00 (“anywhere on Earth”).",
+                "highlights": [
+                  "11:59PM UTC-12:00"
+                ]
+              }
+            ],
+            "note": "ACL 主会与 ARR 会场表均确认 Commitment 截止为 3 月 15 日，按主会 CFP 的 23:59 AoE 提醒。",
+            "candidate": {
+              "value": "2027-03-15T23:59:00-12:00",
+              "status": "supported",
+              "evidence": [
+                {
+                  "source": "main-papers",
+                  "snippet_sha256": "9c09dd6f8b08f27c3b43abfabac7e7c0339093140d7e0e171b4372778aa10aba",
+                  "quote": "Commitment deadline for ACL 2027 | Mar 15, 2027",
+                  "highlights": [
+                    "Mar 15, 2027"
+                  ]
+                },
+                {
+                  "source": "arr-dates",
+                  "snippet_sha256": "126a6e37bd1a51e523148fe93fcd0a8cbb91192c0ebf98a79c7c237bdd9cfc68",
+                  "quote": "ACL 2027 | January 4, 2027 | March 15, 2027",
+                  "highlights": [
+                    "March 15, 2027"
+                  ]
+                },
+                {
+                  "source": "main-papers",
+                  "snippet_sha256": "f90daab003c14cecfc7eeb28d5873e3699d47acac7d7c7835813ae68787c2652",
+                  "quote": "Note: All deadlines are 11:59PM UTC-12:00 (“anywhere on Earth”).",
+                  "highlights": [
+                    "11:59PM UTC-12:00"
+                  ]
+                }
+              ],
+              "note": "ACL 主会与 ARR 会场表均确认 Commitment 截止为 3 月 15 日，按主会 CFP 的 23:59 AoE 提醒。"
+            }
+          }
+        },
+        "after_sha256": "f633ea8dc94ea3b087a0df3d9b27c8e5182a3f72b72a33a2899d7b8a35df9ff1",
+        "guard_sha256": "dc18b482618a7ce798bd79e3b92b82013f78b7485f367c48cf1d0e7902de368a",
+        "sha256": "690d6716ce83c3ac6d44701063aa93ae979e6afa2da975a5b0bfc233d6bf0723"
+      }
+    },
+    {
+      "target": "current/acl.decision",
+      "action": "accept",
+      "reviewed_at": "2026-12-19T04:29:17Z",
+      "reason": "用户在本地对话中确认「审核均批准」。ACL 主会长短文录用通知为 5 月 7 日。官网的统一截止时刻不代表实际发信时刻。",
+      "previous_value": null,
+      "proposal": {
+        "value": "2027-05-07",
+        "status": "date_only",
+        "evidence": [
+          {
+            "source": "main-papers",
+            "snippet_sha256": "9c09dd6f8b08f27c3b43abfabac7e7c0339093140d7e0e171b4372778aa10aba",
+            "quote": "Notification of acceptance (long & short papers) | May 7, 2027",
+            "highlights": [
+              "May 7, 2027"
+            ]
+          },
+          {
+            "source": "conference-site",
+            "snippet_sha256": "17a01ae49b844083d9e351eddc3d7641116bab1d59cc8660f9441f0fb3dc6077",
+            "quote": "Notification of acceptance | May 7, 2027",
+            "highlights": [
+              "May 7, 2027"
+            ]
+          }
+        ],
+        "note": "ACL 主会长短文录用通知为 5 月 7 日。官网的统一截止时刻不代表实际发信时刻。"
+      },
+      "proposal_sha256": "c9557a6c10e9a3e7319e644e26eda73c915b3e073ce6d41f1aedefa920615db6",
+      "undo": {
+        "before": {
+          "record": {
+            "id": "acl.decision",
+            "title": "最终结果公布",
+            "compact_title": "ACL 终审",
+            "at": null,
+            "date_label": "官方尚未公布",
+            "detail_label": "公布后替换历史预测",
+            "symbol": "checkmark.seal.fill",
+            "historical_key": "final_decision",
+            "target_year": 2027
+          },
+          "claim": {
+            "value": null,
+            "status": "newly_announced",
+            "evidence": [
+              {
+                "source": "main-papers",
+                "snippet_sha256": "9c09dd6f8b08f27c3b43abfabac7e7c0339093140d7e0e171b4372778aa10aba",
+                "quote": "Notification of acceptance (long & short papers) | May 7, 2027",
+                "highlights": [
+                  "May 7, 2027"
+                ]
+              },
+              {
+                "source": "conference-site",
+                "snippet_sha256": "17a01ae49b844083d9e351eddc3d7641116bab1d59cc8660f9441f0fb3dc6077",
+                "quote": "Notification of acceptance | May 7, 2027",
+                "highlights": [
+                  "May 7, 2027"
+                ]
+              }
+            ],
+            "note": "ACL 主会长短文录用通知为 5 月 7 日。官网的统一截止时刻不代表实际发信时刻。",
+            "candidate": {
+              "value": "2027-05-07",
+              "status": "date_only",
+              "evidence": [
+                {
+                  "source": "main-papers",
+                  "snippet_sha256": "9c09dd6f8b08f27c3b43abfabac7e7c0339093140d7e0e171b4372778aa10aba",
+                  "quote": "Notification of acceptance (long & short papers) | May 7, 2027",
+                  "highlights": [
+                    "May 7, 2027"
+                  ]
+                },
+                {
+                  "source": "conference-site",
+                  "snippet_sha256": "17a01ae49b844083d9e351eddc3d7641116bab1d59cc8660f9441f0fb3dc6077",
+                  "quote": "Notification of acceptance | May 7, 2027",
+                  "highlights": [
+                    "May 7, 2027"
+                  ]
+                }
+              ],
+              "note": "ACL 主会长短文录用通知为 5 月 7 日。官网的统一截止时刻不代表实际发信时刻。"
+            }
+          }
+        },
+        "after_sha256": "31c27e276e2d62578c9bb342960a5dcd46cb14ee3488036b52cd73f1016089f8",
+        "guard_sha256": "c142cad444bc47f129d1ad23519310cbd07a9455256cb523ec7f32e8b8eba5eb",
+        "sha256": "54f12fb876be1b937478467ac28927d9cb3b75f9448d18b75194a0f708b722e9"
+      }
+    },
+    {
+      "target": "current/acl.registration",
+      "action": "accept",
+      "reviewed_at": "2026-12-19T04:29:17Z",
+      "reason": "用户在本地对话中确认「审核均批准」。主会 CFP 将所有作者的审稿注册截止列为 1 月 6 日。与 ARR 投稿截止、审稿人提交评审的日期不同。",
+      "previous_value": null,
+      "proposal": {
+        "value": "2027-01-06T23:59:00-12:00",
+        "status": "supported",
+        "evidence": [
+          {
+            "source": "main-papers",
+            "snippet_sha256": "9c09dd6f8b08f27c3b43abfabac7e7c0339093140d7e0e171b4372778aa10aba",
+            "quote": "Reviewer registration deadline for ALL authors | Jan 6, 2027",
+            "highlights": [
+              "Jan 6, 2027"
+            ]
+          },
+          {
+            "source": "main-papers",
+            "snippet_sha256": "f90daab003c14cecfc7eeb28d5873e3699d47acac7d7c7835813ae68787c2652",
+            "quote": "Note: All deadlines are 11:59PM UTC-12:00 (“anywhere on Earth”).",
+            "highlights": [
+              "11:59PM UTC-12:00"
+            ]
+          }
+        ],
+        "note": "主会 CFP 将所有作者的审稿注册截止列为 1 月 6 日。与 ARR 投稿截止、审稿人提交评审的日期不同。"
+      },
+      "proposal_sha256": "e5fc3802caec422a63e99312554f857d46aa47b9a926d266b2eff157e67a7f62",
+      "undo": {
+        "before": {
+          "record": {
+            "id": "acl.registration",
+            "at": null,
+            "title": "全体作者审稿注册截止",
+            "compact_title": "ACL 审稿注册",
+            "symbol": "person.badge.clock"
+          },
+          "claim": {
+            "value": null,
+            "new_event": {
+              "title": "全体作者审稿注册截止",
+              "compact_title": "ACL 审稿注册",
+              "symbol": "person.badge.clock"
+            },
+            "status": "newly_announced",
+            "note": "主会 CFP 将所有作者的审稿注册截止列为 1 月 6 日。与 ARR 投稿截止、审稿人提交评审的日期不同。",
+            "evidence": [
+              {
+                "source": "main-papers",
+                "snippet_sha256": "9c09dd6f8b08f27c3b43abfabac7e7c0339093140d7e0e171b4372778aa10aba",
+                "quote": "Reviewer registration deadline for ALL authors | Jan 6, 2027",
+                "highlights": [
+                  "Jan 6, 2027"
+                ]
+              },
+              {
+                "source": "main-papers",
+                "snippet_sha256": "f90daab003c14cecfc7eeb28d5873e3699d47acac7d7c7835813ae68787c2652",
+                "quote": "Note: All deadlines are 11:59PM UTC-12:00 (“anywhere on Earth”).",
+                "highlights": [
+                  "11:59PM UTC-12:00"
+                ]
+              }
+            ],
+            "candidate": {
+              "value": "2027-01-06T23:59:00-12:00",
+              "status": "supported",
+              "evidence": [
+                {
+                  "source": "main-papers",
+                  "snippet_sha256": "9c09dd6f8b08f27c3b43abfabac7e7c0339093140d7e0e171b4372778aa10aba",
+                  "quote": "Reviewer registration deadline for ALL authors | Jan 6, 2027",
+                  "highlights": [
+                    "Jan 6, 2027"
+                  ]
+                },
+                {
+                  "source": "main-papers",
+                  "snippet_sha256": "f90daab003c14cecfc7eeb28d5873e3699d47acac7d7c7835813ae68787c2652",
+                  "quote": "Note: All deadlines are 11:59PM UTC-12:00 (“anywhere on Earth”).",
+                  "highlights": [
+                    "11:59PM UTC-12:00"
+                  ]
+                }
+              ],
+              "note": "主会 CFP 将所有作者的审稿注册截止列为 1 月 6 日。与 ARR 投稿截止、审稿人提交评审的日期不同。"
+            }
+          }
+        },
+        "after_sha256": "b4187716ac6a369927345d754493b9a5f48edd54b2fa1e6b9547fdb19af7b15e",
+        "guard_sha256": "f9c1908714a44e40702d3338ff8ac2bc2e276324862fd7364416c1f79b24632c",
+        "sha256": "1baf9304f65ce600c80519189b22d45974b50174a5ed86e7818c5b87f26216a4"
+      }
+    },
+    {
+      "target": "current/acl.meta",
+      "action": "accept",
+      "reviewed_at": "2026-12-19T04:29:17Z",
+      "reason": "用户在本地对话中确认「审核均批准」。一月轮次作者可查看 ARR 汇总评审的日期，不是首次回复起点，也不是 ACL 录用通知。未列具体时刻。",
+      "previous_value": null,
+      "proposal": {
+        "value": "2027-03-09",
+        "status": "date_only",
+        "evidence": [
+          {
+            "source": "main-papers",
+            "snippet_sha256": "9c09dd6f8b08f27c3b43abfabac7e7c0339093140d7e0e171b4372778aa10aba",
+            "quote": "ARR reviews & meta-reviews available to authors of January cycle | Mar 9, 2027",
+            "highlights": [
+              "Mar 9, 2027"
+            ]
+          },
+          {
+            "source": "arr-dates",
+            "snippet_sha256": "14fc06932744a3a3fa836f658253dcd59a65ca3e7a1485ea0974eaba618b7e6b",
+            "quote": "January 2027 | January 4 | January 6 | February 6 | February 14-February 18 | March 9 | March 12",
+            "highlights": [
+              "March 9"
+            ]
+          }
+        ],
+        "note": "一月轮次作者可查看 ARR 汇总评审的日期，不是首次回复起点，也不是 ACL 录用通知。未列具体时刻。"
+      },
+      "proposal_sha256": "02b3643ee77fcc78df9dedc846f9484aa4ec80e4d4d26d9c223fbc1a20a9116b",
+      "undo": {
+        "before": {
+          "record": {
+            "id": "acl.meta",
+            "at": null,
+            "title": "ARR 汇总评审公布",
+            "compact_title": "ACL 汇总评审",
+            "symbol": "doc.on.doc"
+          },
+          "claim": {
+            "value": null,
+            "new_event": {
+              "title": "ARR 汇总评审公布",
+              "compact_title": "ACL 汇总评审",
+              "symbol": "doc.on.doc"
+            },
+            "status": "newly_announced",
+            "note": "一月轮次作者可查看 ARR 汇总评审的日期，不是首次回复起点，也不是 ACL 录用通知。未列具体时刻。",
+            "evidence": [
+              {
+                "source": "main-papers",
+                "snippet_sha256": "9c09dd6f8b08f27c3b43abfabac7e7c0339093140d7e0e171b4372778aa10aba",
+                "quote": "ARR reviews & meta-reviews available to authors of January cycle | Mar 9, 2027",
+                "highlights": [
+                  "Mar 9, 2027"
+                ]
+              },
+              {
+                "source": "arr-dates",
+                "snippet_sha256": "14fc06932744a3a3fa836f658253dcd59a65ca3e7a1485ea0974eaba618b7e6b",
+                "quote": "January 2027 | January 4 | January 6 | February 6 | February 14-February 18 | March 9 | March 12",
+                "highlights": [
+                  "March 9"
+                ]
+              }
+            ],
+            "candidate": {
+              "value": "2027-03-09",
+              "status": "date_only",
+              "evidence": [
+                {
+                  "source": "main-papers",
+                  "snippet_sha256": "9c09dd6f8b08f27c3b43abfabac7e7c0339093140d7e0e171b4372778aa10aba",
+                  "quote": "ARR reviews & meta-reviews available to authors of January cycle | Mar 9, 2027",
+                  "highlights": [
+                    "Mar 9, 2027"
+                  ]
+                },
+                {
+                  "source": "arr-dates",
+                  "snippet_sha256": "14fc06932744a3a3fa836f658253dcd59a65ca3e7a1485ea0974eaba618b7e6b",
+                  "quote": "January 2027 | January 4 | January 6 | February 6 | February 14-February 18 | March 9 | March 12",
+                  "highlights": [
+                    "March 9"
+                  ]
+                }
+              ],
+              "note": "一月轮次作者可查看 ARR 汇总评审的日期，不是首次回复起点，也不是 ACL 录用通知。未列具体时刻。"
+            }
+          }
+        },
+        "after_sha256": "21cdbcc3ebc6b8b48ffafcbb04f2dd092830a07d62be4fff0f53bed5425d1af9",
+        "guard_sha256": "dc18b482618a7ce798bd79e3b92b82013f78b7485f367c48cf1d0e7902de368a",
+        "sha256": "01894a36e08262ad2cb5c82a4a172b20dbae7fe6f1e354e96dbc1ced523f3a1b"
       }
     }
   ]

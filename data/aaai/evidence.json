@@ -8,7 +8,7 @@
       "url": "https://aaai.org/conference/aaai/aaai-27/",
       "final_url": "https://aaai.org/conference/aaai/aaai-27/",
       "status": 200,
-      "retrieved_at": "2026-11-04T01:20:15Z",
+      "retrieved_at": "2026-12-19T04:13:29Z",
       "snippets": [
         {
           "section": "",
@@ -32,8 +32,13 @@
         },
         {
           "section": "AAAI-27",
-          "text": "AAAI-27\nWe are pleased to announce the Forty-First AAAI Conference on Artificial Intelligence (AAAI-27), which will be held in Montréal, Canada, fr om February 16 to February 23, 2027.\nThe purpose of the AAAI conference series is to promote research in Artificial Intelligence (AI) and foster scientific exchange between researchers, practitioners, scientists, students, and engineers across the entirety of AI and its affiliated disciplines. AAAI-27 will feature technical paper presentations, special tracks, invited speakers, workshops, tutorials, poster sessions, senior member presentations, competitions, and exhibit programs, and a range of other activities to be announced.\nClose",
-          "sha256": "8b55de9ab47f427f592da3f8c0cd3ac55efac7f1c3866517b9a5f7b6fc4982dd"
+          "text": "AAAI-27\nWe are pleased to announce the Forty-First AAAI Conference on Artificial Intelligence (AAAI-27), which will be held at the Palais des congrès de Montréal in Montréal, Canada, fr om February 16 to February 23, 2027.\nThe purpose of the AAAI conference series is to promote research in Artificial Intelligence (AI) and foster scientific exchange between researchers, practitioners, scientists, students, and engineers across the entirety of AI and its affiliated disciplines. AAAI-27 will feature technical paper presentations, special tracks, invited speakers, workshops, tutorials, poster sessions, senior member presentations, competitions, and exhibit programs, and a range of other activities to be announced.",
+          "sha256": "b8c8d29e55cb0756508bfc10e46a9d07f324c0a05ec558297da704c9adacb1f7"
+        },
+        {
+          "section": "Program",
+          "text": "Program",
+          "sha256": "90920d93e2c7e6323a947c6edb0e31a9702002e329af32a67fea53f221983cb0"
         }
       ],
       "links": [
@@ -50,7 +55,7 @@
           "title": "author registration"
         }
       ],
-      "sha256": "81d535e2dd0c4842597dd85b5a46a7119fd46631a694f23209aadda185cb51ac"
+      "sha256": "a62b9d2707b1e1ce62d244d60ec8d02858db4ef0409239f68d47db65fcf0cbfa"
     },
     "history-2022": {
       "extractor": "date-context-v1",
@@ -639,6 +644,21 @@
         }
       ],
       "note": "对应该届会期边界，包含页面列出的教程、研讨会或 Expo，并非单独一场报告的时间。"
+    },
+    "current/aaai.review": {
+      "value": "2026-10-24T23:59:59-12:00",
+      "status": "date_only",
+      "note": "用户在本地对话中确认「审核均批准」。补录主会作者反馈的开始日。官网划掉的是原定 10 月 19–25 日，更新后为 10 月 24–31 日。9 月 24 日仅为 Phase 1 拒稿通知，原记录保留。 时刻按默认 23:59:59 AoE（UTC−12）计时。",
+      "evidence": [
+        {
+          "source": "main-track",
+          "snippet_sha256": "67e209f4f238db54a7cea916cb372b947d362990744beea6589101b6327a98e4",
+          "quote": "October 24-31, 2026 Author feedback window",
+          "highlights": [
+            "October 24"
+          ]
+        }
+      ]
     }
   },
   "decisions": [
@@ -721,6 +741,78 @@
         "after_sha256": "a9861438e82ab9866b8f68dae2a9c6986e5b041a43d922a86265b214d1794fb0",
         "guard_sha256": "6d310a644109b6d408b3a63042a277322a1602f4162cf8433e936a49f3b1afc2",
         "sha256": "c1d9512d4eb4890fbca7624a5346acd1a9d3883543eb7bc58af04598314de4a8"
+      }
+    },
+    {
+      "target": "current/aaai.review",
+      "action": "accept",
+      "reviewed_at": "2026-12-19T04:29:17Z",
+      "reason": "用户在本地对话中确认「审核均批准」。补录主会作者反馈的开始日。官网划掉的是原定 10 月 19–25 日，更新后为 10 月 24–31 日。9 月 24 日仅为 Phase 1 拒稿通知，原记录保留。",
+      "previous_value": null,
+      "proposal": {
+        "value": "2026-10-24",
+        "status": "date_only",
+        "evidence": [
+          {
+            "source": "main-track",
+            "snippet_sha256": "67e209f4f238db54a7cea916cb372b947d362990744beea6589101b6327a98e4",
+            "quote": "October 24-31, 2026 Author feedback window",
+            "highlights": [
+              "October 24"
+            ]
+          }
+        ],
+        "note": "补录主会作者反馈的开始日。官网划掉的是原定 10 月 19–25 日，更新后为 10 月 24–31 日。9 月 24 日仅为 Phase 1 拒稿通知，原记录保留。"
+      },
+      "proposal_sha256": "5791a7e95a2e91dd341a130b303f2908539eecd8f401a572c5befb3871e630bf",
+      "undo": {
+        "before": {
+          "record": {
+            "id": "aaai.review",
+            "at": null,
+            "title": "评审意见公布／作者反馈开始",
+            "compact_title": "AAAI 评审",
+            "symbol": "text.bubble"
+          },
+          "claim": {
+            "value": null,
+            "new_event": {
+              "title": "评审意见公布／作者反馈开始",
+              "compact_title": "AAAI 评审",
+              "symbol": "text.bubble"
+            },
+            "status": "newly_announced",
+            "note": "补录主会作者反馈的开始日。官网划掉的是原定 10 月 19–25 日，更新后为 10 月 24–31 日。9 月 24 日仅为 Phase 1 拒稿通知，原记录保留。",
+            "evidence": [
+              {
+                "source": "main-track",
+                "snippet_sha256": "67e209f4f238db54a7cea916cb372b947d362990744beea6589101b6327a98e4",
+                "quote": "October 24-31, 2026 Author feedback window",
+                "highlights": [
+                  "October 24"
+                ]
+              }
+            ],
+            "candidate": {
+              "value": "2026-10-24",
+              "status": "date_only",
+              "evidence": [
+                {
+                  "source": "main-track",
+                  "snippet_sha256": "67e209f4f238db54a7cea916cb372b947d362990744beea6589101b6327a98e4",
+                  "quote": "October 24-31, 2026 Author feedback window",
+                  "highlights": [
+                    "October 24"
+                  ]
+                }
+              ],
+              "note": "补录主会作者反馈的开始日。官网划掉的是原定 10 月 19–25 日，更新后为 10 月 24–31 日。9 月 24 日仅为 Phase 1 拒稿通知，原记录保留。"
+            }
+          }
+        },
+        "after_sha256": "cde4c864697213ba7d935de8e16870384a0e3a1a32b4ec218aa986a3737b2bf6",
+        "guard_sha256": "b30286cac29a6a460b49363ed33e505c0dba9176774276877f77406d4a33ed80",
+        "sha256": "deba24e6aafab43ad1392fdb4db9461b18f4e6ad90a6b6f46809e7976da43f48"
       }
     }
   ]

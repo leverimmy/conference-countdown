@@ -305,7 +305,7 @@
       "url": "https://neurips.cc/Conferences/2026/Dates",
       "final_url": "https://neurips.cc/Conferences/2026/Dates",
       "status": 200,
-      "retrieved_at": "2026-11-30T03:42:02Z",
+      "retrieved_at": "2026-12-19T04:13:21Z",
       "snippets": [
         {
           "section": "NeurIPS 2026 Meeting Dates",
@@ -349,13 +349,13 @@
         },
         {
           "section": "Dates and Deadlines",
-          "text": "Social Acceptance Notification | Oct 10 '26 (Anywhere on Earth)\nSponsor/Expo\nExpo Calls Open | Aug 10 '26 01:00 PM UTC\nCareer Site Opens | Sep 01 '26 (Anywhere on Earth)\nCall for Educational Resources Deadline | Sep 04 '26 (Anywhere on Earth)\nExpo Calls Deadline | Oct 09 '26 05:59 PM AEDT\nExpo Calls Notification | Oct 14 '26 (Anywhere on Earth)\nSponsor Insurance Certificate Deadline | Nov 01 '26 (Anywhere on Earth)",
-          "sha256": "92227f676e5e0c8f1410307e41569d28271152901d130d2fd054494c658698b0"
+          "text": "Social Acceptance Notification | Oct 10 '26 (Anywhere on Earth)\nSponsor/Expo\nExpo Calls Open | Aug 10 '26 01:00 PM UTC\nCareer Site Opens | Sep 01 '26 (Anywhere on Earth)\nCall for Educational Resources Deadline | Sep 04 '26 (Anywhere on Earth)\nExpo Calls Deadline | Oct 09 '26 02:59 AM EDT\nExpo Calls Notification | Oct 14 '26 (Anywhere on Earth)\nSponsor Insurance Certificate Deadline | Nov 01 '26 (Anywhere on Earth)",
+          "sha256": "b51126776a557e02ef596e4efa459fd009351c0815347b08e00d01a1939ace52"
         },
         {
           "section": "Dates and Deadlines",
-          "text": "Sponsor Payment Deadline | Nov 07 '26 (Anywhere on Earth)\nSponsorApplicationClose | Nov 16 '26 (Anywhere on Earth)\nCareer Site Accepting Applications Until | Dec 08 '26 (Anywhere on Earth)\nCareer Site Closes | Jan 12 '27 (Anywhere on Earth)\nTutorials\nTutorial Submission Deadline | Jul 04 '26 (Anywhere on Earth)\nTutorial Decision Notification | Aug 07 '26 (Anywhere on Earth)\nWorkshops",
-          "sha256": "3bc219bef5c15476dfdb9a38c7b452075d6679ca62a5a31dadd297bdc916a424"
+          "text": "Sponsor Payment Deadline | Nov 07 '26 (Anywhere on Earth)\nSponsorApplicationClose | Nov 16 '26 (Anywhere on Earth)\nCareer Site Accepting Applications Until | Dec 03 '26 (Anywhere on Earth)\nCareer Site Closes | Jan 12 '27 (Anywhere on Earth)\nTutorials\nTutorial Submission Deadline | Jul 04 '26 (Anywhere on Earth)\nTutorial Decision Notification | Aug 07 '26 (Anywhere on Earth)\nWorkshops",
+          "sha256": "b0d82e03cc239b8df0fda694cef5f960cb65c7a409fe3ecb8219b9be582ccf55"
         },
         {
           "section": "Dates and Deadlines",
@@ -369,7 +369,7 @@
         }
       ],
       "links": [],
-      "sha256": "118a9097687af944ec58b4dd921a237df445d4380121d1d1c6f3342dc3bad807"
+      "sha256": "1d3b2a93c85dd6d75cc0c319fbcf6b14cc4d7c40e7e2aede2036ea4802fd5bae"
     },
     "openreview": {
       "extractor": "date-context-v1",

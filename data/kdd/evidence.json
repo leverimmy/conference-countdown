@@ -178,10 +178,20 @@
       "url": "https://kdd2027.kdd.org/research-track-call-for-papers/",
       "final_url": "https://kdd2027.kdd.org/research-track-call-for-papers/",
       "status": 200,
-      "retrieved_at": "2026-11-04T01:20:14Z",
+      "retrieved_at": "2026-12-19T04:13:28Z",
       "snippets": [
         {
-          "section": "Research Track: Call for Papers",
+          "section": "KDD 2027 Research Track: Second Cycle",
+          "text": "KDD 2027 Research Track: Second Cycle\nKDD is the premier Data Science and AI conference with a Research track, an Applied Data Science Track, a Datasets & Benchmarks Track, an AI for Sciences Track, and a Blue Sky Track. The conference will take place on August 1-5, 2027, in San Jose, California. KDD has two submission cycles per year. This call details the CFP for the second cycle and invites submissions for the Research Track. Authors should pay special attention to which track is most appropriate; papers may only be submitted to a single track and there are no transfers between tracks.\nThe important dates for the KDD 2027 Second Cycle are:\nAbstract Deadline: January 18, 2027\nPaper Deadline: January 25, 2027\nAuthor Rebuttal Period: March 22 – April 4, 2027\nNotification: May 3, 2027\nCamera-ready: May 17, 2027",
+          "sha256": "2fd4185b57eb2958077cd498f0ba5fce5a647273151ecd018c90f23ac23067b5"
+        },
+        {
+          "section": "KDD 2027 Research Track: Second Cycle",
+          "text": "All deadlines are end-of-day in the Anywhere on Earth (AoE) time zone.",
+          "sha256": "3b7806074dcf98c435424f64791c0c747e83f24597f26ba7b57a958aec98a358"
+        },
+        {
+          "section": "KDD 2027 Research Track: First Cycle",
           "text": "The important dates for the KDD 2027 First Cycle are:\nAbstract Deadline: July 19, 2026\nPaper Deadline: July 26, 2026\nAuthor Rebuttal Period: September 29-October 13, 2026\nNotification: November 14, 2026\nAll deadlines are end-of-day in the Anywhere on Earth (AoE) time zone.",
           "sha256": "e5f787ae4cb80a42b2a542115667bea20cec365005577d4cd68c60e60fd5f073"
         }
@@ -200,15 +210,23 @@
           "title": "Applied Data Science (ADS) Track: Call for Papers"
         },
         {
+          "url": "https://kdd2027.kdd.org/call-for-undergraduate-consortium/",
+          "title": "Undergraduate Consortium: Call for Submissions"
+        },
+        {
           "url": "https://kdd2027.kdd.org/datasets-and-benchmarks-track-call-for-papers/",
           "title": "Datasets and Benchmarks Track: Call for Papers"
         },
         {
           "url": "https://openreview.net/group?id=KDD.org/2027/Research_Track_Cycle_1",
           "title": "KDD 2027 Research Track (First Cycle) | OpenReview"
+        },
+        {
+          "url": "https://openreview.net/group?id=KDD.org/2027/Research_Track_Cycle_2",
+          "title": "KDD 2027 Research Track (Second Cycle) | OpenReview"
         }
       ],
-      "sha256": "6820d3cacfe46565936d3d71836cfecf71d7be1f12932a20c9cf41646c3aa732"
+      "sha256": "8d44d1b1954e57a2e7acfadc5caa611640b6c5010d6ce007b0abe62a2b17756b"
     },
     "conference-site": {
       "extractor": "date-context-v1",
@@ -216,7 +234,7 @@
       "url": "https://kdd2027.kdd.org/",
       "final_url": "https://kdd2027.kdd.org/",
       "status": 200,
-      "retrieved_at": "2026-11-04T01:20:14Z",
+      "retrieved_at": "2026-12-19T04:13:27Z",
       "snippets": [
         {
           "section": "ACM KDD 2027 | San Jose, United States",
@@ -234,6 +252,10 @@
           "title": "Applied Data Science (ADS) Track: Call for Papers"
         },
         {
+          "url": "https://kdd2027.kdd.org/call-for-undergraduate-consortium/",
+          "title": "Undergraduate Consortium: Call for Submissions"
+        },
+        {
           "url": "https://kdd2027.kdd.org/datasets-and-benchmarks-track-call-for-papers/",
           "title": "Datasets and Benchmarks Track: Call for Papers"
         },
@@ -242,7 +264,7 @@
           "title": "Research Track: Call for Papers"
         }
       ],
-      "sha256": "24ecb84ac03264b6ebf45a3fdbf1a9de99971101728d92e9550b06c4075c1039"
+      "sha256": "6a6e1b0fa89fa9e55aba27782a7ea49ea2d8fafd42e68876b7aec6a8e06df152"
     },
     "faq": {
       "extractor": "date-context-v1",
@@ -304,12 +326,12 @@
       "url": "https://api2.openreview.net/invitations?id=KDD.org/2027/Research_Track_Cycle_2/-/Submission",
       "final_url": "https://api2.openreview.net/invitations?id=KDD.org/2027/Research_Track_Cycle_2/-/Submission",
       "status": 200,
-      "retrieved_at": "2026-11-30T03:54:29Z",
+      "retrieved_at": "2026-12-19T04:13:28Z",
       "snippets": [
         {
           "section": "/invitations/0/cdate",
-          "text": "{\"path\": \"/invitations/0/cdate\", \"value\": 1795435200000}\nUTC: 2026-11-23T12:00:00+00:00",
-          "sha256": "9f807d1823149277c0410c0450ef97ab1fb84a3d5a727bb06a5b3025a69ca068"
+          "text": "{\"path\": \"/invitations/0/cdate\", \"value\": 1796731200000}\nUTC: 2026-12-08T12:00:00+00:00",
+          "sha256": "03dd1813fa7b62ad15ec5ed319a0e9b5285a897a75e023727d5edcee633a985d"
         },
         {
           "section": "/invitations/0/duedate",
@@ -323,8 +345,8 @@
         },
         {
           "section": "/invitations/0/mdate",
-          "text": "{\"path\": \"/invitations/0/mdate\", \"value\": 1795027622362}\nUTC: 2026-11-18T18:47:02.362000+00:00",
-          "sha256": "0bd3e44d7a7333cb1537f70884682b9432d4abdec94e164479d5eaf96cc55807"
+          "text": "{\"path\": \"/invitations/0/mdate\", \"value\": 1796740137335}\nUTC: 2026-12-08T14:28:57.335000+00:00",
+          "sha256": "47c65b2a45a10d06f0cfb461fb3369688fc5ee3db2cb98e5f117987f69c799b8"
         },
         {
           "section": "/invitations/0/tcdate",
@@ -333,12 +355,12 @@
         },
         {
           "section": "/invitations/0/tmdate",
-          "text": "{\"path\": \"/invitations/0/tmdate\", \"value\": 1795027622362}\nUTC: 2026-11-18T18:47:02.362000+00:00",
-          "sha256": "0869a11860a00ae99eb2cbebc656e69cba38c1301d9025d693422a1941e06982"
+          "text": "{\"path\": \"/invitations/0/tmdate\", \"value\": 1796740137335}\nUTC: 2026-12-08T14:28:57.335000+00:00",
+          "sha256": "57717da23cd50d93086ea8bed70bea01d743516b2faa39e47ca7a1f5f800ca8b"
         }
       ],
       "links": [],
-      "sha256": "5ce34b9c302a7215e92f5f63449a21d98d99397e1fa0d0f2c130284bbf7846c5"
+      "sha256": "1fad96619449a4b6a1a4db914c4cbe51809c98d377b703ed9a1d46fd5507b468"
     },
     "cycle2-full-submission": {
       "extractor": "date-context-v1",
@@ -409,56 +431,80 @@
       "note": "该段落直接对应事件的日历日期；它不完整证明 App 使用的精确时刻或时区。"
     },
     "current/kdd.cycle2": {
-      "value": null,
-      "status": "predicted",
+      "value": "2027-01-25T23:59:59-12:00",
+      "status": "date_only",
       "evidence": [
         {
-          "source": "faq",
-          "snippet_sha256": "7e4b1d966360330072c941958755611dfa68df563778b01488e1c4c9c46eadc9"
+          "source": "research-track",
+          "snippet_sha256": "2fd4185b57eb2958077cd498f0ba5fce5a647273151ecd018c90f23ac23067b5",
+          "quote": "Paper Deadline: January 25, 2027",
+          "highlights": [
+            "January 25, 2027"
+          ]
         },
         {
-          "source": "cycle2-registration",
-          "snippet_sha256": "a06ca0138ef3d6535e170bb11c70c82e4601152b9409a1395e637dc0d6876e1e",
-          "quote": "{\"path\": \"/invitations/0/duedate\", \"value\": 1800360000000}\nUTC: 2027-01-19T12:00:00+00:00",
+          "source": "research-track",
+          "snippet_sha256": "3b7806074dcf98c435424f64791c0c747e83f24597f26ba7b57a958aec98a358",
+          "quote": "All deadlines are end-of-day in the Anywhere on Earth (AoE) time zone.",
           "highlights": [
-            "2027-01-19T12:00:00+00:00"
+            "end-of-day in the Anywhere on Earth (AoE)"
           ]
         }
       ],
-      "note": "主会研究轨 CFP 提及二月轮次，但未公布全文的准确截止日。OpenReview 已设置初次投稿登记时刻；独立的 Full_Submission 入口尚未公开，不能用登记时间代替全文截止。"
+      "note": "用户在本地对话中确认「审核均批准」。研究主轨第二轮全文截止为 1 月 25 日 AoE 日末，与 1 月 18 日的摘要登记分开。官网没有精确到秒。 时刻按默认 23:59:59 AoE（UTC−12）计时。"
     },
     "current/kdd.cycle2.review": {
-      "value": null,
-      "status": "predicted",
+      "value": "2027-03-22T23:59:59-12:00",
+      "status": "date_only",
       "evidence": [
         {
-          "source": "faq",
-          "snippet_sha256": "7e4b1d966360330072c941958755611dfa68df563778b01488e1c4c9c46eadc9"
+          "source": "research-track",
+          "snippet_sha256": "2fd4185b57eb2958077cd498f0ba5fce5a647273151ecd018c90f23ac23067b5",
+          "quote": "Author Rebuttal Period: March 22 – April 4, 2027",
+          "highlights": [
+            "March 22"
+          ]
         }
       ],
-      "note": "官网及新的 OpenReview 第二轮登记入口尚未公布本项可核实的具体日期；第一轮日程不作为第二轮的依据。"
+      "note": "用户在本地对话中确认「审核均批准」。研究主轨第二轮作者回复从 3 月 22 日开始，按该日记为评审意见公布。未注明实际开放时刻。 时刻按默认 23:59:59 AoE（UTC−12）计时。"
     },
     "current/kdd.cycle2.rebuttal": {
-      "value": null,
-      "status": "predicted",
+      "value": "2027-04-04T23:59:59-12:00",
+      "status": "date_only",
       "evidence": [
         {
-          "source": "faq",
-          "snippet_sha256": "7e4b1d966360330072c941958755611dfa68df563778b01488e1c4c9c46eadc9"
+          "source": "research-track",
+          "snippet_sha256": "2fd4185b57eb2958077cd498f0ba5fce5a647273151ecd018c90f23ac23067b5",
+          "quote": "Author Rebuttal Period: March 22 – April 4, 2027",
+          "highlights": [
+            "April 4, 2027"
+          ]
+        },
+        {
+          "source": "research-track",
+          "snippet_sha256": "3b7806074dcf98c435424f64791c0c747e83f24597f26ba7b57a958aec98a358",
+          "quote": "All deadlines are end-of-day in the Anywhere on Earth (AoE) time zone.",
+          "highlights": [
+            "end-of-day in the Anywhere on Earth (AoE)"
+          ]
         }
       ],
-      "note": "官网及新的 OpenReview 第二轮登记入口尚未公布本项可核实的具体日期；第一轮日程不作为第二轮的依据。"
+      "note": "用户在本地对话中确认「审核均批准」。研究主轨第二轮作者回复截止为 4 月 4 日 AoE 日末。 时刻按默认 23:59:59 AoE（UTC−12）计时。"
     },
     "current/kdd.cycle2.decision": {
-      "value": null,
-      "status": "predicted",
+      "value": "2027-05-03T23:59:59-12:00",
+      "status": "date_only",
       "evidence": [
         {
-          "source": "faq",
-          "snippet_sha256": "7e4b1d966360330072c941958755611dfa68df563778b01488e1c4c9c46eadc9"
+          "source": "research-track",
+          "snippet_sha256": "2fd4185b57eb2958077cd498f0ba5fce5a647273151ecd018c90f23ac23067b5",
+          "quote": "Notification: May 3, 2027",
+          "highlights": [
+            "May 3, 2027"
+          ]
         }
       ],
-      "note": "官网及新的 OpenReview 第二轮登记入口尚未公布本项可核实的具体日期；第一轮日程不作为第二轮的依据。"
+      "note": "用户在本地对话中确认「审核均批准」。研究主轨第二轮 CFP 已明确 5 月 3 日通知结果，FAQ 仍未更新具体日期。官网未列通知时刻。 时刻按默认 23:59:59 AoE（UTC−12）计时。"
     },
     "current/kdd.conference": {
       "value": "2027-08-01T00:00:00-07:00",
@@ -740,9 +786,25 @@
           "highlights": [
             "2027-01-19T12:00:00+00:00"
           ]
+        },
+        {
+          "source": "research-track",
+          "snippet_sha256": "2fd4185b57eb2958077cd498f0ba5fce5a647273151ecd018c90f23ac23067b5",
+          "quote": "Abstract Deadline: January 18, 2027",
+          "highlights": [
+            "January 18, 2027"
+          ]
+        },
+        {
+          "source": "research-track",
+          "snippet_sha256": "3b7806074dcf98c435424f64791c0c747e83f24597f26ba7b57a958aec98a358",
+          "quote": "All deadlines are end-of-day in the Anywhere on Earth (AoE) time zone.",
+          "highlights": [
+            "end-of-day in the Anywhere on Earth (AoE)"
+          ]
         }
       ],
-      "note": "本轮在本地对话中批准。KDD 2027 研究主轨第二轮 OpenReview 的初次投稿表（Submission）把 duedate 设为 1 月 19 日 12:00 UTC（北京时间 20:00）。该表要求摘要，PDF 当前为可选项；组配置另列 Full_Submission。此候选仅对应投稿登记，不是全文截止，也不使用系统宽限关闭时间 expdate。"
+      "note": "研究主轨第二轮摘要登记截至 1 月 18 日 AoE 日末。OpenReview 的 duedate 是 1 月 19 日 12:00 UTC，即次日零点 AoE、北京时间 1 月 19 日 20:00，与官网日末边界一致。保留登记时刻，不重复添加摘要事件；PDF 全文另有截止。"
     }
   },
   "decisions": [
@@ -824,6 +886,338 @@
         "after_sha256": "0f5bea6003b650a9bdfe20458d96f074af18ef8eb4b126cadac827b1d208976e",
         "guard_sha256": "f67c4ba0021be5e6a0edfabbe76cbad0876d2c7e0a23385b0d003e185f091a50",
         "sha256": "80ce97dcc7c8ce383b6a47ed569f0ea9779227dec144ab81b638ec5430736920"
+      }
+    },
+    {
+      "target": "current/kdd.cycle2",
+      "action": "accept",
+      "reviewed_at": "2026-12-19T04:29:17Z",
+      "reason": "用户在本地对话中确认「审核均批准」。研究主轨第二轮全文截止为 1 月 25 日 AoE 日末，与 1 月 18 日的摘要登记分开。官网没有精确到秒。",
+      "previous_value": null,
+      "proposal": {
+        "value": "2027-01-25",
+        "status": "date_only",
+        "evidence": [
+          {
+            "source": "research-track",
+            "snippet_sha256": "2fd4185b57eb2958077cd498f0ba5fce5a647273151ecd018c90f23ac23067b5",
+            "quote": "Paper Deadline: January 25, 2027",
+            "highlights": [
+              "January 25, 2027"
+            ]
+          },
+          {
+            "source": "research-track",
+            "snippet_sha256": "3b7806074dcf98c435424f64791c0c747e83f24597f26ba7b57a958aec98a358",
+            "quote": "All deadlines are end-of-day in the Anywhere on Earth (AoE) time zone.",
+            "highlights": [
+              "end-of-day in the Anywhere on Earth (AoE)"
+            ]
+          }
+        ],
+        "note": "研究主轨第二轮全文截止为 1 月 25 日 AoE 日末，与 1 月 18 日的摘要登记分开。官网没有精确到秒。"
+      },
+      "proposal_sha256": "0336af6269118b27368319e6de10cebde2bf26e217177f2553e9259c33f63b2d",
+      "undo": {
+        "before": {
+          "record": {
+            "id": "kdd.cycle2",
+            "title": "第二轮全文截止",
+            "compact_title": "KDD 二轮全文",
+            "at": null,
+            "date_label": "官方尚未公布",
+            "detail_label": "全文截止未公布，与 OpenReview 投稿登记分开",
+            "symbol": "paperplane",
+            "historical_key": "paper_deadline",
+            "target_year": 2027
+          },
+          "claim": {
+            "value": null,
+            "status": "newly_announced",
+            "evidence": [
+              {
+                "source": "research-track",
+                "snippet_sha256": "2fd4185b57eb2958077cd498f0ba5fce5a647273151ecd018c90f23ac23067b5",
+                "quote": "Paper Deadline: January 25, 2027",
+                "highlights": [
+                  "January 25, 2027"
+                ]
+              },
+              {
+                "source": "research-track",
+                "snippet_sha256": "3b7806074dcf98c435424f64791c0c747e83f24597f26ba7b57a958aec98a358",
+                "quote": "All deadlines are end-of-day in the Anywhere on Earth (AoE) time zone.",
+                "highlights": [
+                  "end-of-day in the Anywhere on Earth (AoE)"
+                ]
+              }
+            ],
+            "note": "研究主轨第二轮全文截止为 1 月 25 日 AoE 日末，与 1 月 18 日的摘要登记分开。官网没有精确到秒。",
+            "candidate": {
+              "value": "2027-01-25",
+              "status": "date_only",
+              "evidence": [
+                {
+                  "source": "research-track",
+                  "snippet_sha256": "2fd4185b57eb2958077cd498f0ba5fce5a647273151ecd018c90f23ac23067b5",
+                  "quote": "Paper Deadline: January 25, 2027",
+                  "highlights": [
+                    "January 25, 2027"
+                  ]
+                },
+                {
+                  "source": "research-track",
+                  "snippet_sha256": "3b7806074dcf98c435424f64791c0c747e83f24597f26ba7b57a958aec98a358",
+                  "quote": "All deadlines are end-of-day in the Anywhere on Earth (AoE) time zone.",
+                  "highlights": [
+                    "end-of-day in the Anywhere on Earth (AoE)"
+                  ]
+                }
+              ],
+              "note": "研究主轨第二轮全文截止为 1 月 25 日 AoE 日末，与 1 月 18 日的摘要登记分开。官网没有精确到秒。"
+            }
+          }
+        },
+        "after_sha256": "01f181f143b47d86456d5d9b95f0b90c7f780975c709e2c00c7172d7e87606cd",
+        "guard_sha256": "77ccce736aa8462ed0b4a62ae5be4eb0871320ed0d8fdda3513a201026b083a2",
+        "sha256": "6e339ad5e239055a2752c2d2342edee55e23c039f73e8dacfbfe07b2366ec57b"
+      }
+    },
+    {
+      "target": "current/kdd.cycle2.review",
+      "action": "accept",
+      "reviewed_at": "2026-12-19T04:29:17Z",
+      "reason": "用户在本地对话中确认「审核均批准」。研究主轨第二轮作者回复从 3 月 22 日开始，按该日记为评审意见公布。未注明实际开放时刻。",
+      "previous_value": null,
+      "proposal": {
+        "value": "2027-03-22",
+        "status": "date_only",
+        "evidence": [
+          {
+            "source": "research-track",
+            "snippet_sha256": "2fd4185b57eb2958077cd498f0ba5fce5a647273151ecd018c90f23ac23067b5",
+            "quote": "Author Rebuttal Period: March 22 – April 4, 2027",
+            "highlights": [
+              "March 22"
+            ]
+          }
+        ],
+        "note": "研究主轨第二轮作者回复从 3 月 22 日开始，按该日记为评审意见公布。未注明实际开放时刻。"
+      },
+      "proposal_sha256": "bfbc543d08c453db38316dfb53dc932acdfea36e86d1b2fdf31e74de46d0f1bd",
+      "undo": {
+        "before": {
+          "record": {
+            "id": "kdd.cycle2.review",
+            "title": "第二轮评审意见公布",
+            "compact_title": "KDD 二轮评审",
+            "at": null,
+            "date_label": "官方尚未公布",
+            "detail_label": "公布后替换历史预测",
+            "symbol": "doc.text.fill",
+            "historical_key": "review_release",
+            "target_year": 2027
+          },
+          "claim": {
+            "value": null,
+            "status": "newly_announced",
+            "evidence": [
+              {
+                "source": "research-track",
+                "snippet_sha256": "2fd4185b57eb2958077cd498f0ba5fce5a647273151ecd018c90f23ac23067b5",
+                "quote": "Author Rebuttal Period: March 22 – April 4, 2027",
+                "highlights": [
+                  "March 22"
+                ]
+              }
+            ],
+            "note": "研究主轨第二轮作者回复从 3 月 22 日开始，按该日记为评审意见公布。未注明实际开放时刻。",
+            "candidate": {
+              "value": "2027-03-22",
+              "status": "date_only",
+              "evidence": [
+                {
+                  "source": "research-track",
+                  "snippet_sha256": "2fd4185b57eb2958077cd498f0ba5fce5a647273151ecd018c90f23ac23067b5",
+                  "quote": "Author Rebuttal Period: March 22 – April 4, 2027",
+                  "highlights": [
+                    "March 22"
+                  ]
+                }
+              ],
+              "note": "研究主轨第二轮作者回复从 3 月 22 日开始，按该日记为评审意见公布。未注明实际开放时刻。"
+            }
+          }
+        },
+        "after_sha256": "150af4ee59bc5c3304cbc9db32a2a091760f4b8c7470563f50bec2e7432b925c",
+        "guard_sha256": "77ccce736aa8462ed0b4a62ae5be4eb0871320ed0d8fdda3513a201026b083a2",
+        "sha256": "a336cc0316b3062cf1839c1890d00c2136a08254203963b6e3b4a5c84f35fade"
+      }
+    },
+    {
+      "target": "current/kdd.cycle2.rebuttal",
+      "action": "accept",
+      "reviewed_at": "2026-12-19T04:29:17Z",
+      "reason": "用户在本地对话中确认「审核均批准」。研究主轨第二轮作者回复截止为 4 月 4 日 AoE 日末。",
+      "previous_value": null,
+      "proposal": {
+        "value": "2027-04-04",
+        "status": "date_only",
+        "evidence": [
+          {
+            "source": "research-track",
+            "snippet_sha256": "2fd4185b57eb2958077cd498f0ba5fce5a647273151ecd018c90f23ac23067b5",
+            "quote": "Author Rebuttal Period: March 22 – April 4, 2027",
+            "highlights": [
+              "April 4, 2027"
+            ]
+          },
+          {
+            "source": "research-track",
+            "snippet_sha256": "3b7806074dcf98c435424f64791c0c747e83f24597f26ba7b57a958aec98a358",
+            "quote": "All deadlines are end-of-day in the Anywhere on Earth (AoE) time zone.",
+            "highlights": [
+              "end-of-day in the Anywhere on Earth (AoE)"
+            ]
+          }
+        ],
+        "note": "研究主轨第二轮作者回复截止为 4 月 4 日 AoE 日末。"
+      },
+      "proposal_sha256": "c07e2bfc17f67215d5b3772b09672208663dee97b9f72f0b1ce496b3fd9cf02b",
+      "undo": {
+        "before": {
+          "record": {
+            "id": "kdd.cycle2.rebuttal",
+            "title": "第二轮作者回复截止",
+            "compact_title": "KDD 二轮回复",
+            "at": null,
+            "date_label": "官方尚未公布",
+            "detail_label": "公布后替换历史预测",
+            "symbol": "bubble.left.and.bubble.right.fill",
+            "historical_key": "rebuttal_deadline",
+            "target_year": 2027
+          },
+          "claim": {
+            "value": null,
+            "status": "newly_announced",
+            "evidence": [
+              {
+                "source": "research-track",
+                "snippet_sha256": "2fd4185b57eb2958077cd498f0ba5fce5a647273151ecd018c90f23ac23067b5",
+                "quote": "Author Rebuttal Period: March 22 – April 4, 2027",
+                "highlights": [
+                  "April 4, 2027"
+                ]
+              },
+              {
+                "source": "research-track",
+                "snippet_sha256": "3b7806074dcf98c435424f64791c0c747e83f24597f26ba7b57a958aec98a358",
+                "quote": "All deadlines are end-of-day in the Anywhere on Earth (AoE) time zone.",
+                "highlights": [
+                  "end-of-day in the Anywhere on Earth (AoE)"
+                ]
+              }
+            ],
+            "note": "研究主轨第二轮作者回复截止为 4 月 4 日 AoE 日末。",
+            "candidate": {
+              "value": "2027-04-04",
+              "status": "date_only",
+              "evidence": [
+                {
+                  "source": "research-track",
+                  "snippet_sha256": "2fd4185b57eb2958077cd498f0ba5fce5a647273151ecd018c90f23ac23067b5",
+                  "quote": "Author Rebuttal Period: March 22 – April 4, 2027",
+                  "highlights": [
+                    "April 4, 2027"
+                  ]
+                },
+                {
+                  "source": "research-track",
+                  "snippet_sha256": "3b7806074dcf98c435424f64791c0c747e83f24597f26ba7b57a958aec98a358",
+                  "quote": "All deadlines are end-of-day in the Anywhere on Earth (AoE) time zone.",
+                  "highlights": [
+                    "end-of-day in the Anywhere on Earth (AoE)"
+                  ]
+                }
+              ],
+              "note": "研究主轨第二轮作者回复截止为 4 月 4 日 AoE 日末。"
+            }
+          }
+        },
+        "after_sha256": "02722327e75e620352bf5eb5a4bbebde7dbbfbd1f05c046b423497ac2d02c883",
+        "guard_sha256": "77ccce736aa8462ed0b4a62ae5be4eb0871320ed0d8fdda3513a201026b083a2",
+        "sha256": "718754d4b26748bf3e39cd2e4b727ed86c3a2c4c54080546d1a1a4fc3e32ece7"
+      }
+    },
+    {
+      "target": "current/kdd.cycle2.decision",
+      "action": "accept",
+      "reviewed_at": "2026-12-19T04:29:17Z",
+      "reason": "用户在本地对话中确认「审核均批准」。研究主轨第二轮 CFP 已明确 5 月 3 日通知结果，FAQ 仍未更新具体日期。官网未列通知时刻。",
+      "previous_value": null,
+      "proposal": {
+        "value": "2027-05-03",
+        "status": "date_only",
+        "evidence": [
+          {
+            "source": "research-track",
+            "snippet_sha256": "2fd4185b57eb2958077cd498f0ba5fce5a647273151ecd018c90f23ac23067b5",
+            "quote": "Notification: May 3, 2027",
+            "highlights": [
+              "May 3, 2027"
+            ]
+          }
+        ],
+        "note": "研究主轨第二轮 CFP 已明确 5 月 3 日通知结果，FAQ 仍未更新具体日期。官网未列通知时刻。"
+      },
+      "proposal_sha256": "dc328b3e7cc7b3ae073ac3dea483bf546843c2b89b8803ec56bcdfdd87e7bdc5",
+      "undo": {
+        "before": {
+          "record": {
+            "id": "kdd.cycle2.decision",
+            "title": "第二轮最终结果公布",
+            "compact_title": "KDD 二轮终审",
+            "at": null,
+            "date_label": "官方尚未公布",
+            "detail_label": "公布后替换历史预测",
+            "symbol": "checkmark.seal.fill",
+            "historical_key": "final_decision",
+            "target_year": 2027
+          },
+          "claim": {
+            "value": null,
+            "status": "newly_announced",
+            "evidence": [
+              {
+                "source": "research-track",
+                "snippet_sha256": "2fd4185b57eb2958077cd498f0ba5fce5a647273151ecd018c90f23ac23067b5",
+                "quote": "Notification: May 3, 2027",
+                "highlights": [
+                  "May 3, 2027"
+                ]
+              }
+            ],
+            "note": "研究主轨第二轮 CFP 已明确 5 月 3 日通知结果，FAQ 仍未更新具体日期。官网未列通知时刻。",
+            "candidate": {
+              "value": "2027-05-03",
+              "status": "date_only",
+              "evidence": [
+                {
+                  "source": "research-track",
+                  "snippet_sha256": "2fd4185b57eb2958077cd498f0ba5fce5a647273151ecd018c90f23ac23067b5",
+                  "quote": "Notification: May 3, 2027",
+                  "highlights": [
+                    "May 3, 2027"
+                  ]
+                }
+              ],
+              "note": "研究主轨第二轮 CFP 已明确 5 月 3 日通知结果，FAQ 仍未更新具体日期。官网未列通知时刻。"
+            }
+          }
+        },
+        "after_sha256": "b1c30ec9c4be0f4e8cf4b698a60eb8ac6bb013e2260faa62b635a7d3c22e134e",
+        "guard_sha256": "77ccce736aa8462ed0b4a62ae5be4eb0871320ed0d8fdda3513a201026b083a2",
+        "sha256": "5ee5817193bd4f0befa2de420de3db6b53da43928e384af6c28cdb547b24537e"
       }
     }
   ]

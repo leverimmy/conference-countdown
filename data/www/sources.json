@@ -15,7 +15,8 @@
       "kind": "html",
       "edition": 2027,
       "discover_links": true,
-      "section_pattern": "Research & Industry"
+      "start_text": "All deadlines are 11:59 PM Anywhere on Earth (AoE) unless otherwise specified",
+      "end_text": "Short Papers"
     },
     {
       "id": "openreview",

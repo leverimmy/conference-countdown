@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_verified": "2026-10-02",
+  "last_verified": "2026-12-19",
   "id": "acl",
   "edition": 2027,
   "name": "ACL 2027",
@@ -15,54 +15,46 @@
       "id": "acl.arr",
       "title": "ARR 投稿截止",
       "compact_title": "ACL 投稿",
-      "at": "2027-01-04T23:59:59-12:00",
-      "date_label": "2027 年 1 月 4 日 23:59:59 AoE",
-      "detail_label": "北京时间 2027 年 1 月 5 日 19:59:59",
+      "at": "2027-01-04T23:59:00-12:00",
+      "date_label": "2027 年 1 月 4 日 23:59:00 AoE",
+      "detail_label": "北京时间 2027 年 1 月 5 日 19:59:00",
       "symbol": "doc.badge.clock"
     },
     {
       "id": "acl.review",
       "title": "评审意见公布",
       "compact_title": "ACL 评审",
-      "at": null,
-      "date_label": "官方尚未公布",
-      "detail_label": "公布后替换历史预测",
-      "symbol": "doc.text.fill",
-      "historical_key": "review_release",
-      "target_year": 2027
+      "at": "2027-02-14T23:59:59-12:00",
+      "date_label": "2027 年 2 月 14 日 23:59:59 AoE",
+      "detail_label": "北京时间 2027 年 2 月 15 日 19:59:59",
+      "symbol": "doc.text.fill"
     },
     {
       "id": "acl.rebuttal",
       "title": "作者回复截止",
       "compact_title": "ACL 回复",
-      "at": null,
-      "date_label": "官方尚未公布",
-      "detail_label": "公布后替换历史预测",
-      "symbol": "bubble.left.and.bubble.right.fill",
-      "historical_key": "rebuttal_deadline",
-      "target_year": 2027
+      "at": "2027-02-18T23:59:00-12:00",
+      "date_label": "2027 年 2 月 18 日 23:59:00 AoE",
+      "detail_label": "北京时间 2027 年 2 月 19 日 19:59:00",
+      "symbol": "bubble.left.and.bubble.right.fill"
     },
     {
       "id": "acl.commitment",
       "title": "ACL Commitment 截止",
       "compact_title": "ACL 承诺",
-      "at": null,
-      "date_label": "官方尚未公布",
-      "detail_label": "公布后再更新提醒",
-      "symbol": "checkmark.seal",
-      "historical_key": "commitment_deadline",
-      "target_year": 2027
+      "at": "2027-03-15T23:59:00-12:00",
+      "date_label": "2027 年 3 月 15 日 23:59:00 AoE",
+      "detail_label": "北京时间 2027 年 3 月 16 日 19:59:00",
+      "symbol": "checkmark.seal"
     },
     {
       "id": "acl.decision",
       "title": "最终结果公布",
       "compact_title": "ACL 终审",
-      "at": null,
-      "date_label": "官方尚未公布",
-      "detail_label": "公布后替换历史预测",
-      "symbol": "checkmark.seal.fill",
-      "historical_key": "final_decision",
-      "target_year": 2027
+      "at": "2027-05-07T23:59:59-12:00",
+      "date_label": "2027 年 5 月 7 日 23:59:59 AoE",
+      "detail_label": "北京时间 2027 年 5 月 8 日 19:59:59",
+      "symbol": "checkmark.seal.fill"
     },
     {
       "id": "acl.conference",
@@ -72,6 +64,24 @@
       "date_label": "2027 年 8 月 17–22 日",
       "detail_label": "日本 · 京都",
       "symbol": "building.columns.fill"
+    },
+    {
+      "id": "acl.registration",
+      "at": "2027-01-06T23:59:00-12:00",
+      "title": "全体作者审稿注册截止",
+      "compact_title": "ACL 审稿注册",
+      "symbol": "person.badge.clock",
+      "date_label": "2027 年 1 月 6 日 23:59:00 AoE",
+      "detail_label": "北京时间 2027 年 1 月 7 日 19:59:00"
+    },
+    {
+      "id": "acl.meta",
+      "at": "2027-03-09T23:59:59-12:00",
+      "title": "ARR 汇总评审公布",
+      "compact_title": "ACL 汇总评审",
+      "symbol": "doc.on.doc",
+      "date_label": "2027 年 3 月 9 日 23:59:59 AoE",
+      "detail_label": "北京时间 2027 年 3 月 10 日 19:59:59"
     }
   ]
 }

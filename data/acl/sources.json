@@ -42,6 +42,13 @@
       "end_text": "*Topics of Interest* ACL 2027 has the goal of a broad technical program. Relevant topics for the conference include, but are not limited to, the following areas (in alphabetical order):"
     },
     {
+      "id": "arr-openreview",
+      "url": "https://api2.openreview.net/groups?id=aclweb.org/ACL/ARR/2027/January",
+      "kind": "json",
+      "edition": 2027,
+      "discover_links": false
+    },
+    {
       "id": "history-2022",
       "url": "https://2022.aclweb.org/post/acl-2022-chair-blog-post-faq.html",
       "kind": "html",

@@ -8,7 +8,7 @@
       "url": "https://acmweb2027.org/",
       "final_url": "https://www2027.thewebconf.org/",
       "status": 200,
-      "retrieved_at": "2026-11-30T03:41:48Z",
+      "retrieved_at": "2026-12-19T04:13:08Z",
       "snippets": [
         {
           "section": "",
@@ -27,13 +27,13 @@
         },
         {
           "section": "📍 Dublin Royal Convention Centre, Dublin, Ireland",
-          "text": "📍 Dublin Royal Convention Centre, Dublin, Ireland\nNews & Updates\n17 November 2026\nImportant dates for Web4All 2027 are now available.\n11 November 2026\nCall for Industry Innovation Forum proposals is now open.\nList of accepted workshops for The ACM Web Conference 2027 is now available.\n03 November 2026",
-          "sha256": "574def2f65d2b1a66d5574ffb5ee25f2995329a1d0c18aed2010bc14066caeeb"
+          "text": "📍 Dublin Royal Convention Centre, Dublin, Ireland\nNews & Updates\n13 December 2026\nIndustry Innovation Forum submission deadline has been extended to 07 January 2027.\n07 December 2026\nIndustry Showcase submission deadline has been extended to 07 January 2027.\n01 December 2026\nThe information regarding travel grant application for PhD Symposium track is now available here.",
+          "sha256": "676a1bcfaea927818279b8f70b610312abff802b043e1d54004118461b3293cb"
         },
         {
           "section": "📍 Dublin Royal Convention Centre, Dublin, Ireland",
-          "text": "Notice to authors: Preprints during the review period",
-          "sha256": "326db2fab7b16c542eba78e49daef33be0040a22cda61b6e4fd11ff3685b1c52"
+          "text": "17 November 2026\nImportant dates for Web4All 2027 are now available.\n11 November 2026\nCall for Industry Innovation Forum proposals is now open.\nList of accepted workshops for The ACM Web Conference 2027 is now available.\n03 November 2026\nNotice to authors: Preprints during the review period",
+          "sha256": "cfa42a08698d5d49a6d095ca0814610a1be72fc2225716d8487803beb8d85cc0"
         },
         {
           "section": "📍 Dublin Royal Convention Centre, Dublin, Ireland",
@@ -85,7 +85,7 @@
           "title": "Call for Resource Submissions"
         }
       ],
-      "sha256": "455361c1c925048bae31e629450c104c6f75b9eeef070d0490c174ebcf384d36"
+      "sha256": "cea13b9a90f8f2e256aa4973fc347bf7eefb25c414cd4936a777a608f80cf7c7"
     },
     "history-2022": {
       "extractor": "date-context-v1",
@@ -249,16 +249,16 @@
     },
     "important-dates": {
       "extractor": "date-context-v1",
-      "config_sha256": "9ffa85686a4b3d871829b90bfc05e5f65c25f5a64a39eab843eb3e4ec608864c",
+      "config_sha256": "f6afbe14de2f9a7a0892bf03567553af44f7bd0415339e0aad20b94b4dfb2674",
       "url": "https://acmweb2027.org/important-dates/",
       "final_url": "https://acmweb2027.org/important-dates/",
       "status": 200,
-      "retrieved_at": "2026-11-30T03:41:43Z",
+      "retrieved_at": "2026-12-19T04:16:52Z",
       "snippets": [
         {
-          "section": "Research & Industry Track Papers",
-          "text": "Research & Industry Track Papers\nAbstract Submission | [removed] 18 October 2026 [/removed]\nPaper Submission | [removed] 25 October 2026 [/removed]\nResult Release | 15 December 2026\nRebuttal Period | 15-20 December 2026\nNotification | 04 January 2027\nFinal Version Deadline | 31 January 2027",
-          "sha256": "704d2ef562c87e748b205e3c7ba12aadb162f5884fa9c5c42534fcaa2696ca84"
+          "section": "",
+          "text": "All deadlines are 11:59 PM Anywhere on Earth (AoE) unless otherwise specified\nResearch & Industry Track Papers\nAbstract Submission | [removed] 18 October 2026 [/removed]\nPaper Submission | [removed] 25 October 2026 [/removed]\nResult Release | [removed] 15 December 2026 [/removed]\nRebuttal Period | 15-20 December 2026\nNotification | 04 January 2027\nFinal Version Deadline | 31 January 2027",
+          "sha256": "70d939171394ee710c5f60f479a4f897f1da2c461459d940cfbec5e4af4b11b3"
         }
       ],
       "links": [
@@ -279,7 +279,7 @@
           "title": "Research Track Papers"
         }
       ],
-      "sha256": "d8b0bedbf20ee55c3c35ee64a748c3bf4ea5a8bbdd58d584cbaa23718d03f729"
+      "sha256": "f3374b5e47ac066b9fd388e9d53d8fcc78ba34f0118d63680b0a84fae99cb9f7"
     },
     "openreview": {
       "extractor": "date-context-v1",
@@ -287,7 +287,7 @@
       "url": "https://api2.openreview.net/groups?id=ACM.org/TheWebConf/2027/Conference_Long_Papers",
       "final_url": "https://api2.openreview.net/groups?id=ACM.org/TheWebConf/2027/Conference_Long_Papers",
       "status": 200,
-      "retrieved_at": "2026-11-30T03:41:43Z",
+      "retrieved_at": "2026-12-19T04:13:06Z",
       "snippets": [
         {
           "section": "/groups/0/cdate",
@@ -306,8 +306,8 @@
         },
         {
           "section": "/groups/0/mdate",
-          "text": "{\"path\": \"/groups/0/mdate\", \"value\": 1795900611201}\nUTC: 2026-11-28T21:16:51.201000+00:00",
-          "sha256": "807b3ae7eb54b1b6b3b51434d61e5a83772d05b19ad99f1f4ebcd95174d9c45e"
+          "text": "{\"path\": \"/groups/0/mdate\", \"value\": 1796306946655}\nUTC: 2026-12-03T14:09:06.655000+00:00",
+          "sha256": "7cfa9761f9533e9b8f43e74875d627e20745b733a434aa1046f4693e60cc7750"
         },
         {
           "section": "/groups/0/tcdate",
@@ -316,12 +316,12 @@
         },
         {
           "section": "/groups/0/tmdate",
-          "text": "{\"path\": \"/groups/0/tmdate\", \"value\": 1795900611201}\nUTC: 2026-11-28T21:16:51.201000+00:00",
-          "sha256": "162b7e5f693dff29a1c67c6d798ff2231e26d3cd1fcfe572e05027e6405171f7"
+          "text": "{\"path\": \"/groups/0/tmdate\", \"value\": 1796306946655}\nUTC: 2026-12-03T14:09:06.655000+00:00",
+          "sha256": "02f54cb65765b2ed90e583dbd8a9c976bddeb086c525e763c18a53f8312dec6d"
         }
       ],
       "links": [],
-      "sha256": "efecf3a7aabd77ebc956f85e860c35274ab271f944add88a4cadc388e6087cc4"
+      "sha256": "38ec152e17c9c8585a230c27fbaf20dcdf99f0322b76cd60b75d4fc15e850231"
     },
     "research-track": {
       "extractor": "date-context-v1",
@@ -380,7 +380,7 @@
       "evidence": [
         {
           "source": "important-dates",
-          "snippet_sha256": "704d2ef562c87e748b205e3c7ba12aadb162f5884fa9c5c42534fcaa2696ca84",
+          "snippet_sha256": "70d939171394ee710c5f60f479a4f897f1da2c461459d940cfbec5e4af4b11b3",
           "quote": "Abstract Submission | [removed] 18 October 2026 [/removed]",
           "highlights": [
             "18 October 2026"
@@ -401,9 +401,17 @@
           "highlights": [
             "18 October 2026"
           ]
+        },
+        {
+          "source": "important-dates",
+          "snippet_sha256": "70d939171394ee710c5f60f479a4f897f1da2c461459d940cfbec5e4af4b11b3",
+          "quote": "All deadlines are 11:59 PM Anywhere on Earth (AoE) unless otherwise specified",
+          "highlights": [
+            "11:59 PM Anywhere on Earth (AoE)"
+          ]
         }
       ],
-      "note": "人工确认采用来源中的日期 2026-10-18。 时刻按默认 23:59:59 AoE（UTC−12）计时。"
+      "note": "主会长文官网列 10 月 18 日，统一截止规则为 23:59 AoE，但 OpenReview 会场页列次日 13:00 UTC，比官网晚 61 分钟。保留已采用日期及默认时刻，不据此推断实际关站时间。"
     },
     "current/www.paper": {
       "value": "2026-10-25T23:59:59-12:00",
@@ -411,7 +419,7 @@
       "evidence": [
         {
           "source": "important-dates",
-          "snippet_sha256": "704d2ef562c87e748b205e3c7ba12aadb162f5884fa9c5c42534fcaa2696ca84",
+          "snippet_sha256": "70d939171394ee710c5f60f479a4f897f1da2c461459d940cfbec5e4af4b11b3",
           "quote": "Paper Submission | [removed] 25 October 2026 [/removed]",
           "highlights": [
             "25 October 2026"
@@ -432,9 +440,17 @@
           "highlights": [
             "25 October 2026"
           ]
+        },
+        {
+          "source": "important-dates",
+          "snippet_sha256": "70d939171394ee710c5f60f479a4f897f1da2c461459d940cfbec5e4af4b11b3",
+          "quote": "All deadlines are 11:59 PM Anywhere on Earth (AoE) unless otherwise specified",
+          "highlights": [
+            "11:59 PM Anywhere on Earth (AoE)"
+          ]
         }
       ],
-      "note": "人工确认采用来源中的日期 2026-10-25。 时刻按默认 23:59:59 AoE（UTC−12）计时。"
+      "note": "主会长文官网列 10 月 25 日，统一截止规则为 23:59 AoE，但 OpenReview 会场页列次日 13:00 UTC，比官网晚 61 分钟。保留已采用日期及默认时刻，不据此推断实际关站时间。"
     },
     "current/www.review": {
       "value": "2026-12-15T23:59:59-12:00",
@@ -450,8 +466,8 @@
         },
         {
           "source": "important-dates",
-          "snippet_sha256": "704d2ef562c87e748b205e3c7ba12aadb162f5884fa9c5c42534fcaa2696ca84",
-          "quote": "Result Release | 15 December 2026",
+          "snippet_sha256": "70d939171394ee710c5f60f479a4f897f1da2c461459d940cfbec5e4af4b11b3",
+          "quote": "Result Release | [removed] 15 December 2026 [/removed]",
           "highlights": [
             "15 December 2026"
           ]
@@ -468,8 +484,8 @@
       "note": "用户在本地对话中确认「全部同意」。2026-10-16 核对：Research Track、Important Dates 与 Industry Track 均列初审结果为 2026-12-15。 时刻按默认 23:59:59 AoE（UTC−12）计时。"
     },
     "current/www.rebuttal": {
-      "value": "2026-12-20T23:59:59-12:00",
-      "status": "date_only",
+      "value": "2026-12-20T23:59:00-12:00",
+      "status": "supported",
       "evidence": [
         {
           "source": "research-track",
@@ -481,22 +497,14 @@
         },
         {
           "source": "important-dates",
-          "snippet_sha256": "704d2ef562c87e748b205e3c7ba12aadb162f5884fa9c5c42534fcaa2696ca84",
-          "quote": "Rebuttal Period | 15-20 December 2026",
+          "snippet_sha256": "70d939171394ee710c5f60f479a4f897f1da2c461459d940cfbec5e4af4b11b3",
+          "quote": "All deadlines are 11:59 PM Anywhere on Earth (AoE) unless otherwise specified",
           "highlights": [
-            "20 December 2026"
-          ]
-        },
-        {
-          "source": "industry-track",
-          "snippet_sha256": "0d3992f75782c1373e288e9498e811bdf94f3e0f96dcbaf66fb64e9bdd38514e",
-          "quote": "15-20 December 2026 | Research & Industry Track Paper Rebuttal Period",
-          "highlights": [
-            "20 December 2026"
+            "11:59 PM Anywhere on Earth (AoE)"
           ]
         }
       ],
-      "note": "用户在本地对话中确认「全部同意」。2026-10-16 核对：Research Track、Important Dates 与 Industry Track 均列作者回复窗口为 2026-12-15 至 2026-12-20；作者回复截止采用窗口结束日 2026-12-20。 时刻按默认 23:59:59 AoE（UTC−12）计时。"
+      "note": "用户在本地对话中确认「审核均批准」。主会长文回复期为 12 月 15–20 日。日期页明确截止时刻为 23:59 AoE，比原默认值早 59 秒，即北京时间 12 月 21 日 19:59。"
     },
     "current/www.decision": {
       "value": "2027-01-04T23:59:59-12:00",
@@ -504,7 +512,7 @@
       "evidence": [
         {
           "source": "important-dates",
-          "snippet_sha256": "704d2ef562c87e748b205e3c7ba12aadb162f5884fa9c5c42534fcaa2696ca84",
+          "snippet_sha256": "70d939171394ee710c5f60f479a4f897f1da2c461459d940cfbec5e4af4b11b3",
           "quote": "Notification | 04 January 2027",
           "highlights": [
             "04 January 2027"
@@ -2028,6 +2036,107 @@
         "after_sha256": "c0afa8a606b1554cd520d4ef9d124dc09ce6099f46fe19c07726fddd9ef54a3b",
         "guard_sha256": "223a2474f3b5353b0b52be235ec66b456afde05b3b34a511e798bda1ae67ea0a",
         "sha256": "ab7068b4d65298ec49e46d2215b7fbc3cf74d13b8798488208f70714fbf3be11"
+      }
+    },
+    {
+      "target": "current/www.rebuttal",
+      "action": "accept",
+      "reviewed_at": "2026-12-19T04:29:17Z",
+      "reason": "用户在本地对话中确认「审核均批准」。主会长文回复期为 12 月 15–20 日。日期页明确截止时刻为 23:59 AoE，比原默认值早 59 秒，即北京时间 12 月 21 日 19:59。",
+      "previous_value": "2026-12-20T23:59:59-12:00",
+      "proposal": {
+        "value": "2026-12-20T23:59:00-12:00",
+        "status": "supported",
+        "evidence": [
+          {
+            "source": "research-track",
+            "snippet_sha256": "239c46b3b47b35752b7c9f7b0764d334095c719668acc35a1b1d16d117dc7cb2",
+            "quote": "Rebuttal Period | 15-20 December 2026",
+            "highlights": [
+              "20 December 2026"
+            ]
+          },
+          {
+            "source": "important-dates",
+            "snippet_sha256": "70d939171394ee710c5f60f479a4f897f1da2c461459d940cfbec5e4af4b11b3",
+            "quote": "All deadlines are 11:59 PM Anywhere on Earth (AoE) unless otherwise specified",
+            "highlights": [
+              "11:59 PM Anywhere on Earth (AoE)"
+            ]
+          }
+        ],
+        "note": "主会长文回复期为 12 月 15–20 日。日期页明确截止时刻为 23:59 AoE，比原默认值早 59 秒，即北京时间 12 月 21 日 19:59。"
+      },
+      "proposal_sha256": "de8c2f9af78257667983695290ff2430e433bce461663a429e9687fba9a35ea9",
+      "undo": {
+        "before": {
+          "record": {
+            "id": "www.rebuttal",
+            "title": "作者回复截止",
+            "compact_title": "WWW 回复",
+            "at": "2026-12-20T23:59:59-12:00",
+            "date_label": "2026 年 12 月 20 日 23:59:59 AoE",
+            "detail_label": "北京时间 2026 年 12 月 21 日 19:59:59",
+            "symbol": "bubble.left.and.bubble.right.fill"
+          },
+          "claim": {
+            "value": "2026-12-20T23:59:59-12:00",
+            "status": "conflict",
+            "evidence": [
+              {
+                "source": "research-track",
+                "snippet_sha256": "239c46b3b47b35752b7c9f7b0764d334095c719668acc35a1b1d16d117dc7cb2",
+                "quote": "Rebuttal Period | 15-20 December 2026",
+                "highlights": [
+                  "20 December 2026"
+                ]
+              },
+              {
+                "source": "important-dates",
+                "snippet_sha256": "70d939171394ee710c5f60f479a4f897f1da2c461459d940cfbec5e4af4b11b3",
+                "quote": "Rebuttal Period | 15-20 December 2026",
+                "highlights": [
+                  "20 December 2026"
+                ]
+              },
+              {
+                "source": "industry-track",
+                "snippet_sha256": "0d3992f75782c1373e288e9498e811bdf94f3e0f96dcbaf66fb64e9bdd38514e",
+                "quote": "15-20 December 2026 | Research & Industry Track Paper Rebuttal Period",
+                "highlights": [
+                  "20 December 2026"
+                ]
+              }
+            ],
+            "note": "主会长文回复期为 12 月 15–20 日。日期页明确截止时刻为 23:59 AoE，比原默认值早 59 秒，即北京时间 12 月 21 日 19:59。",
+            "candidate": {
+              "value": "2026-12-20T23:59:00-12:00",
+              "status": "supported",
+              "evidence": [
+                {
+                  "source": "research-track",
+                  "snippet_sha256": "239c46b3b47b35752b7c9f7b0764d334095c719668acc35a1b1d16d117dc7cb2",
+                  "quote": "Rebuttal Period | 15-20 December 2026",
+                  "highlights": [
+                    "20 December 2026"
+                  ]
+                },
+                {
+                  "source": "important-dates",
+                  "snippet_sha256": "70d939171394ee710c5f60f479a4f897f1da2c461459d940cfbec5e4af4b11b3",
+                  "quote": "All deadlines are 11:59 PM Anywhere on Earth (AoE) unless otherwise specified",
+                  "highlights": [
+                    "11:59 PM Anywhere on Earth (AoE)"
+                  ]
+                }
+              ],
+              "note": "主会长文回复期为 12 月 15–20 日。日期页明确截止时刻为 23:59 AoE，比原默认值早 59 秒，即北京时间 12 月 21 日 19:59。"
+            }
+          }
+        },
+        "after_sha256": "2e10ab6af699962d8f7063278f66aea837c9a5880a3f58a85bd0216fd2fff28c",
+        "guard_sha256": "7afff5426ce1f59082d94a54a0cbcd593963ba2eacddbc6aff6d495ef0867dfb",
+        "sha256": "6203ce4441cec8eac51d2acbd9743d88aeef03df06fb76de5adfb9dc8b442abe"
       }
     }
   ]

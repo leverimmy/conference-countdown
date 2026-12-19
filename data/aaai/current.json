@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_verified": "2026-10-12",
+  "last_verified": "2026-12-19",
   "id": "aaai",
   "edition": 2027,
   "name": "AAAI 2027",
@@ -64,6 +64,15 @@
       "date_label": "2027 年 2 月 16–23 日",
       "detail_label": "加拿大 · 蒙特利尔",
       "symbol": "building.columns.fill"
+    },
+    {
+      "id": "aaai.review",
+      "at": "2026-10-24T23:59:59-12:00",
+      "title": "评审意见公布／作者反馈开始",
+      "compact_title": "AAAI 评审",
+      "symbol": "text.bubble",
+      "date_label": "2026 年 10 月 24 日 23:59:59 AoE",
+      "detail_label": "北京时间 2026 年 10 月 25 日 19:59:59"
     }
   ]
 }

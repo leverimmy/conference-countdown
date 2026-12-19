@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_verified": "2026-11-30",
+  "last_verified": "2026-12-19",
   "id": "icml",
   "edition": 2027,
   "name": "ICML 2027",
@@ -84,6 +84,15 @@
       "symbol": "bubble.left.and.bubble.right",
       "date_label": "2027 年 4 月 7 日 23:59:59 AoE",
       "detail_label": "北京时间 2027 年 4 月 8 日 19:59:59"
+    },
+    {
+      "id": "icml.fee",
+      "at": "2027-01-28T23:59:59-12:00",
+      "title": "投稿费缴纳截止（未获豁免）",
+      "compact_title": "ICML 缴费",
+      "symbol": "creditcard",
+      "date_label": "2027 年 1 月 28 日 23:59:59 AoE",
+      "detail_label": "北京时间 2027 年 1 月 29 日 19:59:59"
     }
   ]
 }

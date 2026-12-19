@@ -270,6 +270,45 @@
       ],
       "links": [],
       "sha256": "ec9c99a79ffeab7936928c7f4776aec8c507d479b0cc30cc3f3f970cae447685"
+    },
+    "conference-site": {
+      "extractor": "date-context-v1",
+      "config_sha256": "bdec308a32d9058cdb9a0cc98d1bfa9d63493f6f45dd0728fe939a348f2a9145",
+      "url": "https://2027.emnlp.org/",
+      "final_url": "https://2027.emnlp.org/",
+      "status": 200,
+      "retrieved_at": "2026-12-19T04:16:50Z",
+      "snippets": [
+        {
+          "section": "Welcome!",
+          "text": "Welcome!\nWelcome to the website for the 2027 Conference on Empirical Methods in Natural Language Processing (EMNLP 2027). Conference details will be announced soon.",
+          "sha256": "d611cffd6f954ada0be36affec7255369c31406726bec0e30f3be02701f2fccc"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://2027.emnlp.org/calls/main_conference_papers/",
+          "title": "Calls"
+        }
+      ],
+      "sha256": "d8f5e7dd11a3beb9fc9dece8d59fac69c2ebbeb9dd62697d48c69b58b58697f3"
+    },
+    "main-papers": {
+      "extractor": "date-context-v1",
+      "config_sha256": "ac6f16743d174572dc0b4355970c145bdbe22c814879192ff2f487c6eb6f37c1",
+      "url": "https://2027.emnlp.org/calls/main_conference_papers/",
+      "final_url": "https://2027.emnlp.org/calls/main_conference_papers/",
+      "status": 200,
+      "retrieved_at": "2026-12-19T04:16:50Z",
+      "snippets": [
+        {
+          "section": "Call for Main Conference Papers",
+          "text": "Call for Main Conference Papers\nThe call for papers for EMNLP 2027 will be announced soon.",
+          "sha256": "e6cccfd0e99eaa6a629a6f49275383ddb8d51a28eba8d79b5c7c8777cbc2f250"
+        }
+      ],
+      "links": [],
+      "sha256": "105c473e0056847631d8c0491f112830c17030216e33e845e8a0c218fbd2594c"
     }
   },
   "claims": {
@@ -797,5 +836,108 @@
       ],
       "note": "对应该届会期边界，包含页面列出的教程、研讨会或 Expo，并非单独一场报告的时间。"
     }
-  }
+  },
+  "decisions": [
+    {
+      "target": "source/conference-site",
+      "action": "accept",
+      "reviewed_at": "2026-12-19T04:29:17Z",
+      "reason": "用户在本地对话中确认「审核均批准」。本轮新增的官方来源。",
+      "proposal": {
+        "id": "conference-site",
+        "url": "https://2027.emnlp.org/",
+        "kind": "html",
+        "edition": 2027,
+        "discover_links": true,
+        "candidate": true
+      },
+      "proposal_sha256": "bf51b257f6d3e7d852e18a326cf1a192407a72ea99faecc7e66e4e9746e289ec",
+      "undo": {
+        "before": {
+          "config": {
+            "id": "conference-site",
+            "url": "https://2027.emnlp.org/",
+            "kind": "html",
+            "edition": 2027,
+            "discover_links": true,
+            "candidate": true
+          },
+          "index": 2,
+          "snapshot": {
+            "extractor": "date-context-v1",
+            "config_sha256": "bdec308a32d9058cdb9a0cc98d1bfa9d63493f6f45dd0728fe939a348f2a9145",
+            "url": "https://2027.emnlp.org/",
+            "final_url": "https://2027.emnlp.org/",
+            "status": 200,
+            "retrieved_at": "2026-12-19T04:16:50Z",
+            "snippets": [
+              {
+                "section": "Welcome!",
+                "text": "Welcome!\nWelcome to the website for the 2027 Conference on Empirical Methods in Natural Language Processing (EMNLP 2027). Conference details will be announced soon.",
+                "sha256": "d611cffd6f954ada0be36affec7255369c31406726bec0e30f3be02701f2fccc"
+              }
+            ],
+            "links": [
+              {
+                "url": "https://2027.emnlp.org/calls/main_conference_papers/",
+                "title": "Calls"
+              }
+            ],
+            "sha256": "d8f5e7dd11a3beb9fc9dece8d59fac69c2ebbeb9dd62697d48c69b58b58697f3"
+          }
+        },
+        "after_sha256": "7f5497f9ff27434ea8de6d84e4f635e56b16b5039be9033b115999604ba15a30",
+        "guard_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "sha256": "3de0f8a215887f3ef045861c6c20f9eaa5ed79c497c41de3600ac6468a2eed77"
+      }
+    },
+    {
+      "target": "source/main-papers",
+      "action": "accept",
+      "reviewed_at": "2026-12-19T04:29:17Z",
+      "reason": "用户在本地对话中确认「审核均批准」。本轮新增的官方来源。",
+      "proposal": {
+        "id": "main-papers",
+        "url": "https://2027.emnlp.org/calls/main_conference_papers/",
+        "kind": "html",
+        "edition": 2027,
+        "discover_links": false,
+        "candidate": true
+      },
+      "proposal_sha256": "1e0fb55b7a5ea1610ba55e6bba315fea8069eeefc32273a4c4dcfdde9bc91e8a",
+      "undo": {
+        "before": {
+          "config": {
+            "id": "main-papers",
+            "url": "https://2027.emnlp.org/calls/main_conference_papers/",
+            "kind": "html",
+            "edition": 2027,
+            "discover_links": false,
+            "candidate": true
+          },
+          "index": 3,
+          "snapshot": {
+            "extractor": "date-context-v1",
+            "config_sha256": "ac6f16743d174572dc0b4355970c145bdbe22c814879192ff2f487c6eb6f37c1",
+            "url": "https://2027.emnlp.org/calls/main_conference_papers/",
+            "final_url": "https://2027.emnlp.org/calls/main_conference_papers/",
+            "status": 200,
+            "retrieved_at": "2026-12-19T04:16:50Z",
+            "snippets": [
+              {
+                "section": "Call for Main Conference Papers",
+                "text": "Call for Main Conference Papers\nThe call for papers for EMNLP 2027 will be announced soon.",
+                "sha256": "e6cccfd0e99eaa6a629a6f49275383ddb8d51a28eba8d79b5c7c8777cbc2f250"
+              }
+            ],
+            "links": [],
+            "sha256": "105c473e0056847631d8c0491f112830c17030216e33e845e8a0c218fbd2594c"
+          }
+        },
+        "after_sha256": "6fd4d8e980a9a91a89db6244aa99ec8e7eac354e2a5f96b2b1048f4e91c508af",
+        "guard_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "sha256": "407820da0de567b8ffc35f4f9452a4c5ebc25e4efba2f8ca9379ad87a1706583"
+      }
+    }
+  ]
 }
