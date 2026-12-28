@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_verified": "2026-08-14",
+  "last_verified": "2026-12-28",
   "id": "emnlp",
   "edition": 2027,
   "name": "EMNLP 2027",
@@ -15,12 +15,10 @@
       "id": "emnlp.paper",
       "title": "ARR 投稿截止",
       "compact_title": "EMNLP 投稿",
-      "at": null,
-      "date_label": "官方尚未公布",
-      "detail_label": "公布后替换历史预测",
-      "symbol": "doc.badge.clock",
-      "historical_key": "paper_deadline",
-      "target_year": 2027
+      "at": "2027-04-05T23:59:59-12:00",
+      "date_label": "2027 年 4 月 5 日 23:59:59 AoE",
+      "detail_label": "北京时间 2027 年 4 月 6 日 19:59:59",
+      "symbol": "doc.badge.clock"
     },
     {
       "id": "emnlp.review",
@@ -70,12 +68,10 @@
       "id": "emnlp.conference",
       "title": "会议开幕",
       "compact_title": "EMNLP 开会",
-      "at": null,
-      "date_label": "2027 年 11 月上旬（具体日期待公布）",
-      "detail_label": "墨西哥 · 坎昆",
-      "symbol": "building.columns.fill",
-      "historical_key": "conference_start",
-      "target_year": 2027
+      "at": "2027-11-02T23:59:59-12:00",
+      "date_label": "2027 年 11 月 2 日 23:59:59 AoE",
+      "detail_label": "北京时间 2027 年 11 月 3 日 19:59:59",
+      "symbol": "building.columns.fill"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_verified": "2026-10-26",
+  "last_verified": "2026-12-28",
   "id": "icme",
   "edition": 2027,
   "name": "ICME 2027",
@@ -15,9 +15,9 @@
       "id": "icme.paper",
       "title": "全文提交截止",
       "compact_title": "ICME 全文",
-      "at": "2026-12-30T23:59:59-12:00",
-      "date_label": "2026 年 12 月 30 日 23:59:59 AoE",
-      "detail_label": "北京时间 2026 年 12 月 31 日 19:59:59",
+      "at": "2027-01-10T23:59:59-12:00",
+      "date_label": "2027 年 1 月 10 日 23:59:59 AoE",
+      "detail_label": "北京时间 2027 年 1 月 11 日 19:59:59",
       "symbol": "paperplane"
     },
     {

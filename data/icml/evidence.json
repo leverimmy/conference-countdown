@@ -8,7 +8,7 @@
       "url": "https://icml.cc/Conferences/FutureMeetings",
       "final_url": "https://icml.cc/Conferences/FutureMeetings",
       "status": 200,
-      "retrieved_at": "2026-11-04T01:20:09Z",
+      "retrieved_at": "2026-12-28T11:02:18Z",
       "snippets": [
         {
           "section": "Future Meetings",
@@ -28,9 +28,13 @@
         {
           "url": "https://icml.cc/Conferences/2027/Dates",
           "title": "Dates"
+        },
+        {
+          "url": "https://icml.cc/accounts/login?nextp=/Conferences/2027/CallForPapers ",
+          "title": "Login"
         }
       ],
-      "sha256": "5ff2a1dc761eb6be8c4657069b513b9ba5825201d60e5f67e64fa84f3c6639ee"
+      "sha256": "d33295d0c9ece14d19b6b6a97fefd31c9e4e4305b17881f9dd7a662152ee8c89"
     },
     "history-2022": {
       "extractor": "date-context-v1",
@@ -320,7 +324,7 @@
       "url": "https://icml.cc/Conferences/2027",
       "final_url": "https://icml.cc/Conferences/2027",
       "status": 200,
-      "retrieved_at": "2026-12-19T04:13:22Z",
+      "retrieved_at": "2026-12-28T11:02:18Z",
       "snippets": [
         {
           "section": "ICML 2027",
@@ -329,8 +333,8 @@
         },
         {
           "section": "Latest Announcements",
-          "text": "Stay updated with conference news\nICML 2027 dates and location confirmed: Riocentro, Rio de Janeiro, Brazil, July 31 – August 6, 2027 (July 31: Expo Day; August 1: Tutorials; August 2–4: Main Conference; August 5–6: Workshops).\nThe ICML 2027 Call for Papers will be posted soon.",
-          "sha256": "880ef4d6b88e2b9d47b80d0a5c4b0d837c612f8d20ab32fdb8dada3d04b28dee"
+          "text": "Stay updated with conference news\nDecember 23, 2026: The ICML 2027 Call for Workshops has been posted.\nICML 2027 dates and location confirmed: Riocentro, Rio de Janeiro, Brazil, July 31 – August 6, 2027 (July 31: Expo Day; August 1: Tutorials; August 2–4: Main Conference; August 5–6: Workshops).\nThe ICML 2027 Call for Papers will be posted soon.",
+          "sha256": "882a3fd1f89b62aeadd966d1101485c6d33daea7e97dbfdf5882aa131125b84e"
         },
         {
           "section": "Latest ICML Blog Entries",
@@ -349,17 +353,17 @@
         },
         {
           "section": "Important Dates",
-          "text": "Paper Submission Opens for Main Conference\nJan 08 '27 *\nAbstract Submission Deadline\nJan 14 '27 (Anywhere on Earth)\nFull Paper Submission Deadline\nJan 22 '27 (Anywhere on Earth)\nAuthor Notification ( Final Decisions)\nMay 03 '27 *",
-          "sha256": "7820e0aa467a1a66242678eea101df8c73326f28499731e91c6ee8fb7ad6eb2a"
+          "text": "Workshop Application Open\nJan 04 '27 *\nPaper Submission Opens for Main Conference\nJan 08 '27 *\nAbstract Submission Deadline\nJan 14 '27 (Anywhere on Earth)\nFull Paper Submission Deadline\nJan 22 '27 (Anywhere on Earth)",
+          "sha256": "2101ab7551031abced2aa6266553a775bf494028663910bf83b24178ebb02a00"
         },
         {
           "section": "Important Dates",
-          "text": "View All Dates",
-          "sha256": "50aed5e52ef40f0030bcc47cf8de7191991889095164d76a682326d911b68f9b"
+          "text": "Workshop Application Deadline\nJan 29 '27 (Anywhere on Earth)\nWorkshop Application Notification\nFeb 26 '27 *\nAuthor Notification ( Final Decisions)\nMay 03 '27 *\nView All Dates",
+          "sha256": "73daf4a33f12ac30dc3196b7dc35376523c7e57c44c1ab7e67793fe213375a84"
         }
       ],
       "links": [],
-      "sha256": "f6d15b9945ab0ffdfd9ab7dd8f4e6463bab217e8f8254460eb170e0511d02d50"
+      "sha256": "0fe94ecd5856ae420d6f6f03e6a56ac87db8848ba3ee837a21708c9a1e8369ae"
     },
     "dates": {
       "extractor": "date-context-v1",
@@ -367,7 +371,7 @@
       "url": "https://icml.cc/Conferences/2027/Dates",
       "final_url": "https://icml.cc/Conferences/2027/Dates",
       "status": 200,
-      "retrieved_at": "2026-11-30T03:42:04Z",
+      "retrieved_at": "2026-12-28T11:02:18Z",
       "snippets": [
         {
           "section": "ICML 2027 Meeting Dates",
@@ -376,12 +380,17 @@
         },
         {
           "section": "Dates and Deadlines",
-          "text": "Paper Submissions\nSuggested OpenReview Account Creation Deadline | Dec 31 '26 (Anywhere on Earth)\nPaper Submission Opens for Main Conference | Jan 08 '27\nAbstract Submission Deadline | Jan 14 '27 (Anywhere on Earth)\nFull Paper Submission Deadline | Jan 22 '27 (Anywhere on Earth)\nFirst-Stage Rejection Notification | Feb 23 '27\nAuthor Notification (Final Decisions) | May 03 '27\nSuccessful Page Load",
-          "sha256": "3689839ef40ba14b1b160c55210e45422ca7bfa87cf23782dd1eeebdc9852d04"
+          "text": "Paper Submissions\nSuggested OpenReview Account Creation Deadline | Dec 31 '26 (Anywhere on Earth)\nPaper Submission Opens for Main Conference | Jan 08 '27\nAbstract Submission Deadline | Jan 14 '27 (Anywhere on Earth)\nFull Paper Submission Deadline | Jan 22 '27 (Anywhere on Earth)\nFirst-Stage Rejection Notification | Feb 23 '27\nAuthor Notification (Final Decisions) | May 03 '27\nWorkshops",
+          "sha256": "908d15267fe59dab035a4d4ae33e76cc618a205264f797af13bcb5c69d253755"
+        },
+        {
+          "section": "Dates and Deadlines",
+          "text": "Workshop Application Open | Jan 04 '27\nWorkshop Application Deadline | Jan 29 '27 (Anywhere on Earth)\nWorkshop Application Notification | Feb 26 '27\nSuggested Submission Date for Workshop Contributions | Apr 30 '27 (Anywhere on Earth)\nUniversal notification deadline for all submissions to individual ICML workshops | Jun 01 '27 (Anywhere on Earth)\nSuccessful Page Load",
+          "sha256": "9191291ca6080cea651b42aa89cc21b5b31b0e8d7199f9eaf32e8655b42eff4a"
         }
       ],
       "links": [],
-      "sha256": "cb426608e462b1fde6c1e55f30a722d82420af8d62b3845acc5b707ca3bcc7ae"
+      "sha256": "db7878f35d4395a7fbe45b48716054838d4e737db148cb47e0fa47dc0fb0d396"
     },
     "call-for-papers": {
       "extractor": "date-context-v1",
@@ -389,7 +398,7 @@
       "url": "https://icml.cc/Conferences/2027/CallForPapers",
       "final_url": "https://icml.cc/Conferences/2027/CallForPapers",
       "status": 200,
-      "retrieved_at": "2026-12-19T04:13:22Z",
+      "retrieved_at": "2026-12-28T11:02:18Z",
       "snippets": [
         {
           "section": "ICML 2027 Call For Papers",
@@ -398,8 +407,8 @@
         },
         {
           "section": "ICML 2027 Call For Papers",
-          "text": "Authors will be able to request the fee waiver or discount after the full submission deadline. The eligibility will be determined based on the information in OpenReview profiles, so ensure that the information is accurate. Note that falsifying or omitting biographic information in an OpenReview profile is a violation of both ICML and OpenReview policies, and may lead to desk rejection or other penalties.\nChange in policy: two-stage reviewing process: ICML 2027 will review submissions in two stages. In the first stage, the area chair assigned to each paper decides whether it should proceed to the second stage. Papers that would clearly not be accepted receive a first-stage rejection. Every proposed first-stage reject must be confirmed by a senior area chair, and when in doubt, papers go to full review. Authors of papers that receive a first-stage rejection will be notified by February 23, 2027 with a short justification. All other papers go through the usual review process, and final decisions will be announced on May 3, 2027. This process is similar to the expedited initial review used by many top journals, where an editor or senior reviewer assesses whether a submission is sufficiently competitive to warrant a full round of external review. We recognize that any early-stage review process carries some risk that a good paper could be rejected prematurely. The requirement that every first-stage rejection be reviewed by both an AC and an SAC, together with the principle that papers should proceed to full review whenever there is doubt, is intended to minimize this risk. The goal of this process is to reduce the number of low-quality papers that go through full review.\nChange in policy: contribution type in submission/reviewing: ICML 2027 asks all authors to select the Contribution Type that best reflects the primary scientific contribution of their submission. The available types are General (most papers) , Theory , Application-driven , Concept and Feasibility , Negative Results , Datasets, Evaluations and Benchmarks, and Position papers. Contribution types were introduced at NeurIPS 2026. They will be used to help guide reviewing and as one factor in reviewer and Area Chair matching. Authors should select the type that best represents the main contribution of the paper, recognizing that submissions may naturally contain elements of multiple types. Please see the full ICML 2027 Contribution Types Policy and Guidance for detailed descriptions and reviewing expectations.",
-          "sha256": "94449335a633a2d607a0f978016b50c9afcc0c94597fc668a7bf342f6425e45d"
+          "text": "Authors will be able to request the fee waiver or discount after the full submission deadline, see the openreview website for more details . The eligibility will be determined based on the information in OpenReview profiles, so ensure that the information is accurate. Note that falsifying or omitting biographic information in an OpenReview profile is a violation of both ICML and OpenReview policies, and may lead to desk rejection or other penalties.\nChange in policy: two-stage reviewing process: ICML 2027 will review submissions in two stages. In the first stage, the area chair assigned to each paper decides whether it should proceed to the second stage. Papers that would clearly not be accepted receive a first-stage rejection. Every proposed first-stage reject must be confirmed by a senior area chair, and when in doubt, papers go to full review. Authors of papers that receive a first-stage rejection will be notified by February 23, 2027 with a short justification. All other papers go through the usual review process, and final decisions will be announced on May 3, 2027. This process is similar to the expedited initial review used by many top journals, where an editor or senior reviewer assesses whether a submission is sufficiently competitive to warrant a full round of external review. We recognize that any early-stage review process carries some risk that a good paper could be rejected prematurely. The requirement that every first-stage rejection be reviewed by both an AC and an SAC, together with the principle that papers should proceed to full review whenever there is doubt, is intended to minimize this risk. The goal of this process is to reduce the number of low-quality papers that go through full review.\nChange in policy: contribution type in submission/reviewing: ICML 2027 asks all authors to select the Contribution Type that best reflects the primary scientific contribution of their submission. The available types are General (most papers) , Theory , Application-driven , Concept and Feasibility , Negative Results , Datasets, Evaluations and Benchmarks, and Position papers. Contribution types were introduced at NeurIPS 2026. They will be used to help guide reviewing and as one factor in reviewer and Area Chair matching. Authors should select the type that best represents the main contribution of the paper, recognizing that submissions may naturally contain elements of multiple types. Please see the full ICML 2027 Contribution Types Policy and Guidance for detailed descriptions and reviewing expectations.",
+          "sha256": "600de06a64d27dec2f5afe3554d1cfb6265613c2b116d4a9ee761657cb20accb"
         },
         {
           "section": "Important Dates and Submission Site",
@@ -413,7 +422,7 @@
         }
       ],
       "links": [],
-      "sha256": "71917cee6f122975add00aaf29b655afac3ec0f520d5ad9568ee1e11fdcc35e3"
+      "sha256": "1fe21ea45c4146dab6440700eb0ccd43a92ca73a7b7d05efbed9240af354651e"
     },
     "call-for-position-papers": {
       "extractor": "date-context-v1",
@@ -438,16 +447,16 @@
       "url": "https://icml.cc/Conferences/2027/ReviewerInstructions",
       "final_url": "https://icml.cc/Conferences/2027/ReviewerInstructions",
       "status": 200,
-      "retrieved_at": "2026-11-30T03:47:32Z",
+      "retrieved_at": "2026-12-28T11:02:19Z",
       "snippets": [
         {
           "section": "Important Dates",
-          "text": "Here is a tentative timeline of the reviewing process. All deadlines are 11:59 PM AoE (Anywhere on Earth, UTC−12):\nFull paper submission deadline: January 22, 2027 AOE\nBidding period : February 5 - February 11, 2027\nReviewing period : February 24 - March 16, 2027\nDeadline for reviews : March 16, 2027\nReviewer-Author discussion period : April 7 - April 13, 2027\nReviewer-AC discussion period : April 14 - April 22, 2027\nAuthor notification: May 3, 2027",
-          "sha256": "493fc8c5988df1cb2610938ffc8ab85b6ceb503b154adf856f469d8acdc8b8a5"
+          "text": "Here is a tentative timeline of the reviewing process. All deadlines are 11:59 PM AoE (Anywhere on Earth, UTC−12):\nFull paper submission deadline: January 22, 2027 11:59 PM AOE or\nBidding period : February 5 - February 11, 2027\nReviewing period : February 24 - March 16, 2027\nDeadline for reviews : March 16, 2027\nReviewer-Author discussion period : April 7 - April 13, 2027\nReviewer-AC discussion period : April 14 - April 22, 2027\nAuthor notification: May 3, 2027",
+          "sha256": "723d721c71d0e51091de5aca27d931685c39be2dec78658c3e97e5b312bfd88d"
         }
       ],
       "links": [],
-      "sha256": "247bb695bf26ad52b26310a8a1b9d1933f691f1be69e52b1581b092b1370b5ce"
+      "sha256": "64ddeb6180062248d3befccf2950978c6ea18f26d61bab101933cdd959a46064"
     },
     "author-response-guide": {
       "extractor": "date-context-v1",
@@ -482,7 +491,7 @@
         },
         {
           "source": "dates",
-          "snippet_sha256": "3689839ef40ba14b1b160c55210e45422ca7bfa87cf23782dd1eeebdc9852d04",
+          "snippet_sha256": "908d15267fe59dab035a4d4ae33e76cc618a205264f797af13bcb5c69d253755",
           "quote": "Abstract Submission Deadline | Jan 14 '27 (Anywhere on Earth)",
           "highlights": [
             "Jan 14 '27"
@@ -505,7 +514,7 @@
         },
         {
           "source": "dates",
-          "snippet_sha256": "3689839ef40ba14b1b160c55210e45422ca7bfa87cf23782dd1eeebdc9852d04",
+          "snippet_sha256": "908d15267fe59dab035a4d4ae33e76cc618a205264f797af13bcb5c69d253755",
           "quote": "Full Paper Submission Deadline | Jan 22 '27 (Anywhere on Earth)",
           "highlights": [
             "Jan 22 '27"
@@ -528,7 +537,7 @@
         },
         {
           "source": "reviewer-instructions",
-          "snippet_sha256": "493fc8c5988df1cb2610938ffc8ab85b6ceb503b154adf856f469d8acdc8b8a5",
+          "snippet_sha256": "723d721c71d0e51091de5aca27d931685c39be2dec78658c3e97e5b312bfd88d",
           "quote": "Reviewer-Author discussion period : April 7 - April 13, 2027",
           "highlights": [
             "April 7 - April 13, 2027"
@@ -543,7 +552,7 @@
       "evidence": [
         {
           "source": "reviewer-instructions",
-          "snippet_sha256": "493fc8c5988df1cb2610938ffc8ab85b6ceb503b154adf856f469d8acdc8b8a5",
+          "snippet_sha256": "723d721c71d0e51091de5aca27d931685c39be2dec78658c3e97e5b312bfd88d",
           "quote": "Reviewer-Author discussion period : April 7 - April 13, 2027",
           "highlights": [
             "April 13, 2027"
@@ -551,7 +560,7 @@
         },
         {
           "source": "reviewer-instructions",
-          "snippet_sha256": "493fc8c5988df1cb2610938ffc8ab85b6ceb503b154adf856f469d8acdc8b8a5",
+          "snippet_sha256": "723d721c71d0e51091de5aca27d931685c39be2dec78658c3e97e5b312bfd88d",
           "quote": "Here is a tentative timeline of the reviewing process. All deadlines are 11:59 PM AoE (Anywhere on Earth, UTC−12):",
           "highlights": [
             "tentative timeline",
@@ -575,7 +584,7 @@
       "evidence": [
         {
           "source": "call-for-papers",
-          "snippet_sha256": "94449335a633a2d607a0f978016b50c9afcc0c94597fc668a7bf342f6425e45d",
+          "snippet_sha256": "600de06a64d27dec2f5afe3554d1cfb6265613c2b116d4a9ee761657cb20accb",
           "quote": "All other papers go through the usual review process, and final decisions will be announced on May 3, 2027.",
           "highlights": [
             "May 3, 2027"
@@ -583,7 +592,7 @@
         },
         {
           "source": "dates",
-          "snippet_sha256": "3689839ef40ba14b1b160c55210e45422ca7bfa87cf23782dd1eeebdc9852d04",
+          "snippet_sha256": "908d15267fe59dab035a4d4ae33e76cc618a205264f797af13bcb5c69d253755",
           "quote": "Author Notification (Final Decisions) | May 03 '27",
           "highlights": [
             "May 03 '27"
@@ -598,7 +607,7 @@
       "evidence": [
         {
           "source": "conference-site",
-          "snippet_sha256": "880ef4d6b88e2b9d47b80d0a5c4b0d837c612f8d20ab32fdb8dada3d04b28dee",
+          "snippet_sha256": "882a3fd1f89b62aeadd966d1101485c6d33daea7e97dbfdf5882aa131125b84e",
           "quote": "ICML 2027 dates and location confirmed: Riocentro, Rio de Janeiro, Brazil, July 31 – August 6, 2027 (July 31: Expo Day; August 1: Tutorials; August 2–4: Main Conference; August 5–6: Workshops).",
           "highlights": [
             "July 31 – August 6, 2027"
@@ -984,7 +993,7 @@
       "evidence": [
         {
           "source": "call-for-papers",
-          "snippet_sha256": "94449335a633a2d607a0f978016b50c9afcc0c94597fc668a7bf342f6425e45d",
+          "snippet_sha256": "600de06a64d27dec2f5afe3554d1cfb6265613c2b116d4a9ee761657cb20accb",
           "quote": "Authors of papers that receive a first-stage rejection will be notified by February 23, 2027 with a short justification.",
           "highlights": [
             "February 23, 2027"
@@ -992,7 +1001,7 @@
         },
         {
           "source": "dates",
-          "snippet_sha256": "3689839ef40ba14b1b160c55210e45422ca7bfa87cf23782dd1eeebdc9852d04",
+          "snippet_sha256": "908d15267fe59dab035a4d4ae33e76cc618a205264f797af13bcb5c69d253755",
           "quote": "First-Stage Rejection Notification | Feb 23 '27",
           "highlights": [
             "Feb 23 '27"
@@ -1007,7 +1016,7 @@
       "evidence": [
         {
           "source": "reviewer-instructions",
-          "snippet_sha256": "493fc8c5988df1cb2610938ffc8ab85b6ceb503b154adf856f469d8acdc8b8a5",
+          "snippet_sha256": "723d721c71d0e51091de5aca27d931685c39be2dec78658c3e97e5b312bfd88d",
           "quote": "Reviewer-Author discussion period : April 7 - April 13, 2027",
           "highlights": [
             "April 7"
@@ -1015,7 +1024,7 @@
         },
         {
           "source": "reviewer-instructions",
-          "snippet_sha256": "493fc8c5988df1cb2610938ffc8ab85b6ceb503b154adf856f469d8acdc8b8a5",
+          "snippet_sha256": "723d721c71d0e51091de5aca27d931685c39be2dec78658c3e97e5b312bfd88d",
           "quote": "Here is a tentative timeline of the reviewing process. All deadlines are 11:59 PM AoE (Anywhere on Earth, UTC−12):",
           "highlights": [
             "tentative timeline",

@@ -24,6 +24,20 @@
       "discover_links": false
     },
     {
+      "id": "cfp-v7",
+      "url": "https://ieee-cas.org/files/ieeecass/2026-12/icme27-cfp_web-07.pdf",
+      "kind": "pdf",
+      "edition": 2027,
+      "discover_links": false
+    },
+    {
+      "id": "main-papers",
+      "kind": "html",
+      "url": "https://2027.ieeeicme.org/authors/call-for-papers",
+      "edition": 2027,
+      "discover_links": false
+    },
+    {
       "id": "history-2022",
       "url": "https://2022.ieeeicme.org/important-dates.html",
       "kind": "html",

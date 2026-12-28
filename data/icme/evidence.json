@@ -153,7 +153,7 @@
       "url": "https://ieee-cas.org/event/conference/2027-ieee-international-conference-multimedia-expo-icme",
       "final_url": "https://ieee-cas.org/event/conference/2027-ieee-international-conference-multimedia-expo-icme",
       "status": 200,
-      "retrieved_at": "2026-11-30T03:41:57Z",
+      "retrieved_at": "2026-12-28T11:02:11Z",
       "snippets": [
         {
           "section": "2027 IEEE International Conference on Multimedia & Expo (ICME)",
@@ -167,17 +167,17 @@
         },
         {
           "section": "ICME 2027 CFP.pdf",
-          "text": "Deadline:\n30 Dec 2026",
-          "sha256": "f8c5c3d70eb8da9d61266b533bd4255c7e91cab3d377538c2d34dd43358fbf1a"
+          "text": "Deadline:\n10 Jan 2027 (Extended)",
+          "sha256": "9a96d8fcce4aeef474dfd397eaf4b56ef8eadf66cee0aea7810cf205b0ee212b"
         }
       ],
       "links": [
         {
-          "url": "https://ieee-cas.org/files/ieeecass/2026-11/icme27-cfp_web-06.pdf",
+          "url": "https://ieee-cas.org/files/ieeecass/2026-12/icme27-cfp_web-07.pdf",
           "title": "ICME 2027 CFP.pdf"
         }
       ],
-      "sha256": "085aa061014cfcff5a4ad397b46658556f376c6cd47a81763078c59384c24aa8"
+      "sha256": "f4fb5e43f4db42a6eb4146d76c62f4379178f11d446eb9e4f875f4ae37e78736"
     },
     "call-for-papers": {
       "extractor": "date-context-v1",
@@ -217,7 +217,7 @@
       "url": "https://2027.ieeeicme.org/about/important-dates",
       "final_url": "https://2027.ieeeicme.org/about/important-dates",
       "status": 200,
-      "retrieved_at": "2026-11-04T01:20:09Z",
+      "retrieved_at": "2026-12-28T11:02:12Z",
       "snippets": [
         {
           "section": "Important Dates",
@@ -231,8 +231,8 @@
         },
         {
           "section": "Important Dates",
-          "text": "Grand Challenge Proposal Deadline\nDec 30, 2026\nRegular Paper Submission Deadline\n(Including Special Sessions)\nJan 09, 2027\nGrand Challenge Proposal Acceptance Notification\nFeb 26, 2027\nAuthor Rebuttal Starts",
-          "sha256": "5d4b654e90aa209ea6e1adfd1fcf92ca4cd7fd61d2adc712a23bb145028daa74"
+          "text": "Grand Challenge Proposal Deadline\nJan 09, 2027\nGrand Challenge Proposal Acceptance Notification\nJan 10, 2027\nRegular Paper Submission Deadline\n(Including Special Sessions)\nFeb 26, 2027\nAuthor Rebuttal Starts",
+          "sha256": "9845a11f1bc61757a26fc6318ba18cf34e9c19612aaa48dbc1dfe9cf21bbbc3f"
         },
         {
           "section": "Important Dates",
@@ -261,40 +261,92 @@
         }
       ],
       "links": [],
-      "sha256": "a411a2e5e756be922ad445cb4ff63400db87b6685a200f891fcf9beb5fdfe056"
+      "sha256": "4c4ad2ca928060398d72bbb653f146808d4d9f53fd4daaa82909f7e1834d8964"
+    },
+    "cfp-v7": {
+      "extractor": "date-context-v1",
+      "config_sha256": "aa1f0387a3a6528bf6941e0536be5d078b38f0f01565f704d8ffcf5e8e04d8a1",
+      "url": "https://ieee-cas.org/files/ieeecass/2026-12/icme27-cfp_web-07.pdf",
+      "final_url": "https://ieee-cas.org/files/ieeecass/2026-12/icme27-cfp_web-07.pdf",
+      "status": 200,
+      "retrieved_at": "2026-12-28T11:06:01Z",
+      "snippets": [
+        {
+          "section": "PDF",
+          "text": "CALL FOR PAPERS\nThe IEEE International Conference on Multimedia and Expo ICME 2027 will be held in Xiamen, China, from July 13\nto July 17, 2027. Since its launch in 2000, ICME has been the flagship multimedia conference jointly sponsored\nby four IEEE societies. The conference will feature high-quality oral and poster sessions, plenary talks, tutorials,",
+          "sha256": "c79bf0582452388ed76cfd2977988163a951dca7b08b08f09f213bea4d8e0e12"
+        },
+        {
+          "section": "PDF",
+          "text": "Calendar IMPORTANT DATES\nNovember 27, 2026\nSpecial Session proposals\nNovember 27, 2026\nWorkshop proposals\nDecember 4, 2026\nTutorial proposals\nDecember 18, 2026",
+          "sha256": "d6ae5277d654f115633ede920d35582da4dcf69cfd4c17829c5f2806defac4cc"
+        },
+        {
+          "section": "PDF",
+          "text": "Grand Challenge\nproposals\nJanuary 10, 2027\nRegular Paper Submissions\nincluding Special Sessions\nMarch 24, 2027\nRegular Paper Acceptance\nNotification",
+          "sha256": "a7a67ebb2b2fe9a0a7400bdb4148ecdbb1efb9f3e71662cd28c1108c339f8682"
+        },
+        {
+          "section": "PDF",
+          "text": "April 16, 2027\nPanel proposals\nApril 16, 2027\nDemo proposals\nApril 23, 2027\nIndustry Technology",
+          "sha256": "b6c190ce923d29beb61a73330890cf927070bf51c9f51331b72378bf15334f40"
+        }
+      ],
+      "links": [],
+      "sha256": "91b81d68e78efcfb5fb1e6f892c873b7d0c6a37b68f56489b62f2ef2ae4b3468"
+    },
+    "main-papers": {
+      "extractor": "date-context-v1",
+      "config_sha256": "eca42d46fe53573f835f7cde1d23824fe7695ff84ea65b052a29de7a5834410f",
+      "url": "https://2027.ieeeicme.org/authors/call-for-papers",
+      "final_url": "https://2027.ieeeicme.org/authors/call-for-papers",
+      "status": 200,
+      "retrieved_at": "2026-12-28T11:06:03Z",
+      "snippets": [
+        {
+          "section": "Call For Papers",
+          "text": "A call for papers invites researchers to submit their work to ICME 2027 for presentation or publication, outlining topics, and deadlines.\nThe IEEE International Conference on Multimedia and Expo (ICME) 2027 will be held in Xiamen, China, from July 13 to July 17, 2027. Since its launch in 2000, ICME has been the flagship multimedia conference jointly sponsored by four IEEE societies. The conference will feature high-quality oral and poster sessions, plenary talks, tutorials, workshops, special sessions, grand challenges, demonstrations, and industry programs.\nDownload the Call for Papers",
+          "sha256": "a7a99f805f8585859f705c502b1543fa084cad39972ffd9bb00009e921902f23"
+        },
+        {
+          "section": "Important Dates",
+          "text": "Important Dates\nJan 10, 2027\nRegular Paper Submission Deadline\n(Including Special Sessions)\nMar 24, 2027\nRegular Paper Acceptance Notification\nMay 10, 2027\nRegular Paper Author Registration Deadline",
+          "sha256": "28e08c2f91d86b4f1e760c26714731ded7ad2ac46789d8933dc1e5d584791843"
+        },
+        {
+          "section": "Important Dates",
+          "text": "May 10, 2027\nRegular Paper Camera-Ready Submission Deadline",
+          "sha256": "3fa6415e0df82901a2ce3e761f603884cad69f156d5f37ca32b8d27374a21da4"
+        }
+      ],
+      "links": [],
+      "sha256": "55a705b87fc073c59ac1b232855473264e1d2308286493499d83562c15b555b2"
     }
   },
   "claims": {
     "current/icme.paper": {
-      "value": "2026-12-30T23:59:59-12:00",
+      "value": "2027-01-10T23:59:59-12:00",
       "status": "date_only",
       "evidence": [
         {
-          "source": "call-for-papers",
-          "snippet_sha256": "c11300969bfe522233a99f464703b6333f2e2fe491070bd2047e6dd55e68796e",
-          "quote": "December 30, 2026 AOE\nRegular Paper Submissions\nincluding Special Sessions",
+          "source": "important-dates",
+          "snippet_sha256": "9845a11f1bc61757a26fc6318ba18cf34e9c19612aaa48dbc1dfe9cf21bbbc3f",
+          "quote": "Jan 10, 2027\nRegular Paper Submission Deadline\n(Including Special Sessions)",
           "highlights": [
-            "December 30, 2026"
+            "Jan 10, 2027"
           ]
         },
         {
           "source": "ieee-event",
-          "snippet_sha256": "f8c5c3d70eb8da9d61266b533bd4255c7e91cab3d377538c2d34dd43358fbf1a",
-          "quote": "Deadline:\n30 Dec 2026",
+          "snippet_sha256": "9a96d8fcce4aeef474dfd397eaf4b56ef8eadf66cee0aea7810cf205b0ee212b",
+          "quote": "Deadline:\n10 Jan 2027 (Extended)",
           "highlights": [
-            "30 Dec 2026"
-          ]
-        },
-        {
-          "source": "important-dates",
-          "snippet_sha256": "5d4b654e90aa209ea6e1adfd1fcf92ca4cd7fd61d2adc712a23bb145028daa74",
-          "quote": "Dec 30, 2026\nRegular Paper Submission Deadline\n(Including Special Sessions)",
-          "highlights": [
-            "Dec 30, 2026"
+            "10 Jan 2027",
+            "(Extended)"
           ]
         }
       ],
-      "note": "用户在本地对话中确认「审核均批准」。2026-10-21 核对：IEEE CASS 官方活动页新增 CFP；已目视核对其第 1 页左下 IMPORTANT DATES 表格，Regular Paper Submissions including Special Sessions 对应 December 30, 2026 AOE。活动页所列 Deadline 30 Dec 2026 与 CFP 一致。 时刻按默认 23:59:59 AoE（UTC−12）计时。"
+      "note": "用户在本地对话中确认「全部批准」。IEEE CASS 明确标注延期。主会常规论文（含 Special Sessions）从 2026 年 12 月 30 日延至 2027 年 1 月 10 日。新版 CFP 第 1 页左下表格与官网日期页一致，均未给出具体时刻。 时刻按默认 23:59:59 AoE（UTC−12）计时。"
     },
     "current/icme.decision": {
       "value": "2027-03-24T23:59:59-12:00",
@@ -543,7 +595,7 @@
       "evidence": [
         {
           "source": "important-dates",
-          "snippet_sha256": "5d4b654e90aa209ea6e1adfd1fcf92ca4cd7fd61d2adc712a23bb145028daa74",
+          "snippet_sha256": "9845a11f1bc61757a26fc6318ba18cf34e9c19612aaa48dbc1dfe9cf21bbbc3f",
           "quote": "Feb 26, 2027\nAuthor Rebuttal Starts",
           "highlights": [
             "Feb 26, 2027"
@@ -900,6 +952,214 @@
         "after_sha256": "6cde94936a4e38ddf973a96f12335aacb0a09b0c18f401d9b6cd3e3f422efdef",
         "guard_sha256": "2804411e5c1395bb1e678df746af19477df296d0fb4f46d7a658bf282c7ebebf",
         "sha256": "abcea92bf146a7472037139ef5897a65e164305b9f2071ab1298625e7448a8fa"
+      }
+    },
+    {
+      "target": "source/cfp-v7",
+      "action": "accept",
+      "reviewed_at": "2026-12-28T11:11:03Z",
+      "reason": "用户在本地对话中确认「全部批准」。",
+      "proposal": {
+        "id": "cfp-v7",
+        "url": "https://ieee-cas.org/files/ieeecass/2026-12/icme27-cfp_web-07.pdf",
+        "kind": "pdf",
+        "edition": 2027,
+        "discover_links": false,
+        "candidate": true
+      },
+      "proposal_sha256": "70f3194bc79b3a022cd2250bfa1ff976fa2060432507419a398294e526228358",
+      "undo": {
+        "before": {
+          "config": {
+            "id": "cfp-v7",
+            "url": "https://ieee-cas.org/files/ieeecass/2026-12/icme27-cfp_web-07.pdf",
+            "kind": "pdf",
+            "edition": 2027,
+            "discover_links": false,
+            "candidate": true
+          },
+          "index": 3,
+          "snapshot": {
+            "extractor": "date-context-v1",
+            "config_sha256": "aa1f0387a3a6528bf6941e0536be5d078b38f0f01565f704d8ffcf5e8e04d8a1",
+            "url": "https://ieee-cas.org/files/ieeecass/2026-12/icme27-cfp_web-07.pdf",
+            "final_url": "https://ieee-cas.org/files/ieeecass/2026-12/icme27-cfp_web-07.pdf",
+            "status": 200,
+            "retrieved_at": "2026-12-28T11:06:01Z",
+            "snippets": [
+              {
+                "section": "PDF",
+                "text": "CALL FOR PAPERS\nThe IEEE International Conference on Multimedia and Expo ICME 2027 will be held in Xiamen, China, from July 13\nto July 17, 2027. Since its launch in 2000, ICME has been the flagship multimedia conference jointly sponsored\nby four IEEE societies. The conference will feature high-quality oral and poster sessions, plenary talks, tutorials,",
+                "sha256": "c79bf0582452388ed76cfd2977988163a951dca7b08b08f09f213bea4d8e0e12"
+              },
+              {
+                "section": "PDF",
+                "text": "Calendar IMPORTANT DATES\nNovember 27, 2026\nSpecial Session proposals\nNovember 27, 2026\nWorkshop proposals\nDecember 4, 2026\nTutorial proposals\nDecember 18, 2026",
+                "sha256": "d6ae5277d654f115633ede920d35582da4dcf69cfd4c17829c5f2806defac4cc"
+              },
+              {
+                "section": "PDF",
+                "text": "Grand Challenge\nproposals\nJanuary 10, 2027\nRegular Paper Submissions\nincluding Special Sessions\nMarch 24, 2027\nRegular Paper Acceptance\nNotification",
+                "sha256": "a7a67ebb2b2fe9a0a7400bdb4148ecdbb1efb9f3e71662cd28c1108c339f8682"
+              },
+              {
+                "section": "PDF",
+                "text": "April 16, 2027\nPanel proposals\nApril 16, 2027\nDemo proposals\nApril 23, 2027\nIndustry Technology",
+                "sha256": "b6c190ce923d29beb61a73330890cf927070bf51c9f51331b72378bf15334f40"
+              }
+            ],
+            "links": [],
+            "sha256": "91b81d68e78efcfb5fb1e6f892c873b7d0c6a37b68f56489b62f2ef2ae4b3468"
+          }
+        },
+        "after_sha256": "44c30f4e46dd28aa579306336c0ce6d638e13806917e13051b5f6004ad8d8119",
+        "guard_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "sha256": "d81483c5ff017a08e1b3a355b47ac2a2acbe6342c2c6c3dbacdf3ab8baff3c43"
+      }
+    },
+    {
+      "target": "source/main-papers",
+      "action": "accept",
+      "reviewed_at": "2026-12-28T11:11:03Z",
+      "reason": "用户在本地对话中确认「全部批准」。",
+      "proposal": {
+        "id": "main-papers",
+        "kind": "html",
+        "url": "https://2027.ieeeicme.org/authors/call-for-papers",
+        "edition": 2027,
+        "discover_links": false,
+        "candidate": true
+      },
+      "proposal_sha256": "3860eab66158c3ccaa76e45bec356f8d8f2512f031f20105ebe1255a2421c01c",
+      "undo": {
+        "before": {
+          "config": {
+            "id": "main-papers",
+            "kind": "html",
+            "url": "https://2027.ieeeicme.org/authors/call-for-papers",
+            "edition": 2027,
+            "discover_links": false,
+            "candidate": true
+          },
+          "index": 4,
+          "snapshot": {
+            "extractor": "date-context-v1",
+            "config_sha256": "eca42d46fe53573f835f7cde1d23824fe7695ff84ea65b052a29de7a5834410f",
+            "url": "https://2027.ieeeicme.org/authors/call-for-papers",
+            "final_url": "https://2027.ieeeicme.org/authors/call-for-papers",
+            "status": 200,
+            "retrieved_at": "2026-12-28T11:06:03Z",
+            "snippets": [
+              {
+                "section": "Call For Papers",
+                "text": "A call for papers invites researchers to submit their work to ICME 2027 for presentation or publication, outlining topics, and deadlines.\nThe IEEE International Conference on Multimedia and Expo (ICME) 2027 will be held in Xiamen, China, from July 13 to July 17, 2027. Since its launch in 2000, ICME has been the flagship multimedia conference jointly sponsored by four IEEE societies. The conference will feature high-quality oral and poster sessions, plenary talks, tutorials, workshops, special sessions, grand challenges, demonstrations, and industry programs.\nDownload the Call for Papers",
+                "sha256": "a7a99f805f8585859f705c502b1543fa084cad39972ffd9bb00009e921902f23"
+              },
+              {
+                "section": "Important Dates",
+                "text": "Important Dates\nJan 10, 2027\nRegular Paper Submission Deadline\n(Including Special Sessions)\nMar 24, 2027\nRegular Paper Acceptance Notification\nMay 10, 2027\nRegular Paper Author Registration Deadline",
+                "sha256": "28e08c2f91d86b4f1e760c26714731ded7ad2ac46789d8933dc1e5d584791843"
+              },
+              {
+                "section": "Important Dates",
+                "text": "May 10, 2027\nRegular Paper Camera-Ready Submission Deadline",
+                "sha256": "3fa6415e0df82901a2ce3e761f603884cad69f156d5f37ca32b8d27374a21da4"
+              }
+            ],
+            "links": [],
+            "sha256": "55a705b87fc073c59ac1b232855473264e1d2308286493499d83562c15b555b2"
+          }
+        },
+        "after_sha256": "adf74c0073e778b8d3d87d64febdbf3fff3f6ad79a8002b7b37f45b01887e257",
+        "guard_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "sha256": "6386add0ba6c70a65d915957b6837f78ac9428db7ff11021208afcc719e24728"
+      }
+    },
+    {
+      "target": "current/icme.paper",
+      "action": "accept",
+      "reviewed_at": "2026-12-28T11:11:03Z",
+      "reason": "用户在本地对话中确认「全部批准」。IEEE CASS 明确标注延期。主会常规论文（含 Special Sessions）从 2026 年 12 月 30 日延至 2027 年 1 月 10 日。新版 CFP 第 1 页左下表格与官网日期页一致，均未给出具体时刻。",
+      "previous_value": "2026-12-30T23:59:59-12:00",
+      "proposal": {
+        "value": "2027-01-10",
+        "status": "date_only",
+        "evidence": [
+          {
+            "source": "important-dates",
+            "snippet_sha256": "9845a11f1bc61757a26fc6318ba18cf34e9c19612aaa48dbc1dfe9cf21bbbc3f",
+            "quote": "Jan 10, 2027\nRegular Paper Submission Deadline\n(Including Special Sessions)",
+            "highlights": [
+              "Jan 10, 2027"
+            ]
+          },
+          {
+            "source": "ieee-event",
+            "snippet_sha256": "9a96d8fcce4aeef474dfd397eaf4b56ef8eadf66cee0aea7810cf205b0ee212b",
+            "quote": "Deadline:\n10 Jan 2027 (Extended)",
+            "highlights": [
+              "10 Jan 2027",
+              "(Extended)"
+            ]
+          }
+        ],
+        "note": "IEEE CASS 明确标注延期。主会常规论文（含 Special Sessions）从 2026 年 12 月 30 日延至 2027 年 1 月 10 日。新版 CFP 第 1 页左下表格与官网日期页一致，均未给出具体时刻。"
+      },
+      "proposal_sha256": "47f3c10e1e00f7b62c83c68e1621abb0856e33c37f58e7e94f5d321570ce4cf6",
+      "undo": {
+        "before": {
+          "record": {
+            "id": "icme.paper",
+            "title": "全文提交截止",
+            "compact_title": "ICME 全文",
+            "at": "2026-12-30T23:59:59-12:00",
+            "date_label": "2026 年 12 月 30 日 23:59:59 AoE",
+            "detail_label": "北京时间 2026 年 12 月 31 日 19:59:59",
+            "symbol": "paperplane"
+          },
+          "claim": {
+            "value": "2026-12-30T23:59:59-12:00",
+            "status": "conflict",
+            "evidence": [
+              {
+                "source": "call-for-papers",
+                "snippet_sha256": "c11300969bfe522233a99f464703b6333f2e2fe491070bd2047e6dd55e68796e",
+                "quote": "December 30, 2026 AOE\nRegular Paper Submissions\nincluding Special Sessions",
+                "highlights": [
+                  "December 30, 2026"
+                ]
+              }
+            ],
+            "note": "IEEE CASS 明确标注延期。主会常规论文（含 Special Sessions）从 2026 年 12 月 30 日延至 2027 年 1 月 10 日。新版 CFP 第 1 页左下表格与官网日期页一致，均未给出具体时刻。",
+            "candidate": {
+              "value": "2027-01-10",
+              "status": "date_only",
+              "evidence": [
+                {
+                  "source": "important-dates",
+                  "snippet_sha256": "9845a11f1bc61757a26fc6318ba18cf34e9c19612aaa48dbc1dfe9cf21bbbc3f",
+                  "quote": "Jan 10, 2027\nRegular Paper Submission Deadline\n(Including Special Sessions)",
+                  "highlights": [
+                    "Jan 10, 2027"
+                  ]
+                },
+                {
+                  "source": "ieee-event",
+                  "snippet_sha256": "9a96d8fcce4aeef474dfd397eaf4b56ef8eadf66cee0aea7810cf205b0ee212b",
+                  "quote": "Deadline:\n10 Jan 2027 (Extended)",
+                  "highlights": [
+                    "10 Jan 2027",
+                    "(Extended)"
+                  ]
+                }
+              ],
+              "note": "IEEE CASS 明确标注延期。主会常规论文（含 Special Sessions）从 2026 年 12 月 30 日延至 2027 年 1 月 10 日。新版 CFP 第 1 页左下表格与官网日期页一致，均未给出具体时刻。"
+            }
+          }
+        },
+        "after_sha256": "d6523faac89f247363fcb4c0ee9ad7c65f1d11a4a2280d9f30051275569946da",
+        "guard_sha256": "b2dbb4613968333d13e4a6b8c70c6713aaff93acdcd0ad38f3f4e25fc621b291",
+        "sha256": "93121604f91097ea1187cb74d6467475559828d02380383fb6e23d3097b497e1"
       }
     }
   ]

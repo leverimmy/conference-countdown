@@ -8,7 +8,7 @@
       "url": "https://iclr.cc/Conferences/2027/Dates",
       "final_url": "https://iclr.cc/Conferences/2027/Dates",
       "status": 200,
-      "retrieved_at": "2026-11-30T03:41:48Z",
+      "retrieved_at": "2026-12-28T11:01:59Z",
       "snippets": [
         {
           "section": "ICLR 2027 Meeting Dates",
@@ -27,8 +27,13 @@
         },
         {
           "section": "Dates and Deadlines",
-          "text": "Reviewer- A C Discussion and Meta-reviewing Ends | Dec 16 '26\nFinal Decisions | Dec 16 '26\nSponsors\nSponsor Portal Open | Nov 06 '26 09:00 PM UTC\nSuccessful Page Load",
-          "sha256": "15c90b7124395a71040574a4e5f0d3a5aa1ca5327a1620d5d0b22ddd59983210"
+          "text": "Reviewer- A C Discussion and Meta-reviewing Ends | Dec 16 '26\nFinal Decisions | Dec 16 '26\nSponsors\nSponsor Portal Open | Nov 06 '26 09:00 PM UTC\nWorkshops\nWorkshop Application Open | Sep 08 '26\nWorkshop Application Deadline | Oct 09 '26 (Anywhere on Earth)\nWorkshop Acceptance Notification | Dec 07 '26",
+          "sha256": "b26cca67b1baf0834e86f21e847109e9818d8ede50ce2d374648127fc1429407"
+        },
+        {
+          "section": "Dates and Deadlines",
+          "text": "Suggested Submission Deadline for Workshop Contributions | Feb 01 '27\nMandatory Accepted Paper Notification Date | Feb 26 '27 (Anywhere on Earth)\nUpdate Workshop Schedule with Opening and Closing Times | Mar 26 '27 (Anywhere on Earth)\nWorkshop Schedules Finalized in the Organizer Portal | Apr 14 '27 (Anywhere on Earth)\nSuccessful Page Load",
+          "sha256": "8b4cf27414f2b1c328d35fe90157fd160f5078497367ce996682d917e7e5e403"
         }
       ],
       "links": [
@@ -45,7 +50,7 @@
           "title": "ICLR Proceedings at OpenReview"
         }
       ],
-      "sha256": "6453bd0249106eae8c79854e56704e627d03973766baeab0e6e6ecf40a735e3f"
+      "sha256": "7bbfe88ddefb5da9e50f9d7be415b4089e34cbcc06758566063645afbc3e21d2"
     },
     "history-2022": {
       "extractor": "date-context-v1",
@@ -390,7 +395,7 @@
       "evidence": [
         {
           "source": "dates",
-          "snippet_sha256": "15c90b7124395a71040574a4e5f0d3a5aa1ca5327a1620d5d0b22ddd59983210",
+          "snippet_sha256": "b26cca67b1baf0834e86f21e847109e9818d8ede50ce2d374648127fc1429407",
           "quote": "Final Decisions | Dec 16 '26",
           "highlights": [
             "Dec 16 '26"

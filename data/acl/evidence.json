@@ -25,7 +25,7 @@
       "url": "https://2027.aclweb.org/",
       "final_url": "https://2027.aclweb.org/",
       "status": 200,
-      "retrieved_at": "2026-12-19T04:13:08Z",
+      "retrieved_at": "2026-12-28T11:01:55Z",
       "snippets": [
         {
           "section": "The 65th Annual Meeting of the Association for Computational Linguistics",
@@ -39,8 +39,8 @@
         },
         {
           "section": "News",
-          "text": "News\nDecember 10, 2026 | The second call for main conference papers is published.\nDecember 4, 2026 | The list of co-located workshops and conferences is out.\nSeptember 29, 2026 | The first call for main conference papers is published.\nJuly 3, 2026 | The official ACL 2027 website is launched.",
-          "sha256": "a82325c418197fada73a933047b894175f87910ba0019d0ca99a42acd0102a47"
+          "text": "News\nDecember 24, 2026 | The joint call for tutorial proposals is published.\nDecember 10, 2026 | The second call for main conference papers is published.\nDecember 4, 2026 | The list of co-located workshops and conferences is out.\nSeptember 29, 2026 | The first call for main conference papers is published.\nJuly 3, 2026 | The official ACL 2027 website is launched.",
+          "sha256": "60a3c489038c5196a48591405d506466b69d536ec45bddb4534b4f29c530724a"
         },
         {
           "section": "Important Dates",
@@ -59,7 +59,7 @@
           "title": "call for main conference papers"
         }
       ],
-      "sha256": "cd316a25b402b49bc73cbf58253769213a89a7a4a4f1c60a7b0ae208411a3088"
+      "sha256": "52d76a0e00f21dcaa35866f5bde518bed94960f4d30259e35358bd0df8886e56"
     },
     "history-2022": {
       "extractor": "date-context-v1",
@@ -279,7 +279,7 @@
       "url": "https://2027.aclweb.org/calls/main/",
       "final_url": "https://2027.aclweb.org/calls/main/",
       "status": 200,
-      "retrieved_at": "2026-12-19T04:13:09Z",
+      "retrieved_at": "2026-12-28T11:01:56Z",
       "snippets": [
         {
           "section": "Important Dates",
@@ -288,12 +288,12 @@
         },
         {
           "section": "Important Dates",
-          "text": "Camera-ready deadline | May 21, 2027\nTutorials | Aug 17, 2027\nCo-located workshops and conferences | Aug 18-19, 2027\nMain Conference | Aug 20-22, 2027\nNote: All deadlines are 11:59PM UTC-12:00 (“anywhere on Earth”).",
-          "sha256": "f90daab003c14cecfc7eeb28d5873e3699d47acac7d7c7835813ae68787c2652"
+          "text": "Camera-ready deadline | May 21, 2027\nTutorials | Aug 17, 2027\nWorkshops | Aug 18-19, 2027\nMain Conference | Aug 20-22, 2027\nNote: All deadlines are 11:59PM UTC-12:00 (“anywhere on Earth”).",
+          "sha256": "fe57724d205abbd28db0b717fb47fa196c8c6251b2a716050330547f038563f1"
         }
       ],
       "links": [],
-      "sha256": "d144a69bad2c4f91e284d66a51786f5f3197cf62fccbde680c39144f29cbdbac"
+      "sha256": "0ab0b454f7f356fcc517adabb4f08831f32abe8a6d00ad8ffbf7f8d871dc21f6"
     },
     "first-call": {
       "extractor": "date-context-v1",
@@ -318,7 +318,7 @@
       "url": "https://api2.openreview.net/groups?id=aclweb.org/ACL/ARR/2027/January",
       "final_url": "https://api2.openreview.net/groups?id=aclweb.org/ACL/ARR/2027/January",
       "status": 200,
-      "retrieved_at": "2026-12-19T04:16:50Z",
+      "retrieved_at": "2026-12-28T11:01:56Z",
       "snippets": [
         {
           "section": "/groups/0/cdate",
@@ -337,8 +337,8 @@
         },
         {
           "section": "/groups/0/mdate",
-          "text": "{\"path\": \"/groups/0/mdate\", \"value\": 1797335657576}\nUTC: 2026-12-15T11:54:17.576000+00:00",
-          "sha256": "5c4fe286bc78f09cb9b0484220582ff9ce67c825ba0ce0da8d0b6465b4fd9ab9"
+          "text": "{\"path\": \"/groups/0/mdate\", \"value\": 1797998885401}\nUTC: 2026-12-23T04:08:05.401000+00:00",
+          "sha256": "98e97622471b056c488436b0dc9bae5e678c7fb0cbd33456a020297fd386cae2"
         },
         {
           "section": "/groups/0/tcdate",
@@ -347,12 +347,54 @@
         },
         {
           "section": "/groups/0/tmdate",
-          "text": "{\"path\": \"/groups/0/tmdate\", \"value\": 1797335657576}\nUTC: 2026-12-15T11:54:17.576000+00:00",
-          "sha256": "51a83895c55c1ea9bff0f2a52628b178aabeefb5a16d457a97e5a1a20cd451ce"
+          "text": "{\"path\": \"/groups/0/tmdate\", \"value\": 1797998885401}\nUTC: 2026-12-23T04:08:05.401000+00:00",
+          "sha256": "5923b29d0589fcf15c6e0d68a537ccdbe76f6c59d088e84ee4123ea0d173e71e"
         }
       ],
       "links": [],
-      "sha256": "a5cea44116adbe9ea3bc03a8ad2dc554cf309d46ff2341e91133dc8e27ef24d4"
+      "sha256": "1a51b95d81f8e04038abf35455be8999083e012f0bf381a8feeea0ada2a9ae2e"
+    },
+    "arr-submission": {
+      "extractor": "date-context-v1",
+      "config_sha256": "c2b51496c89fd7e63811b5dee567180739cb8427d7adca131d4d353c3a5c10ea",
+      "url": "https://api2.openreview.net/invitations?id=aclweb.org/ACL/ARR/2027/January/-/Submission",
+      "final_url": "https://api2.openreview.net/invitations?id=aclweb.org/ACL/ARR/2027/January/-/Submission",
+      "status": 200,
+      "retrieved_at": "2026-12-28T11:06:01Z",
+      "snippets": [
+        {
+          "section": "/invitations/0/cdate",
+          "text": "{\"path\": \"/invitations/0/cdate\", \"value\": 1798027140000}\nUTC: 2026-12-23T11:59:00+00:00",
+          "sha256": "b17e85f79b82a27fec0c39511a52d6461f128362123149b0bc04b2c19306446a"
+        },
+        {
+          "section": "/invitations/0/duedate",
+          "text": "{\"path\": \"/invitations/0/duedate\", \"value\": 1799150340000}\nUTC: 2027-01-05T11:59:00+00:00",
+          "sha256": "9b3926ef9267394759e8bff06fdb61cfcd6a1ec631cb7728022bcc0bd17e4d9e"
+        },
+        {
+          "section": "/invitations/0/expdate",
+          "text": "{\"path\": \"/invitations/0/expdate\", \"value\": 1799152140000}\nUTC: 2027-01-05T12:29:00+00:00",
+          "sha256": "091283e37ce9aceef58d905f400af82a642d4dd89ed1a4e6956cb0878b6de4bc"
+        },
+        {
+          "section": "/invitations/0/mdate",
+          "text": "{\"path\": \"/invitations/0/mdate\", \"value\": 1797998930162}\nUTC: 2026-12-23T04:08:50.162000+00:00",
+          "sha256": "2b2d66be69c0f624fc1151532c1b4e8b1f306a9f8a240499d09eee28f02bcd6e"
+        },
+        {
+          "section": "/invitations/0/tcdate",
+          "text": "{\"path\": \"/invitations/0/tcdate\", \"value\": 1797274071832}\nUTC: 2026-12-14T18:47:51.832000+00:00",
+          "sha256": "ba02fb3a44b9e70316c6240ada6864005da3cf5274fd7063ee421e853e31bb62"
+        },
+        {
+          "section": "/invitations/0/tmdate",
+          "text": "{\"path\": \"/invitations/0/tmdate\", \"value\": 1797998930162}\nUTC: 2026-12-23T04:08:50.162000+00:00",
+          "sha256": "43fd7012d2b0f57e97c88897b21331109efe42e0b5dd651071fd055bfec5555d"
+        }
+      ],
+      "links": [],
+      "sha256": "6cae392d31ac75210e1a91354ae61a592bf54af343f323cbf5eaa14ab68a4be3"
     }
   },
   "claims": {
@@ -370,7 +412,7 @@
         },
         {
           "source": "main-papers",
-          "snippet_sha256": "f90daab003c14cecfc7eeb28d5873e3699d47acac7d7c7835813ae68787c2652",
+          "snippet_sha256": "fe57724d205abbd28db0b717fb47fa196c8c6251b2a716050330547f038563f1",
           "quote": "Note: All deadlines are 11:59PM UTC-12:00 (“anywhere on Earth”).",
           "highlights": [
             "11:59PM UTC-12:00"
@@ -424,7 +466,7 @@
         },
         {
           "source": "main-papers",
-          "snippet_sha256": "f90daab003c14cecfc7eeb28d5873e3699d47acac7d7c7835813ae68787c2652",
+          "snippet_sha256": "fe57724d205abbd28db0b717fb47fa196c8c6251b2a716050330547f038563f1",
           "quote": "Note: All deadlines are 11:59PM UTC-12:00 (“anywhere on Earth”).",
           "highlights": [
             "11:59PM UTC-12:00"
@@ -455,7 +497,7 @@
         },
         {
           "source": "main-papers",
-          "snippet_sha256": "f90daab003c14cecfc7eeb28d5873e3699d47acac7d7c7835813ae68787c2652",
+          "snippet_sha256": "fe57724d205abbd28db0b717fb47fa196c8c6251b2a716050330547f038563f1",
           "quote": "Note: All deadlines are 11:59PM UTC-12:00 (“anywhere on Earth”).",
           "highlights": [
             "11:59PM UTC-12:00"
@@ -853,7 +895,7 @@
         },
         {
           "source": "main-papers",
-          "snippet_sha256": "f90daab003c14cecfc7eeb28d5873e3699d47acac7d7c7835813ae68787c2652",
+          "snippet_sha256": "fe57724d205abbd28db0b717fb47fa196c8c6251b2a716050330547f038563f1",
           "quote": "Note: All deadlines are 11:59PM UTC-12:00 (“anywhere on Earth”).",
           "highlights": [
             "11:59PM UTC-12:00"
@@ -1773,6 +1815,79 @@
         "after_sha256": "21cdbcc3ebc6b8b48ffafcbb04f2dd092830a07d62be4fff0f53bed5425d1af9",
         "guard_sha256": "dc18b482618a7ce798bd79e3b92b82013f78b7485f367c48cf1d0e7902de368a",
         "sha256": "01894a36e08262ad2cb5c82a4a172b20dbae7fe6f1e354e96dbc1ced523f3a1b"
+      }
+    },
+    {
+      "target": "source/arr-submission",
+      "action": "accept",
+      "reviewed_at": "2026-12-28T11:11:03Z",
+      "reason": "用户在本地对话中确认「全部批准」。",
+      "proposal": {
+        "id": "arr-submission",
+        "kind": "json",
+        "url": "https://api2.openreview.net/invitations?id=aclweb.org/ACL/ARR/2027/January/-/Submission",
+        "edition": 2027,
+        "discover_links": false,
+        "candidate": true
+      },
+      "proposal_sha256": "82eea730363e3a7c60e1b1e5f330ff0f8447251ee9ea00d01786feba6cef9428",
+      "undo": {
+        "before": {
+          "config": {
+            "id": "arr-submission",
+            "kind": "json",
+            "url": "https://api2.openreview.net/invitations?id=aclweb.org/ACL/ARR/2027/January/-/Submission",
+            "edition": 2027,
+            "discover_links": false,
+            "candidate": true
+          },
+          "index": 6,
+          "snapshot": {
+            "extractor": "date-context-v1",
+            "config_sha256": "c2b51496c89fd7e63811b5dee567180739cb8427d7adca131d4d353c3a5c10ea",
+            "url": "https://api2.openreview.net/invitations?id=aclweb.org/ACL/ARR/2027/January/-/Submission",
+            "final_url": "https://api2.openreview.net/invitations?id=aclweb.org/ACL/ARR/2027/January/-/Submission",
+            "status": 200,
+            "retrieved_at": "2026-12-28T11:06:01Z",
+            "snippets": [
+              {
+                "section": "/invitations/0/cdate",
+                "text": "{\"path\": \"/invitations/0/cdate\", \"value\": 1798027140000}\nUTC: 2026-12-23T11:59:00+00:00",
+                "sha256": "b17e85f79b82a27fec0c39511a52d6461f128362123149b0bc04b2c19306446a"
+              },
+              {
+                "section": "/invitations/0/duedate",
+                "text": "{\"path\": \"/invitations/0/duedate\", \"value\": 1799150340000}\nUTC: 2027-01-05T11:59:00+00:00",
+                "sha256": "9b3926ef9267394759e8bff06fdb61cfcd6a1ec631cb7728022bcc0bd17e4d9e"
+              },
+              {
+                "section": "/invitations/0/expdate",
+                "text": "{\"path\": \"/invitations/0/expdate\", \"value\": 1799152140000}\nUTC: 2027-01-05T12:29:00+00:00",
+                "sha256": "091283e37ce9aceef58d905f400af82a642d4dd89ed1a4e6956cb0878b6de4bc"
+              },
+              {
+                "section": "/invitations/0/mdate",
+                "text": "{\"path\": \"/invitations/0/mdate\", \"value\": 1797998930162}\nUTC: 2026-12-23T04:08:50.162000+00:00",
+                "sha256": "2b2d66be69c0f624fc1151532c1b4e8b1f306a9f8a240499d09eee28f02bcd6e"
+              },
+              {
+                "section": "/invitations/0/tcdate",
+                "text": "{\"path\": \"/invitations/0/tcdate\", \"value\": 1797274071832}\nUTC: 2026-12-14T18:47:51.832000+00:00",
+                "sha256": "ba02fb3a44b9e70316c6240ada6864005da3cf5274fd7063ee421e853e31bb62"
+              },
+              {
+                "section": "/invitations/0/tmdate",
+                "text": "{\"path\": \"/invitations/0/tmdate\", \"value\": 1797998930162}\nUTC: 2026-12-23T04:08:50.162000+00:00",
+                "sha256": "43fd7012d2b0f57e97c88897b21331109efe42e0b5dd651071fd055bfec5555d"
+              }
+            ],
+            "links": [],
+            "sha256": "6cae392d31ac75210e1a91354ae61a592bf54af343f323cbf5eaa14ab68a4be3"
+          }
+        },
+        "after_sha256": "082399616db0c1da06e21bad6aa99aaf575c64d93b8cafaaff3527c3cb177265",
+        "guard_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "sha256": "3baaa31327877951e0ec87288743b4398b868ed2aca68130296b403f0b3fbc54"
       }
     }
   ]

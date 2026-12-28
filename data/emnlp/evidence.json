@@ -277,12 +277,27 @@
       "url": "https://2027.emnlp.org/",
       "final_url": "https://2027.emnlp.org/",
       "status": 200,
-      "retrieved_at": "2026-12-19T04:16:50Z",
+      "retrieved_at": "2026-12-28T11:02:24Z",
       "snippets": [
         {
           "section": "Welcome!",
-          "text": "Welcome!\nWelcome to the website for the 2027 Conference on Empirical Methods in Natural Language Processing (EMNLP 2027). Conference details will be announced soon.",
-          "sha256": "d611cffd6f954ada0be36affec7255369c31406726bec0e30f3be02701f2fccc"
+          "text": "Welcome!\nThe 2027 Conference on Empirical Methods in Natural Language Processing (EMNLP 2027) will be held at Barceló Maya Riviera from November 2 to November 7 , 2027 . EMNLP is organized by ACL’s SIGDAT .",
+          "sha256": "4cfc2fef6950a61d4be3ca1ec9bdbf11f5bf793fdb2d9c7329ff69a39b3f708b"
+        },
+        {
+          "section": "News and Blogs",
+          "text": "News and Blogs\nDec. 19, 2026 | The website is launched.",
+          "sha256": "edadf559b88d32324ce92e405e0f7af2ea44efdc84c298264ea676fbbba030f3"
+        },
+        {
+          "section": "Important Dates",
+          "text": "Important Dates\nARR submission deadline (long & short papers) | April 5, 2027\nReviewer registration deadline for ALL authors | TBA\nAuthor response and author-reviewer discussion | TBA\nMeta review released | TBA\nEMNLP Commitment deadline | TBA\nNotification of acceptance (long & short papers) | TBA\nCamera-ready papers due (long & short papers) | TBA",
+          "sha256": "89e60d0c7a0a5671b311a5a13b5d3148167de079185a4d95480792c685138d32"
+        },
+        {
+          "section": "Important Dates",
+          "text": "Main conference (dates for Workshops/Tutorials TBD) | November 2 - 7, 2027",
+          "sha256": "4452976ed0792e187eeed4ca868353a718af9af45ed3140a4c25ed0db525030d"
         }
       ],
       "links": [
@@ -291,7 +306,7 @@
           "title": "Calls"
         }
       ],
-      "sha256": "d8f5e7dd11a3beb9fc9dece8d59fac69c2ebbeb9dd62697d48c69b58b58697f3"
+      "sha256": "57f9e410960c0665fc7edf93d84ea34a1c9550558392cd40e8e7487d9c510700"
     },
     "main-papers": {
       "extractor": "date-context-v1",
@@ -313,148 +328,102 @@
   },
   "claims": {
     "current/emnlp.paper": {
-      "value": null,
-      "status": "predicted",
+      "value": "2027-04-05T23:59:59-12:00",
+      "status": "date_only",
       "evidence": [
         {
-          "source": "acl-sponsorship",
-          "snippet_sha256": "f9625dffa5cc16c0b9d4fd87c157519ced001ae15b4b029a49d57cc9b4ed86c0",
-          "quote": "EMNLP will be held in Cancun, Mexico in early\nNovember 2027. Exact dates to be announced.",
+          "source": "conference-site",
+          "snippet_sha256": "89e60d0c7a0a5671b311a5a13b5d3148167de079185a4d95480792c685138d32",
+          "quote": "ARR submission deadline (long & short papers) | April 5, 2027",
           "highlights": [
-            "Cancun, Mexico",
-            "early\nNovember 2027"
-          ]
-        },
-        {
-          "source": "acl-announcement",
-          "snippet_sha256": "2467edb21ecf5853f1672dd00d242164d38ce02d8babc811860783cdcaa9ef23",
-          "quote": "EMNLP 2027 (The 2027 Conference on Empirical Methods in Natural Language Processing), which will be held as a hybrid conference, tentatively scheduled for early November 2027 and physically held in Mexico or Central America.",
-          "highlights": [
-            "early November 2027"
+            "April 5, 2027"
           ]
         }
       ],
-      "note": "ACL 赞助手册第 6 页确认坎昆及 11 月上旬，尚未找到当届主会 CFP 明确这一日期。Workshop 征集及其他会议的 ARR 周期不作为依据。"
+      "note": "用户在本地对话中确认「全部批准」。EMNLP 2027 官网首次列出主会长短文 ARR 投稿截止为 4 月 5 日。未注明时刻；这不是 Commitment 截止。 时刻按默认 23:59:59 AoE（UTC−12）计时。"
     },
     "current/emnlp.review": {
       "value": null,
       "status": "predicted",
       "evidence": [
         {
-          "source": "acl-sponsorship",
-          "snippet_sha256": "f9625dffa5cc16c0b9d4fd87c157519ced001ae15b4b029a49d57cc9b4ed86c0",
-          "quote": "EMNLP will be held in Cancun, Mexico in early\nNovember 2027. Exact dates to be announced.",
+          "source": "conference-site",
+          "snippet_sha256": "89e60d0c7a0a5671b311a5a13b5d3148167de079185a4d95480792c685138d32",
+          "quote": "Author response and author-reviewer discussion | TBA",
           "highlights": [
-            "Cancun, Mexico",
-            "early\nNovember 2027"
-          ]
-        },
-        {
-          "source": "acl-announcement",
-          "snippet_sha256": "2467edb21ecf5853f1672dd00d242164d38ce02d8babc811860783cdcaa9ef23",
-          "quote": "EMNLP 2027 (The 2027 Conference on Empirical Methods in Natural Language Processing), which will be held as a hybrid conference, tentatively scheduled for early November 2027 and physically held in Mexico or Central America.",
-          "highlights": [
-            "early November 2027"
+            "TBA"
           ]
         }
       ],
-      "note": "ACL 赞助手册第 6 页确认坎昆及 11 月上旬，尚未找到当届主会 CFP 明确这一日期。Workshop 征集及其他会议的 ARR 周期不作为依据。"
+      "note": "当届官网将评审意见公布标为 TBA，保留历史预测；不套用其他会议的 ARR 轮次。"
     },
     "current/emnlp.rebuttal": {
       "value": null,
       "status": "predicted",
       "evidence": [
         {
-          "source": "acl-sponsorship",
-          "snippet_sha256": "f9625dffa5cc16c0b9d4fd87c157519ced001ae15b4b029a49d57cc9b4ed86c0",
-          "quote": "EMNLP will be held in Cancun, Mexico in early\nNovember 2027. Exact dates to be announced.",
+          "source": "conference-site",
+          "snippet_sha256": "89e60d0c7a0a5671b311a5a13b5d3148167de079185a4d95480792c685138d32",
+          "quote": "Author response and author-reviewer discussion | TBA",
           "highlights": [
-            "Cancun, Mexico",
-            "early\nNovember 2027"
-          ]
-        },
-        {
-          "source": "acl-announcement",
-          "snippet_sha256": "2467edb21ecf5853f1672dd00d242164d38ce02d8babc811860783cdcaa9ef23",
-          "quote": "EMNLP 2027 (The 2027 Conference on Empirical Methods in Natural Language Processing), which will be held as a hybrid conference, tentatively scheduled for early November 2027 and physically held in Mexico or Central America.",
-          "highlights": [
-            "early November 2027"
+            "TBA"
           ]
         }
       ],
-      "note": "ACL 赞助手册第 6 页确认坎昆及 11 月上旬，尚未找到当届主会 CFP 明确这一日期。Workshop 征集及其他会议的 ARR 周期不作为依据。"
+      "note": "当届官网将作者回复截止标为 TBA，保留历史预测；不套用其他会议的 ARR 轮次。"
     },
     "current/emnlp.commitment": {
       "value": null,
       "status": "predicted",
       "evidence": [
         {
-          "source": "acl-sponsorship",
-          "snippet_sha256": "f9625dffa5cc16c0b9d4fd87c157519ced001ae15b4b029a49d57cc9b4ed86c0",
-          "quote": "EMNLP will be held in Cancun, Mexico in early\nNovember 2027. Exact dates to be announced.",
+          "source": "conference-site",
+          "snippet_sha256": "89e60d0c7a0a5671b311a5a13b5d3148167de079185a4d95480792c685138d32",
+          "quote": "EMNLP Commitment deadline | TBA",
           "highlights": [
-            "Cancun, Mexico",
-            "early\nNovember 2027"
-          ]
-        },
-        {
-          "source": "acl-announcement",
-          "snippet_sha256": "2467edb21ecf5853f1672dd00d242164d38ce02d8babc811860783cdcaa9ef23",
-          "quote": "EMNLP 2027 (The 2027 Conference on Empirical Methods in Natural Language Processing), which will be held as a hybrid conference, tentatively scheduled for early November 2027 and physically held in Mexico or Central America.",
-          "highlights": [
-            "early November 2027"
+            "TBA"
           ]
         }
       ],
-      "note": "ACL 赞助手册第 6 页确认坎昆及 11 月上旬，尚未找到当届主会 CFP 明确这一日期。Workshop 征集及其他会议的 ARR 周期不作为依据。"
+      "note": "当届官网将Commitment 截止标为 TBA，保留历史预测；不套用其他会议的 ARR 轮次。"
     },
     "current/emnlp.decision": {
       "value": null,
       "status": "predicted",
       "evidence": [
         {
-          "source": "acl-sponsorship",
-          "snippet_sha256": "f9625dffa5cc16c0b9d4fd87c157519ced001ae15b4b029a49d57cc9b4ed86c0",
-          "quote": "EMNLP will be held in Cancun, Mexico in early\nNovember 2027. Exact dates to be announced.",
+          "source": "conference-site",
+          "snippet_sha256": "89e60d0c7a0a5671b311a5a13b5d3148167de079185a4d95480792c685138d32",
+          "quote": "Notification of acceptance (long & short papers) | TBA",
           "highlights": [
-            "Cancun, Mexico",
-            "early\nNovember 2027"
-          ]
-        },
-        {
-          "source": "acl-announcement",
-          "snippet_sha256": "2467edb21ecf5853f1672dd00d242164d38ce02d8babc811860783cdcaa9ef23",
-          "quote": "EMNLP 2027 (The 2027 Conference on Empirical Methods in Natural Language Processing), which will be held as a hybrid conference, tentatively scheduled for early November 2027 and physically held in Mexico or Central America.",
-          "highlights": [
-            "early November 2027"
+            "TBA"
           ]
         }
       ],
-      "note": "ACL 赞助手册第 6 页确认坎昆及 11 月上旬，尚未找到当届主会 CFP 明确这一日期。Workshop 征集及其他会议的 ARR 周期不作为依据。"
+      "note": "当届官网将录用通知标为 TBA，保留历史预测；不套用其他会议的 ARR 轮次。"
     },
     "current/emnlp.conference": {
-      "value": null,
-      "status": "predicted",
+      "value": "2027-11-02T23:59:59-12:00",
+      "status": "date_only",
       "evidence": [
         {
-          "source": "acl-sponsorship",
-          "snippet_sha256": "f9625dffa5cc16c0b9d4fd87c157519ced001ae15b4b029a49d57cc9b4ed86c0",
-          "quote": "EMNLP will be held in Cancun, Mexico in early\nNovember 2027. Exact dates to be announced.",
+          "source": "conference-site",
+          "snippet_sha256": "4cfc2fef6950a61d4be3ca1ec9bdbf11f5bf793fdb2d9c7329ff69a39b3f708b",
+          "quote": "The 2027 Conference on Empirical Methods in Natural Language Processing (EMNLP 2027) will be held at Barceló Maya Riviera from November 2 to November 7 , 2027 .",
           "highlights": [
-            "Cancun, Mexico",
-            "early\nNovember 2027"
+            "November 2"
           ]
         },
         {
-          "source": "acl-announcement",
-          "snippet_sha256": "2467edb21ecf5853f1672dd00d242164d38ce02d8babc811860783cdcaa9ef23",
-          "quote": "EMNLP 2027 (The 2027 Conference on Empirical Methods in Natural Language Processing), which will be held as a hybrid conference, tentatively scheduled for early November 2027 and physically held in Mexico or Central America.",
+          "source": "conference-site",
+          "snippet_sha256": "4452976ed0792e187eeed4ca868353a718af9af45ed3140a4c25ed0db525030d",
+          "quote": "Main conference (dates for Workshops/Tutorials TBD) | November 2 - 7, 2027",
           "highlights": [
-            "early November 2027"
+            "November 2"
           ]
         }
       ],
-      "note": "ACL 2027 系列会议赞助手册第 6 页确认墨西哥坎昆、2027 年 11 月上旬，具体日期尚未公布；不将月份范围换算成开幕日。"
+      "note": "用户在本地对话中确认「全部批准」。官网首页公布 11 月 2–7 日在墨西哥 Barceló Maya Riviera 举行。采用当前公布的会期首日，开幕时刻未定。Workshop 和 Tutorial 日期尚未确定，如后续公布更早的活动日，再按完整会期更新。 时刻按默认 23:59:59 AoE（UTC−12）计时。"
     },
     "history/2022/abstract_deadline": {
       "value": "2022-06-17",
@@ -937,6 +906,172 @@
         "after_sha256": "6fd4d8e980a9a91a89db6244aa99ec8e7eac354e2a5f96b2b1048f4e91c508af",
         "guard_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
         "sha256": "407820da0de567b8ffc35f4f9452a4c5ebc25e4efba2f8ca9379ad87a1706583"
+      }
+    },
+    {
+      "target": "current/emnlp.paper",
+      "action": "accept",
+      "reviewed_at": "2026-12-28T11:11:03Z",
+      "reason": "用户在本地对话中确认「全部批准」。EMNLP 2027 官网首次列出主会长短文 ARR 投稿截止为 4 月 5 日。未注明时刻；这不是 Commitment 截止。",
+      "previous_value": null,
+      "proposal": {
+        "value": "2027-04-05",
+        "status": "date_only",
+        "evidence": [
+          {
+            "source": "conference-site",
+            "snippet_sha256": "89e60d0c7a0a5671b311a5a13b5d3148167de079185a4d95480792c685138d32",
+            "quote": "ARR submission deadline (long & short papers) | April 5, 2027",
+            "highlights": [
+              "April 5, 2027"
+            ]
+          }
+        ],
+        "note": "EMNLP 2027 官网首次列出主会长短文 ARR 投稿截止为 4 月 5 日。未注明时刻；这不是 Commitment 截止。"
+      },
+      "proposal_sha256": "2008849005131cea59096e03d7c4a570b7b308a8a104209a7c2a65dca92bbc27",
+      "undo": {
+        "before": {
+          "record": {
+            "id": "emnlp.paper",
+            "title": "ARR 投稿截止",
+            "compact_title": "EMNLP 投稿",
+            "at": null,
+            "date_label": "官方尚未公布",
+            "detail_label": "公布后替换历史预测",
+            "symbol": "doc.badge.clock",
+            "historical_key": "paper_deadline",
+            "target_year": 2027
+          },
+          "claim": {
+            "value": null,
+            "status": "newly_announced",
+            "evidence": [
+              {
+                "source": "conference-site",
+                "snippet_sha256": "89e60d0c7a0a5671b311a5a13b5d3148167de079185a4d95480792c685138d32",
+                "quote": "ARR submission deadline (long & short papers) | April 5, 2027",
+                "highlights": [
+                  "April 5, 2027"
+                ]
+              }
+            ],
+            "note": "EMNLP 2027 官网首次列出主会长短文 ARR 投稿截止为 4 月 5 日。未注明时刻；这不是 Commitment 截止。",
+            "candidate": {
+              "value": "2027-04-05",
+              "status": "date_only",
+              "evidence": [
+                {
+                  "source": "conference-site",
+                  "snippet_sha256": "89e60d0c7a0a5671b311a5a13b5d3148167de079185a4d95480792c685138d32",
+                  "quote": "ARR submission deadline (long & short papers) | April 5, 2027",
+                  "highlights": [
+                    "April 5, 2027"
+                  ]
+                }
+              ],
+              "note": "EMNLP 2027 官网首次列出主会长短文 ARR 投稿截止为 4 月 5 日。未注明时刻；这不是 Commitment 截止。"
+            }
+          }
+        },
+        "after_sha256": "8f7447da70258381135426e3197327f2b9cde16eb58844a380d822e398aa9bca",
+        "guard_sha256": "6f3ad974742c248cc321b5a62a34adb0488b773d61bf5dedba37539964444338",
+        "sha256": "b2605a85ad405aad888f0f3475101d32e7feae91305966184d6031a694e0ee80"
+      }
+    },
+    {
+      "target": "current/emnlp.conference",
+      "action": "accept",
+      "reviewed_at": "2026-12-28T11:11:03Z",
+      "reason": "用户在本地对话中确认「全部批准」。官网首页公布 11 月 2–7 日在墨西哥 Barceló Maya Riviera 举行。采用当前公布的会期首日，开幕时刻未定。Workshop 和 Tutorial 日期尚未确定，如后续公布更早的活动日，再按完整会期更新。",
+      "previous_value": null,
+      "proposal": {
+        "value": "2027-11-02",
+        "status": "date_only",
+        "evidence": [
+          {
+            "source": "conference-site",
+            "snippet_sha256": "4cfc2fef6950a61d4be3ca1ec9bdbf11f5bf793fdb2d9c7329ff69a39b3f708b",
+            "quote": "The 2027 Conference on Empirical Methods in Natural Language Processing (EMNLP 2027) will be held at Barceló Maya Riviera from November 2 to November 7 , 2027 .",
+            "highlights": [
+              "November 2"
+            ]
+          },
+          {
+            "source": "conference-site",
+            "snippet_sha256": "4452976ed0792e187eeed4ca868353a718af9af45ed3140a4c25ed0db525030d",
+            "quote": "Main conference (dates for Workshops/Tutorials TBD) | November 2 - 7, 2027",
+            "highlights": [
+              "November 2"
+            ]
+          }
+        ],
+        "note": "官网首页公布 11 月 2–7 日在墨西哥 Barceló Maya Riviera 举行。采用当前公布的会期首日，开幕时刻未定。Workshop 和 Tutorial 日期尚未确定，如后续公布更早的活动日，再按完整会期更新。"
+      },
+      "proposal_sha256": "e6ee7263f15558385c6924f90880c44b2f762fe9e473f5ee52b6d09518cabdf9",
+      "undo": {
+        "before": {
+          "record": {
+            "id": "emnlp.conference",
+            "title": "会议开幕",
+            "compact_title": "EMNLP 开会",
+            "at": null,
+            "date_label": "2027 年 11 月上旬（具体日期待公布）",
+            "detail_label": "墨西哥 · 坎昆",
+            "symbol": "building.columns.fill",
+            "historical_key": "conference_start",
+            "target_year": 2027
+          },
+          "claim": {
+            "value": null,
+            "status": "newly_announced",
+            "evidence": [
+              {
+                "source": "conference-site",
+                "snippet_sha256": "4cfc2fef6950a61d4be3ca1ec9bdbf11f5bf793fdb2d9c7329ff69a39b3f708b",
+                "quote": "The 2027 Conference on Empirical Methods in Natural Language Processing (EMNLP 2027) will be held at Barceló Maya Riviera from November 2 to November 7 , 2027 .",
+                "highlights": [
+                  "November 2"
+                ]
+              },
+              {
+                "source": "conference-site",
+                "snippet_sha256": "4452976ed0792e187eeed4ca868353a718af9af45ed3140a4c25ed0db525030d",
+                "quote": "Main conference (dates for Workshops/Tutorials TBD) | November 2 - 7, 2027",
+                "highlights": [
+                  "November 2"
+                ]
+              }
+            ],
+            "note": "官网首页公布 11 月 2–7 日在墨西哥 Barceló Maya Riviera 举行。采用当前公布的会期首日，开幕时刻未定。Workshop 和 Tutorial 日期尚未确定，如后续公布更早的活动日，再按完整会期更新。",
+            "candidate": {
+              "value": "2027-11-02",
+              "status": "date_only",
+              "evidence": [
+                {
+                  "source": "conference-site",
+                  "snippet_sha256": "4cfc2fef6950a61d4be3ca1ec9bdbf11f5bf793fdb2d9c7329ff69a39b3f708b",
+                  "quote": "The 2027 Conference on Empirical Methods in Natural Language Processing (EMNLP 2027) will be held at Barceló Maya Riviera from November 2 to November 7 , 2027 .",
+                  "highlights": [
+                    "November 2"
+                  ]
+                },
+                {
+                  "source": "conference-site",
+                  "snippet_sha256": "4452976ed0792e187eeed4ca868353a718af9af45ed3140a4c25ed0db525030d",
+                  "quote": "Main conference (dates for Workshops/Tutorials TBD) | November 2 - 7, 2027",
+                  "highlights": [
+                    "November 2"
+                  ]
+                }
+              ],
+              "note": "官网首页公布 11 月 2–7 日在墨西哥 Barceló Maya Riviera 举行。采用当前公布的会期首日，开幕时刻未定。Workshop 和 Tutorial 日期尚未确定，如后续公布更早的活动日，再按完整会期更新。"
+            }
+          }
+        },
+        "after_sha256": "194fc814ea4d1443513ed42bedc3bf3a02f2f256b1e41c306c9590326bb3c714",
+        "guard_sha256": "6f3ad974742c248cc321b5a62a34adb0488b773d61bf5dedba37539964444338",
+        "sha256": "9cfd07a4121c65d2df03d42449258da3a697c24225a8d9186152fa3a574878d4"
       }
     }
   ]
